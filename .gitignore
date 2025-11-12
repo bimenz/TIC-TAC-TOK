@@ -1,5 +1,5 @@
 # Ignore build artifacts
-/build/
+build/
 CMakeFiles/
 CMakeCache.txt
 *.o
@@ -15,4 +15,4 @@ CMakeCache.txt
 .DS_Store
 
 # Ignore binaries
-/bin/
+bin/
