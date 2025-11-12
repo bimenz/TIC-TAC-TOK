@@ -1,0 +1,18 @@
+# Ignore build artifacts
+/build/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.obj
+*.exe
+*.out
+*.log
+
+# Ignore IDE/project files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Ignore binaries
+/bin/
