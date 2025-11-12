@@ -1,3 +1,0 @@
-G:/college/term_3/BOARD/TIC-TAC-TOK/build/CMakeFiles/Game.dir
-G:/college/term_3/BOARD/TIC-TAC-TOK/build/CMakeFiles/edit_cache.dir
-G:/college/term_3/BOARD/TIC-TAC-TOK/build/CMakeFiles/rebuild_cache.dir
