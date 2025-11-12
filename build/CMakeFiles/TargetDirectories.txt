@@ -1,0 +1,3 @@
+G:/college/term_3/remly_assign/Board Games/build/CMakeFiles/Game.dir
+G:/college/term_3/remly_assign/Board Games/build/CMakeFiles/ALL_BUILD.dir
+G:/college/term_3/remly_assign/Board Games/build/CMakeFiles/ZERO_CHECK.dir

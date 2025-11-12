@@ -1,0 +1,31 @@
+#ifndef GameLauncher_H
+#define GameLauncher_H
+
+#include "Games/XO/XO.h"
+using namespace std;
+
+template <typename T>
+
+void cleanup(Board<T>* board, Player<T>** players, UI<T>* ui){
+    delete board;
+    for (int i = 0; i < 2; ++i) {
+        delete players[i];
+    }
+    delete[] players;
+    delete ui;
+}
+
+void launchXO(){
+    UI<char>* game_ui = new XO_UI();
+    Board<char>* xo_board = new X_O_Board();
+    Player<char>** players = game_ui->setup_players();
+    GameManager<char> x_o_game(xo_board, players, game_ui);
+    x_o_game.run();
+    cleanup(xo_board,players,game_ui);
+}
+
+
+
+
+
+#endif // GameLauncher_H
