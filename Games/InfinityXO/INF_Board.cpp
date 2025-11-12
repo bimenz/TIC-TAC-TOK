@@ -17,21 +17,12 @@ bool INF_Board::update_board(Move<char>* move) {
     int y = move->get_y();
     char mark = move->get_symbol();
 
-    //code for infinity 
-    q.push({x,y});
-    count=(count+1)%3;
-    if(!q.empty()&&count%3==0){
-        auto [a,b]=q.front();
-        q.pop();
-        n_moves--;
-        board[a][b] = blank_symbol;
-    }
-
+    
 
     // Validate move and apply if valid
     if (!(x < 0 || x >= rows || y < 0 || y >= columns) &&
-        (board[x][y] == blank_symbol || mark == 0)) {
-
+    (board[x][y] == blank_symbol || mark == 0)) {
+        
         if (mark == 0) { // Undo move
             n_moves--;
             board[x][y] = blank_symbol;
@@ -39,6 +30,15 @@ bool INF_Board::update_board(Move<char>* move) {
         else {         // Apply move
             n_moves++;
             board[x][y] = toupper(mark);
+        }
+        //code for infinity 
+        q.push({x,y});
+        count=(count+1)%3;
+        if(!q.empty()&&count%3==0){
+            auto [a,b]=q.front();
+            q.pop();
+            n_moves--;
+            board[a][b] = blank_symbol;
         }
         return true;
     }
