@@ -1,8 +1,7 @@
+#pragma once
 #include "../../BoardGame_Classes.h"
-using namespace std;
 
-#ifndef XO_UI_H
-#define XO_UI_H
+using namespace std;
 
 class XO_UI : public UI<char> {
 public:
@@ -15,5 +14,3 @@ public:
 
     virtual Move<char>* get_move(Player<char>* player);
 };
-
-#endif //XO_UI_H

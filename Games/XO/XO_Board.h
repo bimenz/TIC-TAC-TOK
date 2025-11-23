@@ -1,8 +1,8 @@
+#pragma once
 #include "../../BoardGame_Classes.h"
+
 using namespace std;
 
-#ifndef XO_Board_H
-#define XO_Board_H
 
 class X_O_Board : public Board<char> {
 private:
@@ -21,5 +21,3 @@ public:
 
     bool game_is_over(Player<char>* player);
 };
-
-#endif //XO_Board_H

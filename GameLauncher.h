@@ -1,5 +1,4 @@
-#ifndef GameLauncher_H
-#define GameLauncher_H
+#pragma once
 
 #include "Games/XO/XO.h"
 #include "Games/InfinityXO/INF.h"
@@ -33,9 +32,3 @@ void launchINF(){
     x_o_game.run();
     cleanup(xo_board,players,game_ui);
 }
-
-
-
-
-
-#endif // GameLauncher_H

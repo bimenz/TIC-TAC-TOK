@@ -1,8 +1,6 @@
+#pragma once
 #include "../../BoardGame_Classes.h"
 using namespace std;
-
-#ifndef INF_UI_H
-#define INF_UI_H
 
 class INF_UI : public UI<char> {
 public:
@@ -15,5 +13,3 @@ public:
 
     virtual Move<char>* get_move(Player<char>* player);
 };
-
-#endif //INF_UI_H

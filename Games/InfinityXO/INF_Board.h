@@ -1,9 +1,8 @@
+#pragma once
 #include "../../BoardGame_Classes.h"
 #include <queue>
 
 using namespace std;
-#ifndef INF_Board_H
-#define INF_Board_H
 
 class INF_Board : public Board<char> {
 private:
@@ -23,5 +22,3 @@ public:
 
     bool game_is_over(Player<char>* player);
 };
-
-#endif //INF_Board_H
