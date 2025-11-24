@@ -5,6 +5,7 @@
 #include "Games/Misere/Misere.h"
 #include "Games/PyramidXO/Pyramid.h"
 #include "Games/ConnectFour/ConnectFour.h"
+#include "Games/NumXO/NumXO.h"
 using namespace std;
 
 template <typename T>
@@ -44,7 +45,7 @@ inline void launchMisere(){
     x_o_game.run();
     cleanup(xo_board,players,game_ui);
 }
-void launchPyramid(){
+inline void launchPyramid(){
     UI<char>* game_ui = new Pyramid_UI();
 
     Board<char>* py_board = new Pyramid_Board();
@@ -57,11 +58,20 @@ void launchPyramid(){
 
     cleanup(py_board,players,game_ui);
 }
-void launchConnectFour(){
+inline void launchConnectFour(){
     UI<char>* game_ui = new ConnectFour_UI();
     Board<char>* xo_board = new ConnectFour_Board();
     Player<char>** players = game_ui->setup_players();
     GameManager<char> x_o_game(xo_board, players, game_ui);
+    x_o_game.run();
+    cleanup(xo_board,players,game_ui);
+
+}
+inline void launchNumXO() {
+    UI<int> *game_ui = new NumXO_UI();
+    Board<int>* xo_board = new NumXO_Board();
+    Player<int>** players = game_ui->setup_players();
+    GameManager x_o_game(xo_board, players, game_ui);
     x_o_game.run();
     cleanup(xo_board,players,game_ui);
 }
