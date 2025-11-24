@@ -10,7 +10,8 @@ add_executable(Game
     "Games/XO/XO_UI.cpp"
     "Games/InfinityXO/INF_Board.cpp"
     "Games/InfinityXO/INF_UI.cpp"
-    
+    "Games/PyramidXO/Pyramid_Board.cpp"
+    "Games/PyramidXO/Pyramid_UI.cpp"
 )
 
 

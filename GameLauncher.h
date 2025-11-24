@@ -2,6 +2,8 @@
 
 #include "Games/XO/XO.h"
 #include "Games/InfinityXO/INF.h"
+#include "Games/PyramidXO/Pyramid.h"
+
 using namespace std;
 
 template <typename T>
@@ -31,4 +33,18 @@ void launchINF(){
     GameManager<char> x_o_game(xo_board, players, game_ui);
     x_o_game.run();
     cleanup(xo_board,players,game_ui);
+}
+
+void launchPyramid(){
+    UI<char>* game_ui = new Pyramid_UI();
+
+    Board<char>* py_board = new Pyramid_Board();
+
+    Player<char>** players = game_ui->setup_players();
+
+    GameManager<char> pyramid_game(py_board, players, game_ui);
+
+    pyramid_game.run();
+
+    cleanup(py_board,players,game_ui);
 }
