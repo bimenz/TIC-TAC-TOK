@@ -14,7 +14,9 @@ add_executable(Game
     "Games/PyramidXO/Pyramid_UI.cpp"
     "Games/ConnectFour/ConnectFour_Board.cpp"
     "Games/ConnectFour/ConnectFour_UI.cpp"
-    
+    "Games/SUS/SUS_Board.cpp"
+    "Games/SUS/SUS_UI.cpp"
+
 )
 
 
