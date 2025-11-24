@@ -3,7 +3,7 @@
 #include "Games/XO/XO.h"
 #include "Games/InfinityXO/INF.h"
 #include "Games/PyramidXO/Pyramid.h"
-
+#include "Games/ConnectFour/ConnectFour.h"
 using namespace std;
 
 template <typename T>
@@ -47,4 +47,12 @@ void launchPyramid(){
     pyramid_game.run();
 
     cleanup(py_board,players,game_ui);
+}
+void launchConnectFour(){
+    UI<char>* game_ui = new ConnectFour_UI();
+    Board<char>* xo_board = new ConnectFour_Board();
+    Player<char>** players = game_ui->setup_players();
+    GameManager<char> x_o_game(xo_board, players, game_ui);
+    x_o_game.run();
+    cleanup(xo_board,players,game_ui);
 }
