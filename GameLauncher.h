@@ -39,6 +39,11 @@ inline void launchINF(){
 inline void launchMisere(){
     UI<char>* game_ui = new Misere_UI();
     Board<char>* xo_board = new Misere_Board();
+    Player<char>** players = game_ui->setup_players();
+    GameManager<char> x_o_game(xo_board, players, game_ui);
+    x_o_game.run();
+    cleanup(xo_board,players,game_ui);
+}
 void launchPyramid(){
     UI<char>* game_ui = new Pyramid_UI();
 

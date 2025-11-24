@@ -25,7 +25,7 @@ int main(){
         case 3:
             launchPyramid();
             break;
-        case 4
+        case 4:
             launchMisere();
             break;
            
