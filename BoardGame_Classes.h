@@ -11,8 +11,10 @@ using namespace std;
 // Forward declarations
 /////////////////////////////////////////////////////////////
 
-template <typename T> class Player;
-template <typename T> class Move;
+template <typename T>
+class Player;
+template <typename T>
+class Move;
 
 /////////////////////////////////////////////////////////////
 // Class declarations
@@ -21,11 +23,12 @@ template <typename T> class Move;
 /**
  * @brief Represents the type of player in the game.
  */
-enum class PlayerType {
-    HUMAN,     ///< A human player.
-    COMPUTER,  ///< A computer-controlled player.
-    AI,        ///< An AI player.
-    RANDOM     ///< A Random player.
+enum class PlayerType
+{
+    HUMAN,    ///< A human player.
+    COMPUTER, ///< A computer-controlled player.
+    AI,       ///< An AI player.
+    RANDOM    ///< A Random player.
 };
 
 /**
@@ -37,12 +40,13 @@ enum class PlayerType {
  * implemented by specific games like Tic-Tac-Toe, Connect4, etc.
  */
 template <typename T>
-class Board {
+class Board
+{
 protected:
-    int rows;        ///< Number of rows
-    int columns;     ///< Number of columns
+    int rows;                ///< Number of rows
+    int columns;             ///< Number of columns
     vector<vector<T>> board; ///< 2D vector for the board
-    int n_moves = 0; ///< Number of moves made
+    int n_moves = 0;         ///< Number of moves made
 
 public:
     /**
@@ -61,24 +65,25 @@ public:
      * @param move The move object containing position and symbol.
      * @return true if the move is valid and applied, false otherwise.
      */
-    virtual bool update_board(Move<T>* move) = 0;
+    virtual bool update_board(Move<T> *move) = 0;
 
     /** @brief Check if a player has won. */
-    virtual bool is_win(Player<T>*) = 0;
+    virtual bool is_win(Player<T> *) = 0;
 
     /** @brief Check if a player has lost. */
-    virtual bool is_lose(Player<T>*) = 0;
+    virtual bool is_lose(Player<T> *) = 0;
 
     /** @brief Check if the game ended in a draw. */
-    virtual bool is_draw(Player<T>*) = 0;
+    virtual bool is_draw(Player<T> *) = 0;
 
     /** @brief Check if the game is over. */
-    virtual bool game_is_over(Player<T>*) = 0;
+    virtual bool game_is_over(Player<T> *) = 0;
 
     /**
      * @brief Return a copy of the current board as a 2D vector.
      */
-    vector<vector<T>> get_board_matrix() const {
+    vector<vector<T>> get_board_matrix() const
+    {
         return board;
     }
 
@@ -87,6 +92,12 @@ public:
 
     /** @brief Get number of columns. */
     int get_columns() const { return columns; }
+
+    /** @brief Get the symbol in a specific cell. */
+    T get_cell(int x, int y)
+    {
+        return board[x][y];
+    }
 };
 
 //-----------------------------------------------------
@@ -96,10 +107,11 @@ public:
  * @tparam T Type of symbol placed on the board (e.g., char, int).
  */
 template <typename T>
-class Move {
-    int x;      ///< Row index
-    int y;      ///< Column index
-    T symbol;   ///< Symbol used in the move
+class Move
+{
+    int x;    ///< Row index
+    int y;    ///< Column index
+    T symbol; ///< Symbol used in the move
 
 public:
     /** @brief Construct a move at (x, y) using a symbol. */
@@ -122,12 +134,13 @@ public:
  * @tparam T Type of symbol used by the player.
  */
 template <typename T>
-class Player {
+class Player
+{
 protected:
-    string name;         ///< Player name
-    PlayerType type;     ///< Player type (e.g., HUMAN or COMPUTER)
-    T symbol;            ///< Player’s symbol on board
-    Board<T>* boardPtr;  ///< Pointer to the game board
+    string name;        ///< Player name
+    PlayerType type;    ///< Player type (e.g., HUMAN or COMPUTER)
+    T symbol;           ///< Playerï¿½s symbol on board
+    Board<T> *boardPtr; ///< Pointer to the game board
 
 public:
     /**
@@ -148,10 +161,10 @@ public:
     T get_symbol() const { return symbol; }
 
     /** @brief Get a pointer to the game board. */
-    Board<T>* get_board_ptr() const { return boardPtr; }
+    Board<T> *get_board_ptr() const { return boardPtr; }
 
     /** @brief Assign the board pointer for the player. */
-    void set_board_ptr(Board<T>* b) { boardPtr = b; }
+    void set_board_ptr(Board<T> *b) { boardPtr = b; }
 };
 
 //-----------------------------------------------------
@@ -161,14 +174,16 @@ public:
  * @tparam T The type of symbol used on the board.
  */
 template <typename T>
-class UI {
+class UI
+{
 protected:
     int cell_width; ///< Width of each displayed board cell
 
     /**
      * @brief Ask the user for the player's name.
      */
-    string get_player_name(string player_label) {
+    virtual string get_player_name(string player_label)
+    {
         string name;
         cout << "Enter " << player_label << " name: ";
         getline(cin >> ws, name);
@@ -178,7 +193,8 @@ protected:
     /**
      * @brief Ask the user to choose the player type from a list.
      */
-    PlayerType get_player_type_choice(string player_label, const vector<string>& options) {
+    virtual PlayerType get_player_type_choice(string player_label, const vector<string> &options)
+    {
         cout << "Choose " << player_label << " type:\n";
         for (size_t i = 0; i < options.size(); ++i)
             cout << i + 1 << ". " << options[i] << "\n";
@@ -191,36 +207,44 @@ public:
     /**
      * @brief Construct the UI and display a welcome message.
      */
+
     UI(string message, int cell_display_width)
-        : cell_width(cell_display_width) {
+        : cell_width(cell_display_width)
+    {
         cout << message << endl;
     }
+
+    UI(string message, int cell_display_width) {};
+
+    UI(int cell_display_width = 3) {};
 
     virtual ~UI() {}
 
     /** @brief Display any message to the user. */
-    void display_message(string message) { cout << message << "\n"; }
+    virtual void display_message(string message) { cout << message << "\n"; }
 
     /**
      * @brief Ask the user (or AI) to make a move.
      */
-    virtual Move<T>* get_move(Player<T>*) = 0;
+    virtual Move<T> *get_move(Player<T> *) = 0;
 
     /**
      * @brief Set up players for the game.
      */
-    virtual Player<T>** setup_players();
+    virtual Player<T> **setup_players();
 
     /**
      * @brief Create a player object based on input name, symbol, and type.
      */
-    virtual Player<T>* create_player(string& name, T symbol, PlayerType type) = 0;
+    virtual Player<T> *create_player(string &name, T symbol, PlayerType type) = 0;
 
     /**
      * @brief Display the current board matrix in formatted form.
      */
-    void display_board_matrix(const vector<vector<T>>& matrix) const {
-        if (matrix.empty() || matrix[0].empty()) return;
+    virtual void display_board_matrix(const vector<vector<T>> &matrix) const
+    {
+        if (matrix.empty() || matrix[0].empty())
+            return;
 
         int rows = matrix.size();
         int cols = matrix[0].size();
@@ -230,7 +254,8 @@ public:
             cout << setw(cell_width + 1) << j;
         cout << "\n   " << string((cell_width + 2) * cols, '-') << "\n";
 
-        for (int i = 0; i < rows; ++i) {
+        for (int i = 0; i < rows; ++i)
+        {
             cout << setw(2) << i << " |";
             for (int j = 0; j < cols; ++j)
                 cout << setw(cell_width) << matrix[i][j] << " |";
@@ -247,17 +272,19 @@ public:
  * @tparam T Type of symbol used on the board.
  */
 template <typename T>
-class GameManager {
-    Board<T>* boardPtr;    ///< Game board
-    Player<T>* players[2]; ///< Two players
-    UI<T>* ui;             ///< User interface
+class GameManager
+{
+    Board<T> *boardPtr;    ///< Game board
+    Player<T> *players[2]; ///< Two players
+    UI<T> *ui;             ///< User interface
 
 public:
     /**
      * @brief Construct a game manager with board, players, and UI.
      */
-    GameManager(Board<T>* b, Player<T>* p[2], UI<T>* u)
-        : boardPtr(b), ui(u) {
+    GameManager(Board<T> *b, Player<T> *p[2], UI<T> *u)
+        : boardPtr(b), ui(u)
+    {
         players[0] = p[0];
         players[1] = p[1];
         players[0]->set_board_ptr(b);
@@ -267,29 +294,35 @@ public:
     /**
      * @brief Run the main game loop until someone wins or the game ends.
      */
-    void run() {
+    void run()
+    {
         ui->display_board_matrix(boardPtr->get_board_matrix());
-        Player<T>* currentPlayer = players[0];
+        Player<T> *currentPlayer = players[0];
 
-        while (true) {
-            for (int i : {0, 1}) {
+        while (true)
+        {
+            for (int i : {0, 1})
+            {
                 currentPlayer = players[i];
-                Move<T>* move = ui->get_move(currentPlayer);
+                Move<T> *move = ui->get_move(currentPlayer);
 
                 while (!boardPtr->update_board(move))
                     move = ui->get_move(currentPlayer);
 
                 ui->display_board_matrix(boardPtr->get_board_matrix());
 
-                if (boardPtr->is_win(currentPlayer)) {
+                if (boardPtr->is_win(currentPlayer))
+                {
                     ui->display_message(currentPlayer->get_name() + " wins!");
                     return;
                 }
-                if (boardPtr->is_lose(currentPlayer)) {
+                if (boardPtr->is_lose(currentPlayer))
+                {
                     ui->display_message(players[1 - i]->get_name() + " wins!");
                     return;
                 }
-                if (boardPtr->is_draw(currentPlayer)) {
+                if (boardPtr->is_draw(currentPlayer))
+                {
                     ui->display_message("Draw!");
                     return;
                 }
@@ -303,9 +336,10 @@ public:
  * @brief Default implementation of setting up two players.
  */
 template <typename T>
-Player<T>** UI<T>::setup_players() {
-    Player<T>** players = new Player<T>*[2];
-    vector<string> type_options = { "Human", "Computer" };
+Player<T> **UI<T>::setup_players()
+{
+    Player<T> **players = new Player<T> *[2];
+    vector<string> type_options = {"Human", "Computer"};
 
     string nameX = get_player_name("Player X");
     PlayerType typeX = get_player_type_choice("Player X", type_options);
