@@ -6,12 +6,14 @@ set(CMAKE_CXX_STANDARD_REQUIRED True)
 
 add_executable(Game
     "GameMenu.cpp"
-    "Games/XO/XO_Board.cpp"
-    "Games/XO/XO_UI.cpp"
     "Games/InfinityXO/INF_Board.cpp"
     "Games/InfinityXO/INF_UI.cpp"
     "Games/Misere/Misere_Board.cpp"
     "Games/Misere/Misere_UI.cpp"
+    "Games/PyramidXO/Pyramid_Board.cpp"
+    "Games/PyramidXO/Pyramid_UI.cpp"
+    "Games/ConnectFour/ConnectFour_Board.cpp"
+    "Games/ConnectFour/ConnectFour_UI.cpp"
     
 )
 
