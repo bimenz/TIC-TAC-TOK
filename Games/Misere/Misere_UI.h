@@ -1,6 +1,5 @@
 
-#ifndef GAME_MISÈRE_UI_H
-#define GAME_MISÈRE_UI_H
+#pragma once
 #include <string>
 #include "BoardGame_Classes.h"
 
@@ -16,6 +15,3 @@ public:
 
   virtual Move<char>* get_move(Player<char>* player);
 };
-
-
-#endif //GAME_MISÈRE_UI_H

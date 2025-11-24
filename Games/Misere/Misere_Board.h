@@ -1,6 +1,5 @@
 
-#ifndef GAME_MISERE_BOARD_H
-#define GAME_MISERE_BOARD_H
+#pragma once
 
 #include "../../BoardGame_Classes.h"
 
@@ -23,5 +22,3 @@ public:
   bool game_is_over(Player<char>* player) override;
 };
 
-
-#endif //GAME_MISÈRE_BOARD_H
