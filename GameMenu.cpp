@@ -3,7 +3,7 @@ using namespace std;
 
 
 int main(){
-    vector<string> GameNames={"InfinityXO", "Misère"};
+    vector<string> GameNames={"InfinityXO", "Misere"};
     int choice,exit=0;
     while(!exit){
         cout<<"\nChoose a Game\n";
