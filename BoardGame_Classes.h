@@ -214,9 +214,6 @@ public:
         cout << message << endl;
     }
 
-    UI(string message, int cell_display_width) {};
-
-    UI(int cell_display_width = 3) {};
 
     virtual ~UI() {}
 
