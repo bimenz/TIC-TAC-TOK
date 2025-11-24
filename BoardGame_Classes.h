@@ -212,7 +212,7 @@ public:
         : cell_width(cell_display_width)
     {
         cout << message << endl;
-    }
+    };
 
     UI(int cell_display_width = 3) {};
 
