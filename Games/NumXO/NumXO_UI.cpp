@@ -8,7 +8,7 @@
 
 using namespace std;
 
-NumXO_UI::NumXO_UI() : UI<int>("Hello", 3) {}
+NumXO_UI::NumXO_UI() : UI<int>("Welcome to Numerical Tic-Tac-Toe!", 3) {}
 
 Player<int> **NumXO_UI::setup_players() {
   Player<int> **players = new Player<int> *[2];
