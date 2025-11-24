@@ -3,7 +3,7 @@ using namespace std;
 
 
 int main(){
-    vector<string> GameNames={"InfinityXO","ConnectFour"};
+    vector<string> GameNames={"InfinityXO","ConnectFour","PyramidXO"};
     int choice,exit=0;
     while(!exit){
         cout<<"\nChoose a Game\n";
@@ -21,6 +21,9 @@ int main(){
             break;
         case 2:
             launchConnectFour();
+            break;
+        case 3:
+            launchPyramid();
             break;
         
         default:

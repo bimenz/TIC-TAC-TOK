@@ -2,6 +2,7 @@
 
 #include "Games/XO/XO.h"
 #include "Games/InfinityXO/INF.h"
+#include "Games/PyramidXO/Pyramid.h"
 #include "Games/ConnectFour/ConnectFour.h"
 using namespace std;
 
@@ -34,6 +35,19 @@ void launchINF(){
     cleanup(xo_board,players,game_ui);
 }
 
+void launchPyramid(){
+    UI<char>* game_ui = new Pyramid_UI();
+
+    Board<char>* py_board = new Pyramid_Board();
+
+    Player<char>** players = game_ui->setup_players();
+
+    GameManager<char> pyramid_game(py_board, players, game_ui);
+
+    pyramid_game.run();
+
+    cleanup(py_board,players,game_ui);
+}
 void launchConnectFour(){
     UI<char>* game_ui = new ConnectFour_UI();
     Board<char>* xo_board = new ConnectFour_Board();
