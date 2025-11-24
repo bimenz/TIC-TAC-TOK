@@ -2,6 +2,7 @@
 
 #include "Games/XO/XO.h"
 #include "Games/InfinityXO/INF.h"
+#include "Games/Misere/Misere.h"
 using namespace std;
 
 template <typename T>
@@ -15,7 +16,7 @@ void cleanup(Board<T>* board, Player<T>** players, UI<T>* ui){
     delete ui;
 }
 
-void launchXO(){
+inline void launchXO(){
     UI<char>* game_ui = new XO_UI();
     Board<char>* xo_board = new X_O_Board();
     Player<char>** players = game_ui->setup_players();
@@ -24,9 +25,18 @@ void launchXO(){
     cleanup(xo_board,players,game_ui);
 }
 
-void launchINF(){
+inline void launchINF(){
     UI<char>* game_ui = new INF_UI();
     Board<char>* xo_board = new INF_Board();
+    Player<char>** players = game_ui->setup_players();
+    GameManager<char> x_o_game(xo_board, players, game_ui);
+    x_o_game.run();
+    cleanup(xo_board,players,game_ui);
+}
+
+inline void launchMisere(){
+    UI<char>* game_ui = new Misere_UI();
+    Board<char>* xo_board = new Misere_Board();
     Player<char>** players = game_ui->setup_players();
     GameManager<char> x_o_game(xo_board, players, game_ui);
     x_o_game.run();
