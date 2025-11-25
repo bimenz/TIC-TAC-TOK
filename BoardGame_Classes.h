@@ -208,11 +208,11 @@ public:
      * @brief Construct the UI and display a welcome message.
      */
 
-  UI(string message, int cell_display_width)
-      : cell_width(cell_display_width)
-  {
-    cout << message << endl;
-  };
+    UI(string message, int cell_display_width)
+        : cell_width(cell_display_width)
+    {
+        cout << message << endl;
+    };
 
    UI(int cell_display_width = 3) {};
 

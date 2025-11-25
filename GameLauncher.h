@@ -6,57 +6,60 @@
 #include "Games/PyramidXO/Pyramid.h"
 #include "Games/ConnectFour/ConnectFour.h"
 #include "Games/NumXO/NumXO.h"
+#include "Games/SUS/SUS.h"
 using namespace std;
 
 template <typename T>
 
-void cleanup(Board<T>* board, Player<T>** players, UI<T>* ui){
+void cleanup(Board<T> *board, Player<T> **players, UI<T> *ui)
+{
     delete board;
-    for (int i = 0; i < 2; ++i) {
+    for (int i = 0; i < 2; ++i)
+    {
         delete players[i];
     }
     delete[] players;
     delete ui;
 }
 
-inline void launchXO(){
-    UI<char>* game_ui = new XO_UI();
-    Board<char>* xo_board = new X_O_Board();
-    Player<char>** players = game_ui->setup_players();
+inline void launchXO()
+{
+    UI<char> *game_ui = new XO_UI();
+    Board<char> *xo_board = new X_O_Board();
+    Player<char> **players = game_ui->setup_players();
     GameManager<char> x_o_game(xo_board, players, game_ui);
     x_o_game.run();
-    cleanup(xo_board,players,game_ui);
+    cleanup(xo_board, players, game_ui);
 }
 
-inline void launchINF(){
-    UI<char>* game_ui = new INF_UI();
-    Board<char>* xo_board = new INF_Board();
-    Player<char>** players = game_ui->setup_players();
+inline void launchINF()
+{
+    UI<char> *game_ui = new INF_UI();
+    Board<char> *xo_board = new INF_Board();
+    Player<char> **players = game_ui->setup_players();
     GameManager<char> x_o_game(xo_board, players, game_ui);
     x_o_game.run();
-    cleanup(xo_board,players,game_ui);
+    cleanup(xo_board, players, game_ui);
 }
 
-inline void launchMisere(){
-    UI<char>* game_ui = new Misere_UI();
-    Board<char>* xo_board = new Misere_Board();
-    Player<char>** players = game_ui->setup_players();
+inline void launchMisere()
+{
+    UI<char> *game_ui = new Misere_UI();
+    Board<char> *xo_board = new Misere_Board();
+    Player<char> **players = game_ui->setup_players();
     GameManager<char> x_o_game(xo_board, players, game_ui);
     x_o_game.run();
-    cleanup(xo_board,players,game_ui);
+    cleanup(xo_board, players, game_ui);
 }
-inline void launchPyramid(){
-    UI<char>* game_ui = new Pyramid_UI();
 
-    Board<char>* py_board = new Pyramid_Board();
-
-    Player<char>** players = game_ui->setup_players();
-
+inline void launchPyramid()
+{
+    UI<char> *game_ui = new Pyramid_UI();
+    Board<char> *py_board = new Pyramid_Board();
+    Player<char> **players = game_ui->setup_players();
     GameManager<char> pyramid_game(py_board, players, game_ui);
-
     pyramid_game.run();
-
-    cleanup(py_board,players,game_ui);
+    cleanup(py_board, players, game_ui);
 }
 inline void launchConnectFour(){
     UI<char>* game_ui = new ConnectFour_UI();

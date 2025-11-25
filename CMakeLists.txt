@@ -16,6 +16,8 @@ add_executable(Game
     "Games/ConnectFour/ConnectFour_UI.cpp"
     "Games/NumXO/NumXO_UI.cpp"
     "Games/NumXO/NumXO_Board.cpp"
+    "Games/SUS/SUS_Board.cpp"
+    "Games/SUS/SUS_UI.cpp"
 
 )
 
