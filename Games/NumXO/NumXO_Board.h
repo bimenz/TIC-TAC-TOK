@@ -2,10 +2,9 @@
 
 #include "../../BoardGame_Classes.h"
 #include <set>
-#include <iostream>
 
 #define si std::set<int>
-class NumXO_Board : public Board<int>
+class NumXO_Board final : public Board<int>
 {
   int blank_symbol = 0; // empty cells
   si used_nums;
@@ -13,17 +12,17 @@ class NumXO_Board : public Board<int>
 public:
   NumXO_Board();
 
-  bool update_board(Move<int> *move);
+  bool update_board(Move<int> *move) override;
 
-  bool is_win(Player<int> *player);
+  bool is_win(Player<int> *player) override;
 
-  bool is_lose(Player<int> *) { return false; };
+  bool is_lose(Player<int> *) override { return false; };
 
-  bool is_draw(Player<int> *player);
+  bool is_draw(Player<int> *player) override;
 
-  bool game_is_over(Player<int> *player);
+  bool game_is_over(Player<int> *player) override;
 
-  bool is_num_available(int num);
+  bool is_num_available(int num) const;
 
-  si get_available_nums(Player<int> *player);
+  si get_available_nums(const Player<int> *player) const;
 };
