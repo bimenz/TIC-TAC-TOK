@@ -5,6 +5,7 @@
 #include "Games/Misere/Misere.h"
 #include "Games/PyramidXO/Pyramid.h"
 #include "Games/ConnectFour/ConnectFour.h"
+#include "Games/NumXO/NumXO.h"
 #include "Games/SUS/SUS.h"
 using namespace std;
 
@@ -60,23 +61,20 @@ inline void launchPyramid()
     pyramid_game.run();
     cleanup(py_board, players, game_ui);
 }
-
-inline void launchConnectFour()
-{
-    UI<char> *game_ui = new ConnectFour_UI();
-    Board<char> *xo_board = new ConnectFour_Board();
-    Player<char> **players = game_ui->setup_players();
+inline void launchConnectFour(){
+    UI<char>* game_ui = new ConnectFour_UI();
+    Board<char>* xo_board = new ConnectFour_Board();
+    Player<char>** players = game_ui->setup_players();
     GameManager<char> x_o_game(xo_board, players, game_ui);
     x_o_game.run();
-    cleanup(xo_board, players, game_ui);
-}
+    cleanup(xo_board,players,game_ui);
 
-inline void launchSUS()
-{
-    UI<char> *game_ui = new SUS_UI();
-    Board<char> *sus_board = new SUS_Board();
-    Player<char> **players = game_ui->setup_players();
-    GameManager<char> sus_game(sus_board, players, game_ui);
-    sus_game.run();
-    cleanup(sus_board, players, game_ui);
+}
+inline void launchNumXO() {
+    UI<int> *game_ui = new NumXO_UI();
+    Board<int>* xo_board = new NumXO_Board();
+    Player<int>** players = game_ui->setup_players();
+    GameManager x_o_game(xo_board, players, game_ui);
+    x_o_game.run();
+    cleanup(xo_board,players,game_ui);
 }

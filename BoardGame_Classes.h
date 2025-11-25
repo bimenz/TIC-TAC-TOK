@@ -177,7 +177,7 @@ template <typename T>
 class UI
 {
 protected:
-    int cell_width; ///< Width of each displayed board cell
+    int cell_width{}; ///< Width of each displayed board cell
 
     /**
      * @brief Ask the user for the player's name.
@@ -214,9 +214,9 @@ public:
         cout << message << endl;
     };
 
-    UI(int cell_display_width = 3) {};
+   UI(int cell_display_width = 3) {};
 
-    virtual ~UI() {}
+  virtual ~UI() {}
 
     /** @brief Display any message to the user. */
     virtual void display_message(string message) { cout << message << "\n"; }
