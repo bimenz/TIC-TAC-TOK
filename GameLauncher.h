@@ -7,6 +7,7 @@
 #include "Games/ConnectFour/ConnectFour.h"
 #include "Games/NumXO/NumXO.h"
 #include "Games/SUS/SUS.h"
+#include "Games/FourByFour/FourByFour.h"
 using namespace std;
 
 template <typename T>
@@ -52,6 +53,7 @@ inline void launchMisere()
     cleanup(xo_board, players, game_ui);
 }
 
+
 inline void launchPyramid()
 {
     UI<char> *game_ui = new Pyramid_UI();
@@ -84,6 +86,22 @@ inline void launchSUS() {
     Board<char>* xo_board = new SUS_Board();
     Player<char>** players = game_ui->setup_players();
     GameManager x_o_game(xo_board, players, game_ui);
+
     x_o_game.run();
+
     cleanup(xo_board,players,game_ui);
+}
+
+inline void launchFourByFour() {
+    UI<char> *game_ui = new FourByFour_UI();
+	
+    Board<char> *fourByFour_board = new FourByFour_Board();
+
+    Player<char> **players = game_ui->setup_players();
+
+    GameManager<char> FourByFour_game(fourByFour_board, players, game_ui);
+
+    FourByFour_game.run();
+
+    cleanup(fourByFour_board, players, game_ui);
 }

@@ -1,7 +1,7 @@
 
 #pragma once
 #include <string>
-#include "BoardGame_Classes.h"
+#include "../../BoardGame_Classes.h"
 
 
 class Misere_UI : public UI<char> {
