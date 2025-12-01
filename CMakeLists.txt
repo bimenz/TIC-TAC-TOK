@@ -18,6 +18,8 @@ add_executable(Game
     "Games/NumXO/NumXO_Board.cpp"
     "Games/SUS/SUS_Board.cpp"
     "Games/SUS/SUS_UI.cpp"
+    "Games/Obstacles/Obstacles_Board.cpp"
+    "Games/Obstacles/Obstacles_UI.cpp"
 
 )
 
