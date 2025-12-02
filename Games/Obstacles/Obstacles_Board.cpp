@@ -37,6 +37,9 @@ bool Obstacles_Board::update_board(Move<char> *move)
             board[x][y] = toupper(mark);
 
             // Add the two obstacles randomly as two moves
+            if (toupper(mark) != 'O')
+                return true;
+            
             for (int i = 0; i < 2; i++)
             {
                 while (true)
