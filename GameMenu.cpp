@@ -1,8 +1,12 @@
+
 #include "GameLauncher.h"
+#include <ctime>   // time()
+#include <cstdlib> // srand()
 using namespace std;
 
 
 int main(){
+    srand(time(0));
     vector<string> GameNames={"InfinityXO","ConnectFour","PyramidXO","Misere", "SUS","Numerical XO","Diamond","Memory"};
     int choice,exit=0;
     while(!exit){
