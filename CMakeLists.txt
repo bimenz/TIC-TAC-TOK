@@ -20,6 +20,9 @@ add_executable(Game
     "Games/SUS/SUS_UI.cpp"
     "Games/Diamond/Diamond_Board.cpp"
     "Games/Diamond/Diamond_UI.cpp"
+    "Games/Memory/Memory_Board.cpp"
+    "Games/Memory/Memory_UI.cpp"
+
 )
 
 
