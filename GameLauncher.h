@@ -7,6 +7,7 @@
 #include "Games/ConnectFour/ConnectFour.h"
 #include "Games/NumXO/NumXO.h"
 #include "Games/SUS/SUS.h"
+#include "Games/Diamond/Diamond.h"
 #include "Games/Memory/Memory.h"
 using namespace std;
 
@@ -101,4 +102,13 @@ inline void launchMemory()
     GameManager x_o_game(xo_board, players, game_ui);
     x_o_game.run();
     cleanup(xo_board, players, game_ui);
+}
+
+inline void launchDiamond(){
+    UI<char> *game_ui = new Diamond_UI();
+    Board<char>* xo_board = new Diamond_Board();
+    Player<char>** players = game_ui->setup_players();
+    GameManager x_o_game(xo_board, players, game_ui);
+    x_o_game.run();
+    cleanup(xo_board,players,game_ui);
 }

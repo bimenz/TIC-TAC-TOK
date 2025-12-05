@@ -1,16 +1,14 @@
 #include "GameLauncher.h"
 using namespace std;
 
-int main()
-{
-    vector<string> GameNames = {"InfinityXO", "ConnectFour", "PyramidXO", "Misere", "SUS", "Numerical XO", "Memory"};
-    int choice, exit = 0;
-    while (!exit)
-    {
-        cout << "\nChoose a Game\n";
-        for (int i = 0; i < GameNames.size(); i++)
-        {
-            cout << i + 1 << '.' << GameNames[i] << '\n';
+
+int main(){
+    vector<string> GameNames={"InfinityXO","ConnectFour","PyramidXO","Misere", "SUS","Numerical XO","Diamond","Memory"};
+    int choice,exit=0;
+    while(!exit){
+        cout<<"\nChoose a Game\n";
+        for(int i=0;i<GameNames.size();i++){
+            cout<< i+1<<'.'<<GameNames[i]<<'\n';
         }
         cout << "0.exit\n";
         cin >> choice;
@@ -38,10 +36,13 @@ int main()
             launchNumXO();
             break;
         case 7:
+            launchDiamond();
+            break;
+        case 8:
             launchMemory();
             break;
 
-            default:
+        default:
             cout << "INVALID\n";
             break;
         }
