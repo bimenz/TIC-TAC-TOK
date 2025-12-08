@@ -37,7 +37,7 @@ bool Misere_Board::update_board(Move<char> *move)
 
 bool Misere_Board::is_lose(Player<char> *player)
 {
-  const char sym = player->get_symbol();
+  const char sym = toupper(player->get_symbol());
 
   auto all_equal = [&](char a, char b, char c)
   {

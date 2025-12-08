@@ -2,6 +2,7 @@
 #pragma once
 #include <string>
 #include "BoardGame_Classes.h"
+#include "Misere_AI.h"
 
 class Misere_UI : public UI<char>
 {

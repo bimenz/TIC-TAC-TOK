@@ -10,6 +10,7 @@ add_executable(Game
     "Games/InfinityXO/INF_UI.cpp"
     "Games/Misere/Misere_Board.cpp"
     "Games/Misere/Misere_UI.cpp"
+    "Games/Misere/Misere_AI.cpp"
     "Games/PyramidXO/Pyramid_Board.cpp"
     "Games/PyramidXO/Pyramid_UI.cpp"
     "Games/ConnectFour/ConnectFour_Board.cpp"
