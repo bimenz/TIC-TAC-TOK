@@ -102,6 +102,8 @@ bool Ultimate_Board::is_win(Player<char> *player)
     pair<int, int> small_board_top_left_pos = {(last_move.first / 3) * 3, (last_move.second / 3) * 3};
     auto [r, c] = small_board_top_left_pos;
 
+    // ===================== Check small board start =====================
+
     // Check rows and columns of the small board where the player made his move on (3 x 3)
     for (int i = 0; i < 3; i++)
     {
@@ -119,6 +121,10 @@ bool Ultimate_Board::is_win(Player<char> *player)
         mega_board[r / 3][c / 3] = sym;
     }
 
+    // ===================== Check small board end =====================
+
+    // ===================== Check mega board start =====================
+
     // Check rows and columns of the mega board (9 x 9)
     for (int i = 0; i < 3; i++)
     {
@@ -131,6 +137,8 @@ bool Ultimate_Board::is_win(Player<char> *player)
     if ((all_equal(mega_board[0][0], mega_board[1][1], mega_board[2][2]) && mega_board[1][1] == sym) ||
         (all_equal(mega_board[0][2], mega_board[1][1], mega_board[2][0]) && mega_board[1][1] == sym))
         return true;
+
+    // ===================== Check mega board end =====================
 
     return false;
 }
