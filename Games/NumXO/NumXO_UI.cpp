@@ -46,6 +46,8 @@ Move<int> *NumXO_UI::get_move(Player<int> *player)
 
     print_available_nums(available);
 
+    cout << "Please enter your move x, y (0 to 2) and a number:\n";
+
     cin >> x >> y >> num;
 
     // Check number input

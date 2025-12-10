@@ -1,16 +1,18 @@
+
 #include "GameLauncher.h"
+#include <ctime>   // time()
+#include <cstdlib> // srand()
 using namespace std;
 
-int main()
-{
-    vector<string> GameNames = {"Infinity XO", "ConnectFour", "Pyramid XO", "Misere XO", "SUS", "Word XO", "Numerical XO"};
-    int choice, exit = 0;
-    while (!exit)
-    {
-        cout << "\nChoose a Game\n";
-        for (int i = 0; i < GameNames.size(); i++)
-        {
-            cout << i + 1 << '.' << GameNames[i] << '\n';
+
+int main(){
+    srand(time(0));
+    vector<string> GameNames={"InfinityXO","ConnectFour","PyramidXO","Misere", "SUS", "Word XO", "Numerical XO", "Diamond","Memory", "UltimateXO"};
+    int choice,exit=0;
+    while(!exit){
+        cout<<"\nChoose a Game\n";
+        for(int i=0;i<GameNames.size();i++){
+            cout<< i+1<<'.'<<GameNames[i]<<'\n';
         }
         cout << "0.exit\n";
         cin >> choice;
@@ -39,6 +41,15 @@ int main()
             break;
         case 7:
             launchNumXO();
+            break;
+        case 8:
+            launchDiamond();
+            break;
+        case 9:
+            launchMemory();
+            break;
+        case 10:
+            launchUltimateXO();
             break;
 
         default:

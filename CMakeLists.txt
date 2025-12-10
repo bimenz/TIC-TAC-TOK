@@ -10,6 +10,7 @@ add_executable(Game
     "Games/InfinityXO/INF_UI.cpp"
     "Games/Misere/Misere_Board.cpp"
     "Games/Misere/Misere_UI.cpp"
+    "Games/Misere/Misere_AI.cpp"
     "Games/PyramidXO/Pyramid_Board.cpp"
     "Games/PyramidXO/Pyramid_UI.cpp"
     "Games/ConnectFour/ConnectFour_Board.cpp"
@@ -20,6 +21,12 @@ add_executable(Game
     "Games/SUS/SUS_UI.cpp"
     "Games/WordXO/WordXO_Board.cpp"
     "Games/WordXO/WordXO_UI.cpp"
+    "Games/UltimateXO/Ultimate_Board.cpp"
+    "Games/UltimateXO/Ultimate_UI.cpp"
+    "Games/Diamond/Diamond_Board.cpp"
+    "Games/Diamond/Diamond_UI.cpp"
+    "Games/Memory/Memory_Board.cpp"
+    "Games/Memory/Memory_UI.cpp"
 
 )
 
