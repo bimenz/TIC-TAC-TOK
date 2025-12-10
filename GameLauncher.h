@@ -7,10 +7,12 @@
 #include "Games/ConnectFour/ConnectFour.h"
 #include "Games/NumXO/NumXO.h"
 #include "Games/SUS/SUS.h"
+#include "Games/FourByFour/FourByFour.h"
 #include "Games/WordXO/WordXO.h"
 #include "Games/UltimateXO/Ultimate.h"
 #include "Games/Diamond/Diamond.h"
 #include "Games/Memory/Memory.h"
+
 using namespace std;
 
 template <typename T>
@@ -55,6 +57,7 @@ inline void launchMisere()
     x_o_game.run();
     cleanup(xo_board, players, game_ui);
 }
+
 
 inline void launchPyramid()
 {
@@ -119,11 +122,27 @@ inline void launchMemory()
 inline void launchDiamond()
 {
     UI<char> *game_ui = new Diamond_UI();
-    Board<char> *xo_board = new Diamond_Board();
-    Player<char> **players = game_ui->setup_players();
-    GameManager<char> x_o_game(xo_board, players, game_ui);
+    Board<char>* xo_board = new Diamond_Board();
+    Player<char>** players = game_ui->setup_players();
+    GameManager x_o_game(xo_board, players, game_ui);
+
     x_o_game.run();
-    cleanup(xo_board, players, game_ui);
+
+    cleanup(xo_board,players,game_ui);
+}
+
+inline void launchFourByFour() {
+    UI<char> *game_ui = new FourByFour_UI();
+	
+    Board<char> *fourByFour_board = new FourByFour_Board();
+
+    Player<char> **players = game_ui->setup_players();
+
+    GameManager<char> FourByFour_game(fourByFour_board, players, game_ui);
+
+    FourByFour_game.run();
+
+    cleanup(fourByFour_board, players, game_ui);
 }
 
 inline void launchUltimateXO()
