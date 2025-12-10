@@ -1,4 +1,5 @@
 #include "Pyramid_UI.h"
+#include "Pyramid_AI.h"
 
 #include <iostream>
 #include <limits>
@@ -32,9 +33,30 @@ Move<char>* Pyramid_UI::get_move(Player<char>* player) {
             cin >> x >> y;
         }
     } else {
+        // AI or COMPUTER player - use minimax
         Board<char>* board = player->get_board_ptr();
+        Pyramid_Board* pyramid_board = dynamic_cast<Pyramid_Board*>(board);
+        
+        if (pyramid_board) {
+            // Create a temporary opponent player for AI calculation
+            char opp_symbol = (player->get_symbol() == 'X') ? 'O' : 'X';
+            Player<char> temp_opp("Opponent", opp_symbol, PlayerType::COMPUTER);
+            
+            // Get best move from AI (depth 9 = full search for pyramid)
+            Move<char>* best_move = Pyramid_AI::get_best_move(
+                pyramid_board,
+                player,
+                &temp_opp,
+                Pyramid_AI::DEFAULT_DEPTH
+            );
+            
+            if (best_move) {
+                return best_move;
+            }
+        }
+        
+        // Fallback to random if AI fails or board cast fails
         auto matrix = board->get_board_matrix();
-
         vector<pair<int, int>> choices;
         for (int r = 0; r < board->get_rows(); ++r) {
             for (int c = 0; c < board->get_columns(); ++c) {
