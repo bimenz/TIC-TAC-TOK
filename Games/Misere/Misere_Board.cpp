@@ -1,44 +1,52 @@
 
 #include "Misere_Board.h"
 
-Misere_Board::Misere_Board() : Board(3, 3) {
+Misere_Board::Misere_Board() : Board(3, 3)
+{
   // Initialize all cells with blank_symbol
-  for (auto& row : board)
-    for (auto& cell : row)
+  for (auto &row : board)
+    for (auto &cell : row)
       cell = blank_symbol;
 }
 
-bool Misere_Board::update_board(Move<char>* move) {
+bool Misere_Board::update_board(Move<char> *move)
+{
   int x = move->get_x();
   int y = move->get_y();
   char mark = move->get_symbol();
 
   // Validate move and apply if valid
   if (!(x < 0 || x >= rows || y < 0 || y >= columns) &&
-      (board[x][y] == blank_symbol || mark == 0)) {
+      (board[x][y] == blank_symbol || mark == 0))
+  {
 
-    if (mark == 0) { // Undo move
+    if (mark == 0)
+    { // Undo move
       n_moves--;
       board[x][y] = blank_symbol;
     }
-    else {         // Apply move
+    else
+    { // Apply move
       n_moves++;
       board[x][y] = toupper(mark);
     }
     return true;
-      }
+  }
   return false;
 }
 
-bool Misere_Board::is_lose(Player<char>* player) {
-  const char sym = player->get_symbol();
+bool Misere_Board::is_lose(Player<char> *player)
+{
+  const char sym = toupper(player->get_symbol());
 
-  auto all_equal = [&](char a, char b, char c) {
+  auto all_equal = [&](char a, char b, char c)
+  {
     return a == b && b == c && a != blank_symbol;
   };
 
   // Check rows and columns
-  for (int i = 0; i < rows; ++i) {
+  for (int i = 0; i < rows; ++i)
+  {
     if ((all_equal(board[i][0], board[i][1], board[i][2]) && board[i][0] == sym) ||
         (all_equal(board[0][i], board[1][i], board[2][i]) && board[0][i] == sym))
       return true;
@@ -52,10 +60,12 @@ bool Misere_Board::is_lose(Player<char>* player) {
   return false;
 }
 
-bool Misere_Board::is_draw(Player<char>* player) {
+bool Misere_Board::is_draw(Player<char> *player)
+{
   return (n_moves == 9 && !is_lose(player));
 }
 
-bool Misere_Board::game_is_over(Player<char>* player) {
+bool Misere_Board::game_is_over(Player<char> *player)
+{
   return is_lose(player) || is_draw(player);
 }

@@ -74,7 +74,8 @@ bool NumXO_Board::game_is_over(Player<int> *player)
   return (is_win(player) || is_draw(player));
 }
 
-bool NumXO_Board::is_num_available(int num) const {
+bool NumXO_Board::is_num_available(int num) const
+{
   return (num >= 1 && num <= 9 && used_nums.count(num) == 0);
 }
 

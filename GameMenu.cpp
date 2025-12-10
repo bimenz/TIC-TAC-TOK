@@ -1,8 +1,10 @@
 #include "GameLauncher.h"
+
 using namespace std;
 
-int main(){
-	vector<string> GameNames={"InfinityXO","ConnectFour","PyramidXO","Misere", "SUS", "FourByFour"};
+int main() {
+	vector<string> GameNames={"InfinityXO","ConnectFour","PyramidXO","Misere", "SUS", "FourByFour",
+		"Numerical XO","Diamond","Memory"};
 
 	int choice,exit=0;
 
@@ -43,6 +45,15 @@ int main(){
 
 			case 6:
 				launchFourByFour();
+				break;
+			case 7:
+				launchNumXO();
+				break;
+			case 8:
+				launchDiamond();
+				break;
+			case 9:
+				launchMemory();
 				break;
 
 			default:

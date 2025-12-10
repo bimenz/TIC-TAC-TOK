@@ -10,7 +10,8 @@ using namespace std;
 
 NumXO_UI::NumXO_UI() : UI<int>("Welcome to Numerical Tic-Tac-Toe!", 3) {}
 
-Player<int> **NumXO_UI::setup_players() {
+Player<int> **NumXO_UI::setup_players()
+{
   auto **players = new Player<int> *[2];
   vector<string> type_options = {"Human", "Computer"};
 
@@ -27,7 +28,7 @@ Player<int> **NumXO_UI::setup_players() {
 Player<int> *NumXO_UI::create_player(string &name, const int num, const PlayerType type)
 {
   // Create player based on type & set of nums
-  cout << "Creating " << (type == PlayerType::HUMAN ? "human" : "computer") << " player: " << name << " (" << (num % 2 == 1? "odd" : "even") << ")\n";
+  cout << "Creating " << (type == PlayerType::HUMAN ? "human" : "computer") << " player: " << name << " (" << (num % 2 == 1 ? "odd" : "even") << ")\n";
 
   return new Player<int>(name, num, type);
 }
@@ -45,15 +46,17 @@ Move<int> *NumXO_UI::get_move(Player<int> *player)
 
     print_available_nums(available);
 
+    cout << "Please enter your move x, y (0 to 2) and a number:\n";
+
     cin >> x >> y >> num;
 
     // check number input
-    if (available.find(num) == available.end()) {
+    if (available.find(num) == available.end())
+    {
       cout << "Invalid number! \n";
 
       return get_move(player);
     }
-
   }
   else if (player->get_type() == PlayerType::COMPUTER)
   {
@@ -64,11 +67,14 @@ Move<int> *NumXO_UI::get_move(Player<int> *player)
   }
   return new Move<int>(x, y, num);
 }
-void NumXO_UI::print_available_nums(si s) {
+void NumXO_UI::print_available_nums(si s)
+{
   cout << "Available numbers: { ";
   bool first = true;
-  for (const auto &num : s) {
-    if (!first) cout << ", ";
+  for (const auto &num : s)
+  {
+    if (!first)
+      cout << ", ";
     cout << num;
     first = false;
   }
