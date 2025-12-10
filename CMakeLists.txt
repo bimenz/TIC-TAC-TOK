@@ -18,10 +18,14 @@ add_executable(Game
     "Games/NumXO/NumXO_UI.cpp"
     "Games/NumXO/NumXO_Board.cpp"
     "Games/SUS/SUS_Board.cpp"
-	"Games/SUS/SUS_UI.cpp"
-	"Games/FourByFour/FourByFour_UI.cpp"
+	  "Games/SUS/SUS_UI.cpp"
+	  "Games/FourByFour/FourByFour_UI.cpp"
     "Games/FourByFour/FourByFour_Board.cpp"
     "Games/FourByFour/FourByFour_AI.cpp"
+    "Games/WordXO/WordXO_Board.cpp"
+    "Games/WordXO/WordXO_UI.cpp"
+    "Games/UltimateXO/Ultimate_Board.cpp"
+    "Games/UltimateXO/Ultimate_UI.cpp"
     "Games/Diamond/Diamond_Board.cpp"
     "Games/Diamond/Diamond_UI.cpp"
     "Games/Memory/Memory_Board.cpp"
@@ -33,4 +37,17 @@ add_executable(Game
 target_include_directories(Game PRIVATE
     ${CMAKE_SOURCE_DIR}
 )
+
+## Non-interactive unit test for WordXO dictionary loader
+#add_executable(wordxo_dict_test
+#    "Games/WordXO/wordxo_dict_test.cpp"
+#    "Games/WordXO/WordXO_Board.cpp"
+#)
+#
+#target_include_directories(wordxo_dict_test PRIVATE
+#    ${CMAKE_SOURCE_DIR}
+#)
+#
+#enable_testing()
+#add_test(NAME wordxo_dict_test COMMAND wordxo_dict_test)
 

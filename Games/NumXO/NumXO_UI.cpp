@@ -37,7 +37,7 @@ Move<int> *NumXO_UI::get_move(Player<int> *player)
 {
   int x, y, num;
 
-  const auto *board = dynamic_cast<NumXO_Board *>(player->get_board_ptr()); // pointer to the board (to get available nums)
+  const auto *board = dynamic_cast<NumXO_Board *>(player->get_board_ptr()); // Pointer to the board (to get available nums)
 
   si available = board->get_available_nums(player);
 
@@ -50,7 +50,7 @@ Move<int> *NumXO_UI::get_move(Player<int> *player)
 
     cin >> x >> y >> num;
 
-    // check number input
+    // Check number input
     if (available.find(num) == available.end())
     {
       cout << "Invalid number! \n";
@@ -62,7 +62,7 @@ Move<int> *NumXO_UI::get_move(Player<int> *player)
   {
     x = rand() % player->get_board_ptr()->get_rows();
     y = rand() % player->get_board_ptr()->get_columns();
-    const auto it = next(available.begin(), rand() % available.size()); // moves the iterator by random number from [0, available.size]
+    const auto it = next(available.begin(), rand() % available.size()); // Moves the iterator by random number from [0, available.size]
     num = *it;
   }
   return new Move<int>(x, y, num);
