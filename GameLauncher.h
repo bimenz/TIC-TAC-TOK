@@ -106,16 +106,6 @@ inline void launchNumXO()
     cleanup(xo_board, players, game_ui);
 }
 
-inline void launchSUS()
-{
-    UI<char> *game_ui = new SUS_UI();
-    Board<char> *xo_board = new SUS_Board();
-    Player<char> **players = game_ui->setup_players();
-    GameManager<char> x_o_game(xo_board, players, game_ui);
-    x_o_game.run();
-    cleanup(xo_board, players, game_ui);
-}
-
 inline void launchMemory()
 {
     UI<char> *game_ui = new Memory_UI();
@@ -129,8 +119,8 @@ inline void launchMemory()
 inline void launchDiamond()
 {
     UI<char> *game_ui = new Diamond_UI();
-    Board<char>* xo_board = new Diamond_Board();
-    Player<char>** players = game_ui->setup_players();
+    Board<char> *xo_board = new Diamond_Board();
+    Player<char> **players = game_ui->setup_players();
     GameManager<char> x_o_game(xo_board, players, game_ui);
     x_o_game.run();
     cleanup(xo_board, players, game_ui);
