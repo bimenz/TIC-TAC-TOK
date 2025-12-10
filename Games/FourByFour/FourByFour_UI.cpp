@@ -1,4 +1,5 @@
 #include "FourByFour_UI.h"
+#include "FourByFour_AI.h"
 
 #include <array>
 #include <cctype>
@@ -77,6 +78,26 @@ Move<char>* FourByFour_UI::get_move(Player<char>* player) {
     auto matrix = board->get_board_matrix();
 
     if (player->get_type() == PlayerType::COMPUTER) {
+        auto* concrete_board = dynamic_cast<FourByFour_Board*>(board);
+        char opp_symbol = (symbol == 'X') ? 'O' : 'X';
+        Player<char> temp_opp("Opponent", opp_symbol, PlayerType::HUMAN);
+
+        FourByFour_Move* ai_move = FourByFour_AI::get_best_move(
+            concrete_board,
+            player,
+            &temp_opp,
+            FourByFour_AI::DEFAULT_DEPTH
+        );
+
+        if (ai_move != nullptr) {
+            cout << player->get_name() << " moves from ("
+                 << ai_move->get_src_x() << ", " << ai_move->get_src_y()
+                 << ") to (" << ai_move->get_dst_x() << ", " << ai_move->get_dst_y() << ").\n";
+            return ai_move;
+        }
+
+        // Fallback to random if AI returns null (shouldn't happen)
+        cout << "AI found no moves, falling back to random.\n";
         vector<tuple<int, int, const Direction*>> options;
 
         for (int x = 0; x < matrix.size(); x++) {
@@ -98,7 +119,7 @@ Move<char>* FourByFour_UI::get_move(Player<char>* player) {
         int dx = sx + dir->dx;
         int dy = sy + dir->dy;
 
-        cout << player->get_name() << " moves (" << sx << ", " << sy << ") "
+        cout << player->get_name() << " (random) moves (" << sx << ", " << sy << ") "
              << dir->label << " to (" << dx << ", " << dy << ").\n";
 
         return new FourByFour_Move(sx, sy, dx, dy, symbol);

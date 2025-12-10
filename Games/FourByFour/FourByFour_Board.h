@@ -28,4 +28,8 @@ public:
     bool is_draw(Player<char>* player) override;
 
     bool game_is_over(Player<char>* player) override;
+
+    void set_last_move(int x, int y) {
+        lst_move = {x, y};
+    }
 };
