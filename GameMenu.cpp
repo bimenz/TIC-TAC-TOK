@@ -7,7 +7,7 @@ using namespace std;
 
 int main(){
     srand(time(0));
-    vector<string> GameNames={"InfinityXO","ConnectFour","PyramidXO","Misere", "SUS","Numerical XO","Diamond","Memory", "UltimateXO"};
+    vector<string> GameNames={"InfinityXO","ConnectFour","PyramidXO","Misere", "SUS", "Word XO", "Numerical XO", "Diamond","Memory", "UltimateXO"};
     int choice,exit=0;
     while(!exit){
         cout<<"\nChoose a Game\n";
@@ -37,15 +37,18 @@ int main(){
             launchSUS();
             break;
         case 6:
-            launchNumXO();
+            launchWordXO();
             break;
         case 7:
-            launchDiamond();
+            launchNumXO();
             break;
         case 8:
-            launchMemory();
+            launchDiamond();
             break;
         case 9:
+            launchMemory();
+            break;
+        case 10:
             launchUltimateXO();
             break;
 
