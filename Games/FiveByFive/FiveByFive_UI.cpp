@@ -5,7 +5,7 @@
 
 using namespace std;
 
-FiveByFive_UI::FiveByFive_UI() : UI<char>("Welcome to FiveByFive TIC TAK TOE", 3) {}
+FiveByFive_UI::FiveByFive_UI() : UI<char>("Welcome to 5x5 Tic-Tac-Toe", 3) {}
 
 /**
  * The function creates a player object based on the provided name, symbol, and player type.
