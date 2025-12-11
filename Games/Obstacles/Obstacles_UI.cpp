@@ -35,6 +35,6 @@ Move<char> *Obstacles_UI::get_move(Player<char> *player)
     return new Move<char>(x, y, player->get_symbol());
 }
 
-void Obstacles_UI::display_board_matrix(const vector<vector<char>>& matrix) const {
-    Display::display_board(matrix, BoardShape::ULTIMATE, 'X', 'O', '.');
-}
+// void Obstacles_UI::display_board_matrix(const vector<vector<char>>& matrix) const {
+//     Display::display_board(matrix, BoardShape::ULTIMATE, 'X', 'O', '.');
+// }
