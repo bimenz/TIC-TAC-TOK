@@ -16,7 +16,3 @@ CMakeCache.txt
 
 # Ignore binaries
 bin/
-
-# Ignore Doxygen docs files
-docs/
-Doxyfile

@@ -1,0 +1,29 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_board.html" title=" " alt="" coords="5,301,110,327"/>
+<area shape="rect" id="Node000001" href="$class_connect_four___board.html" title="Manages the 7x6 board and game logic for Connect Four." alt="" coords="158,5,295,31"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="59,285,67,234,83,168,112,100,132,68,156,40,174,29,171,34,159,44,136,72,117,103,88,170,72,235,64,286"/>
+<area shape="rect" id="Node000002" href="$class_diamond___board.html" title="Manages the game logic and state for the Diamond game." alt="" coords="169,55,284,80"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="61,286,72,243,90,190,118,137,135,112,156,89,175,79,172,83,159,94,139,115,122,139,95,192,77,244,66,287"/>
+<area shape="rect" id="Node000003" href="$class_five_by_five___board.html" title="Implements the 5x5 Tic&#45;Tac&#45;Toe game board with connection counting logic." alt="" coords="162,104,290,130"/>
+<area shape="poly" id="edge3_Node000000_Node000003" title=" " alt="" coords="65,286,78,252,98,213,124,173,156,139,176,128,173,132,159,143,128,177,102,216,83,254,70,287"/>
+<area shape="rect" id="Node000004" href="$class_four_by_four___board.html" title="Manages the 4x4 board state and game rules." alt="" coords="161,153,292,179"/>
+<area shape="poly" id="edge4_Node000000_Node000004" title=" " alt="" coords="71,287,106,237,130,211,156,188,179,177,175,182,159,192,133,215,110,240,76,289"/>
+<area shape="rect" id="Node000005" href="$class_i_n_f___board.html" title="Game board implementation for Infinity XO variant." alt="" coords="184,203,268,228"/>
+<area shape="poly" id="edge5_Node000000_Node000005" title=" " alt="" coords="82,290,117,263,156,237,185,226,182,230,159,242,120,267,87,293"/>
+<area shape="rect" id="Node000006" href="$class_memory___board.html" title="Game board implementation for Memory Tic&#45;Tac&#45;Toe variant." alt="" coords="172,252,281,278"/>
+<area shape="poly" id="edge6_Node000000_Node000006" title=" " alt="" coords="117,294,181,276,178,280,120,299"/>
+<area shape="rect" id="Node000007" href="$class_misere___board.html" title="Game board implementation for Misere Tic&#45;Tac&#45;Toe variant." alt="" coords="176,301,277,327"/>
+<area shape="poly" id="edge7_Node000000_Node000007" title=" " alt="" coords="124,312,177,313,173,316,126,317"/>
+<area shape="rect" id="Node000008" href="$class_obstacles___board.html" title="Game board implementation for Obstacles Tic&#45;Tac&#45;Toe variant." alt="" coords="166,351,287,376"/>
+<area shape="poly" id="edge8_Node000000_Node000008" title=" " alt="" coords="118,329,182,349,177,351,119,334"/>
+<area shape="rect" id="Node000009" href="$class_pyramid___board.html" title="Game board implementation for Pyramid Tic&#45;Tac&#45;Toe variant." alt="" coords="171,400,282,426"/>
+<area shape="poly" id="edge9_Node000000_Node000009" title=" " alt="" coords="84,334,120,361,159,386,184,398,179,400,156,391,117,366,85,340"/>
+<area shape="rect" id="Node000010" href="$class_s_u_s___board.html" title="Game board implementation for SUS (suspicion) Tic&#45;Tac&#45;Toe variant." alt="" coords="181,449,272,475"/>
+<area shape="poly" id="edge10_Node000000_Node000010" title=" " alt="" coords="74,338,110,388,133,414,159,436,183,450,178,451,156,440,130,418,106,392,74,343"/>
+<area shape="rect" id="Node000011" href="$class_ultimate___board.html" title="Game board implementation for Ultimate Tic&#45;Tac&#45;Toe meta&#45;game variant." alt="" coords="171,499,282,524"/>
+<area shape="poly" id="edge11_Node000000_Node000011" title=" " alt="" coords="68,339,83,374,102,413,128,452,159,485,177,498,172,498,156,490,124,455,98,415,78,376,68,345"/>
+<area shape="rect" id="Node000012" href="$class_word_x_o___board.html" title="Game board implementation for WordXO (word&#45;based) Tic&#45;Tac&#45;Toe variant." alt="" coords="171,548,282,574"/>
+<area shape="poly" id="edge12_Node000000_Node000012" title=" " alt="" coords="64,340,77,384,95,436,122,489,139,513,159,535,176,547,171,547,156,539,135,517,118,492,90,438,72,386,64,345"/>
+<area shape="rect" id="Node000013" href="$class_x___o___board.html" title="Game board implementation for standard Tic&#45;Tac&#45;Toe variant." alt="" coords="182,597,270,623"/>
+<area shape="poly" id="edge13_Node000000_Node000013" title=" " alt="" coords="62,340,72,394,88,458,117,526,136,557,159,584,184,601,179,601,156,588,132,560,112,528,83,460,67,395,61,345"/>
+</map>

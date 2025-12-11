@@ -1,0 +1,7 @@
+<map id="FourByFour_Move" name="FourByFour_Move">
+<area shape="rect" id="Node000001" title="Represents a movement action from one cell to another." alt="" coords="5,462,144,630"/>
+<area shape="rect" id="Node000002" href="$class_move.html" title=" " alt="" coords="25,244,124,412"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,425,77,462,72,461,74,430"/>
+<area shape="rect" id="Node000003" href="$class_move.html" title="Represents a single move in a board game." alt="" coords="25,5,124,173"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="75,185,77,245,72,244,75,191"/>
+</map>
