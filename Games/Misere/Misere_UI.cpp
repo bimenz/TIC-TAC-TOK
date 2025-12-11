@@ -3,6 +3,8 @@
 #include <iomanip>
 #include "Misere_UI.h"
 #include "Misere_AI.h"
+#include "../../Display.h"
+
 
 Misere_UI::Misere_UI() : UI<char>("Welcome to Misere Tic-Tac-Toe!", 3)
 {
@@ -44,4 +46,8 @@ Move<char> *Misere_UI::get_move(Player<char> *player)
     }
   }
   return new Move<char>(x, y, player->get_symbol());
+}
+
+void Misere_UI::display_board_matrix(const vector<vector<char>>& matrix) const {
+    Display::display_board(matrix, BoardShape::RECTANGLE, 'X', 'O', '.');
 }

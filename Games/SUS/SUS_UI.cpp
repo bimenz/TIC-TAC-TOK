@@ -2,6 +2,7 @@
 #include <iomanip>
 #include <cctype> // for toupper()
 #include "SUS_UI.h"
+#include "../../Display.h"
 
 using namespace std;
 
@@ -47,4 +48,8 @@ Move<char> *SUS_UI::get_move(Player<char> *player)
         y = rand() % player->get_board_ptr()->get_columns();
     }
     return new Move<char>(x, y, player->get_symbol());
+}
+
+void SUS_UI::display_board_matrix(const vector<vector<char>>& matrix) const {
+    Display::display_board(matrix, BoardShape::RECTANGLE, 'S', 'U', '.');
 }
