@@ -5,7 +5,7 @@ using namespace std;
 int main()
 {
     srand(time(0));
-    vector<string> GameNames = {"InfinityXO", "ConnectFour", "PyramidXO", "Misere", "SUS", "Word XO", "Numerical XO", "Diamond", "Memory", "FourByFour", "UltimateXO"};
+    vector<string> GameNames = {"InfinityXO", "ConnectFour", "PyramidXO", "Misere", "SUS", "Word XO", "Numerical XO", "Diamond", "Memory", "FourByFour", "UltimateXO", "FiveByFive"};
     int choice, exit = 0;
     while (!exit)
     {
@@ -53,6 +53,9 @@ int main()
             break;
         case 11:
             launchUltimateXO();
+            break;
+        case 12:
+            launchFiveByFive();
             break;
 
         default:

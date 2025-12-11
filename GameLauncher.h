@@ -12,7 +12,7 @@
 #include "Games/UltimateXO/Ultimate.h"
 #include "Games/Diamond/Diamond.h"
 #include "Games/Memory/Memory.h"
-
+#include "Games/FiveByFive/FiveByFive.h"
 using namespace std;
 
 template <typename T>
@@ -75,6 +75,16 @@ inline void launchConnectFour()
     Board<char> *xo_board = new ConnectFour_Board();
     Player<char> **players = game_ui->setup_players();
     GameManager<char> x_o_game(xo_board, players, game_ui);
+    x_o_game.run();
+    cleanup(xo_board, players, game_ui);
+}
+
+inline void launchNumXO()
+{
+    UI<int> *game_ui = new NumXO_UI();
+    Board<int> *xo_board = new NumXO_Board();
+    Player<int> **players = game_ui->setup_players();
+    GameManager x_o_game(xo_board, players, game_ui);
     x_o_game.run();
     cleanup(xo_board, players, game_ui);
 }
@@ -151,6 +161,17 @@ inline void launchUltimateXO()
     Board<char> *xo_board = new Ultimate_Board();
     Player<char> **players = game_ui->setup_players();
     GameManager<char> x_o_game(xo_board, players, game_ui);
+    x_o_game.run();
+    cleanup(xo_board, players, game_ui);
+}
+
+
+inline void launchFiveByFive()
+{
+    UI<char> *game_ui = new FiveByFive_UI();
+    Board<char> *xo_board = new FiveByFive_Board();
+    Player<char> **players = game_ui->setup_players();
+    GameManager x_o_game(xo_board, players, game_ui);
     x_o_game.run();
     cleanup(xo_board, players, game_ui);
 }
