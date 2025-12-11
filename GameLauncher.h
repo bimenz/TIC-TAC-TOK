@@ -79,16 +79,6 @@ inline void launchConnectFour()
     cleanup(xo_board, players, game_ui);
 }
 
-inline void launchNumXO()
-{
-    UI<int> *game_ui = new NumXO_UI();
-    Board<int> *xo_board = new NumXO_Board();
-    Player<int> **players = game_ui->setup_players();
-    GameManager x_o_game(xo_board, players, game_ui);
-    x_o_game.run();
-    cleanup(xo_board, players, game_ui);
-}
-
 inline void launchSUS()
 {
     UI<char> *game_ui = new SUS_UI();
