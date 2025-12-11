@@ -1,0 +1,20 @@
+<map id="Games/UltimateXO/Ultimate_Board.cpp" name="Games/UltimateXO/Ultimate_Board.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="187,5,375,46"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,241,77,267"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="222,48,184,69,145,96,115,128,90,164,54,229,50,226,85,161,111,124,142,92,181,64,226,45"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="289,241,356,267"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="289,44,307,100,322,167,325,227,321,225,317,168,302,101,287,49"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="383,94,443,120"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="314,44,382,85,377,86,314,49"/>
+<area shape="rect" id="Node000005" href="$_ultimate___board_8h.html" title="Implementation of the Ultimate (9x9) Tic&#45;Tac&#45;Toe Board." alt="" coords="156,94,278,120"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="267,45,238,84,234,80,263,48"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="106,241,163,267"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="175,122,144,141,129,154,117,169,112,183,112,198,122,228,117,227,107,198,107,182,112,166,125,150,141,136,179,119"/>
+<area shape="rect" id="Node000007" href="$_board_game___classes_8h.html" title=" " alt="" coords="127,168,307,193"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="219,118,219,153,215,151,215,122"/>
+<area shape="poly" id="edge9_Node000007_Node000002" title=" " alt="" coords="188,196,86,238,84,233,186,191"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="236,191,295,232,289,232,234,196"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="205,193,161,233,158,229,200,195"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="190,241,244,267"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="219,192,219,227,215,224,215,195"/>
+</map>

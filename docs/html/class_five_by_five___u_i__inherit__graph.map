@@ -1,0 +1,7 @@
+<map id="FiveByFive_UI" name="FiveByFive_UI">
+<area shape="rect" id="Node000001" title="Handles user interaction for the 5x5 Tic&#45;Tac&#45;Toe game." alt="" coords="26,604,153,731"/>
+<area shape="rect" id="Node000002" href="$class_u_i.html" title=" " alt="" coords="5,326,174,555"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,567,92,605,87,604,89,572"/>
+<area shape="rect" id="Node000003" href="$class_u_i.html" title="Base class for handling user interface and input/output." alt="" coords="5,5,174,255"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="90,267,92,326,87,326,90,272"/>
+</map>
