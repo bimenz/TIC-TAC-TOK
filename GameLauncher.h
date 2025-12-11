@@ -13,6 +13,8 @@
 #include "Games/Diamond/Diamond.h"
 #include "Games/Memory/Memory.h"
 #include "Games/FiveByFive/FiveByFive.h"
+#include "Games/Obstacles/Obstacles.h"
+
 using namespace std;
 
 template <typename T>
@@ -165,3 +167,13 @@ inline void launchFiveByFive()
     x_o_game.run();
     cleanup(xo_board, players, game_ui);
 }
+inline void launchObstacles()
+{
+    UI<char> *game_ui = new Obstacles_UI();
+    Board<char> *xo_board = new Obstacles_Board();
+    Player<char> **players = game_ui->setup_players();
+    GameManager x_o_game(xo_board, players, game_ui);
+    x_o_game.run();
+    cleanup(xo_board, players, game_ui);
+}
+

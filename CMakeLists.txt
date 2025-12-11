@@ -33,6 +33,8 @@ add_executable(Game
     "Games/Memory/Memory_UI.cpp"
     "Games/FiveByFive/FiveByFive_Board.cpp"
     "Games/FiveByFive/FiveByFive_UI.cpp"
+    "Games/Obstacles/Obstacles_Board.cpp"
+    "Games/Obstacles/Obstacles_UI.cpp"
 )
 
 
