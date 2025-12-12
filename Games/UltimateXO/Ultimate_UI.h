@@ -24,33 +24,23 @@ class Ultimate_UI : public UI<char>
 {
 
 private:
-    /**
-     * @brief ANSI color codes for the 9 sub-boards
-     *
-     * Assigns a distinct background color to each of the 3x3 zones
-     * (Top-Left, Top-Center, etc.) to visually separate them.
-     */
-    const vector<string> board_colors = {
-        "\033[48;5;17m", // Dark Blue (top-left)
-        "\033[48;5;22m", // Dark Green (top-center)
-        "\033[48;5;52m", // Dark Red (top-right)
-        "\033[48;5;58m", // Dark Orange (middle-left)
-        "\033[48;5;53m", // Purple (middle-center)
-        "\033[48;5;54m", // Violet (middle-right)
-        "\033[48;5;24m", // Cyan (bottom-left)
-        "\033[48;5;94m", // Brown (bottom-center)
-        "\033[48;5;89m"  // Magenta (bottom-right)
-    };
-    const string reset_color = "\033[0m"; ///< Resets terminal color
-    const string text_color = "\033[97m"; ///< Bright white for text visibility
+    // // ANSI color codes for each small board (9 different colors)
+    // const vector<string> board_colors = {
+    //     "\033[48;5;17m", // Dark Blue (top-left)
+    //     "\033[48;5;22m", // Dark Green (top-center)
+    //     "\033[48;5;52m", // Dark Red (top-right)
+    //     "\033[48;5;58m", // Dark Orange (middle-left)
+    //     "\033[48;5;53m", // Purple (middle-center)
+    //     "\033[48;5;54m", // Violet (middle-right)
+    //     "\033[48;5;24m", // Cyan (bottom-left)
+    //     "\033[48;5;94m", // Brown (bottom-center)
+    //     "\033[48;5;89m"  // Magenta (bottom-right)
+    // };
+    // const string reset_color = "\033[0m";
+    // const string text_color = "\033[97m"; // Bright white for text
 
-    /**
-     * @brief Determines the color index for a specific cell (row, col)
-     * @param row Global row index (0-8)
-     * @param col Global col index (0-8)
-     * @return The ANSI string for the background color
-     */
-    string get_cell_color(int row, int col) const;
+    // // Helper function to get color for a cell
+    // string get_cell_color(int row, int col) const;
 
 public:
     /**

@@ -51,4 +51,6 @@ public:
      * wish to place their symbol.
      */
     virtual Move<char> *get_move(Player<char> *player);
+
+    virtual void display_board_matrix(const vector<vector<char>> &matrix) const;
 };

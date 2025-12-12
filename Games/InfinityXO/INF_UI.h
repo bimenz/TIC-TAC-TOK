@@ -40,15 +40,7 @@ public:
      */
     Player<char> *create_player(string &name, char symbol, PlayerType type);
 
-    /**
-     * @brief Prompts the user for a move
-     * @param player Pointer to the current player
-     * @return Pointer to the Move object
-     *
-     * @details
-     * Prompts for coordinates. Since pieces might disappear, the UI
-     * might need to inform the user of this mechanic (via display messages)
-     * although the logic is handled in the Board class.
-     */
-    virtual Move<char> *get_move(Player<char> *player);
+    virtual Move<char>* get_move(Player<char>* player);
+    virtual void display_board_matrix(const vector<vector<char>> &matrix) const;
+
 };

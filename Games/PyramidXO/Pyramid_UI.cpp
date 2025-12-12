@@ -1,5 +1,6 @@
 #include "Pyramid_UI.h"
 #include "Pyramid_AI.h"
+#include "../../Display.h"
 
 #include <iostream>
 #include <limits>
@@ -67,11 +68,8 @@ Move<char> *Pyramid_UI::get_move(Player<char> *player)
     int x = 0;
     int y = 0;
 
-    if (player->get_type() == PlayerType::HUMAN)
-    {
-        cout << "\nEnter row (0-2) and column (0-4). "
-                "Only the pyramid cells are valid (top center, middle trio, base five).\n";
-        cout << "Row Column: ";
+    if (player->get_type() == PlayerType::HUMAN) {
+        cout << "\nEnter row (0-2) and column (0-4) : ";
         cin >> x >> y;
 
         while (!cin)
@@ -130,4 +128,8 @@ Move<char> *Pyramid_UI::get_move(Player<char> *player)
     }
 
     return new Move<char>(x, y, player->get_symbol());
+}
+
+void Pyramid_UI::display_board_matrix(const vector<vector<char>> &matrix) const{
+    Display::display_board(matrix, BoardShape::PYRAMID, 'X', 'O', '.');
 }

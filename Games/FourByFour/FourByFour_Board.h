@@ -31,8 +31,8 @@ using namespace std;
 class FourByFour_Board : public Board<char>
 {
 private:
-    char blank_symbol = '.';            ///< Symbol representing an empty cell
-    pair<int, int> lst_move = {-1, -1}; ///< Stores coordinates of the last move executed
+    char blank_symbol = ' ';
+    pair<int,int> lst_move={-1,-1};
 
     /**
      * @brief Pre-calculates all possible winning lines

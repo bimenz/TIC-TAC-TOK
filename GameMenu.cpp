@@ -12,9 +12,9 @@ int main()
         cout << "\nChoose a Game :\n\n";
         for (int i = 0; i < GameNames.size(); i++)
         {
-            cout << ((i + 1) / 10 < 1 ? "0" : "") << i + 1 << '.' << GameNames[i] << '\n';
+            cout << ((i + 1) / 10 < 1 ? "0" : "") << i + 1 << ") " << GameNames[i] << '\n';
         }
-        cout << "00.exit\n\n";
+        cout << "00) exit\n\n";
         cin >> choice;
         switch (choice)
         {

@@ -32,23 +32,8 @@ using namespace std;
 class Diamond_Board : public Board<char>
 {
 private:
-    /**
-     * @brief Character used to represent an empty cell on the board
-     *
-     * Unlike other variants that use ' ', this game uses '.' for better
-     * visual distinction in the diamond shape.
-     */
-    char blank_symbol = '.';
-
-    /**
-     * @brief Stores the coordinates of the most recent move
-     *
-     * Used to optimize `is_win()` by checking for victory conditions
-     * originating only from the newly placed piece.
-     * Format: {row, col}
-     */
-    pair<int, int> lst_move;
-
+    char blank_symbol = ' '; ///< Character used to represent an empty cell on the board.
+    pair<int,int> lst_move;
 public:
     /**
      * @brief Constructs the Diamond game board

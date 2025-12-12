@@ -43,14 +43,7 @@ public:
      */
     Player<char> *create_player(string &name, char symbol, PlayerType type) override;
 
-    /**
-     * @brief Prompts user for a move
-     * @param player The current player
-     * @return Pointer to a new Move object
-     *
-     * @details
-     * For Human players: Prompts for Source X, Source Y, Dest X, Dest Y.
-     * For Computer players: Calls the AI engine to generate a move.
-     */
-    Move<char> *get_move(Player<char> *player) override;
+    Move<char>* get_move(Player<char>* player) override;
+    
+    virtual void display_board_matrix(const vector<vector<char>> &matrix) const;
 };

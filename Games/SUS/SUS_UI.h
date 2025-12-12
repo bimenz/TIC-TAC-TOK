@@ -16,4 +16,6 @@ public:
     Player<char> **setup_players();
 
     virtual Move<char> *get_move(Player<char> *player);
+virtual void display_board_matrix(const vector<vector<char>> &matrix) const;
+
 };

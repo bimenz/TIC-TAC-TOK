@@ -56,4 +56,5 @@ public:
      * validation or user guidance to ensure they select valid cells.
      */
     virtual Move<char> *get_move(Player<char> *player);
+    virtual void display_board_matrix(const vector<vector<char>> &matrix) const;
 };

@@ -2,6 +2,7 @@
 #include <iomanip>
 #include <cctype> // for toupper()
 #include "INF_UI.h"
+#include "../../Display.h"
 
 using namespace std;
 
@@ -84,5 +85,9 @@ Move<char> *INF_UI::get_move(Player<char> *player)
         x = rand() % player->get_board_ptr()->get_rows();
         y = rand() % player->get_board_ptr()->get_columns();
     }
-    return new Move<char>(x, y, player->get_symbol()); ///< Return move with player's symbol
+    return new Move<char>(x, y, player->get_symbol());
+}
+
+void INF_UI::display_board_matrix(const vector<vector<char>>& matrix) const {
+    Display::display_board(matrix, BoardShape::RECTANGLE, 'X', 'O', ' ');
 }

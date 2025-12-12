@@ -5,6 +5,7 @@
 #include <algorithm> // For std::next
 #include "NumXO_UI.h"
 #include "NumXO_Board.h"
+#include "../../Display.h"
 
 using namespace std;
 
@@ -139,4 +140,9 @@ void NumXO_UI::print_available_nums(si s)
     first = false;
   }
   cout << " }\n";
+}
+
+void NumXO_UI::display_board_matrix(const vector<vector<int>> &matrix) const
+{
+  Display::display_numerical(matrix, 0);
 }

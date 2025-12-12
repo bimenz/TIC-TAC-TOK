@@ -2,7 +2,7 @@
 #include <iomanip>
 #include <cctype>
 #include "SUS_UI.h"
-#include "SUS_AI.h"
+#include "../../Display.h"
 
 using namespace std;
 
@@ -102,4 +102,8 @@ Move<char> *SUS_UI::get_move(Player<char> *player)
         }
     }
     return new Move<char>(x, y, player->get_symbol());
+}
+
+void SUS_UI::display_board_matrix(const vector<vector<char>>& matrix) const {
+    Display::display_board(matrix, BoardShape::RECTANGLE, 'S', 'U', ' ');
 }

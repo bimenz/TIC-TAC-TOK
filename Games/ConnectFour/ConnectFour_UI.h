@@ -44,15 +44,7 @@ public:
      */
     Player<char> *create_player(string &name, char symbol, PlayerType type);
 
-    /**
-     * @brief Prompts the user for a move
-     * @param player Pointer to the current player
-     * @return Pointer to the Move object containing the selected column
-     *
-     * @note Even though the Move object typically stores (x, y), Connect 4 users
-     * usually only input the column. This method should handle prompting for the
-     * column index and packing it into the Move structure correctly for the Board
-     * to process.
-     */
-    virtual Move<char> *get_move(Player<char> *player);
+    virtual Move<char>* get_move(Player<char>* player);
+
+    virtual void display_board_matrix(const vector<vector<char>> &matrix) const;
 };

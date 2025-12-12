@@ -71,4 +71,6 @@ public:
    * @param s The set of integers to display
    */
   static void print_available_nums(si s);
+
+  virtual void display_board_matrix(const vector<vector<int>>& matrix) const;
 };

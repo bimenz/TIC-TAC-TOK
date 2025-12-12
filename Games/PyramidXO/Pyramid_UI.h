@@ -39,14 +39,6 @@ public:
      */
     Player<char> *create_player(string &name, char symbol, PlayerType type) override;
 
-    /**
-     * @brief Prompts for a move
-     * @param player The current player
-     * @return Pointer to the Move object
-     *
-     * @details
-     * - Human: Prompts for row and column. Checks against valid ranges for the pyramid.
-     * - Computer: Calls Pyramid_AI to generate the move.
-     */
-    Move<char> *get_move(Player<char> *player) override;
+    Move<char>* get_move(Player<char>* player) override;
+    virtual void display_board_matrix(const vector<vector<char>> &matrix) const;
 };

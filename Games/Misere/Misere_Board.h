@@ -33,10 +33,7 @@
 class Misere_Board : public Board<char>
 {
 private:
-  /**
-   * @brief Character used to represent an empty cell on the board.
-   */
-  char blank_symbol = '.';
+  char blank_symbol = ' '; ///< Character used to represent an empty cell on the board.
 
 public:
   /**

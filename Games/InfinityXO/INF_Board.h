@@ -33,24 +33,9 @@ using namespace std;
 class INF_Board : public Board<char>
 {
 private:
-    /**
-     * @brief Character used to represent an empty cell
-     */
-    char blank_symbol = '.';
-
-    /**
-     * @brief Queue to track the history of moves
-     *
-     * Stores coordinates {x, y} of moves in the order they were made.
-     * This allows the game to identify and remove the oldest piece when necessary.
-     */
-    queue<pair<int, int>> q;
-
-    /**
-     * @brief Counter for the current number of active moves
-     */
-    int count = 0;
-
+    char blank_symbol = ' '; ///< Character used to represent an empty cell on the board.
+    queue<pair<int,int>>q;
+    int count=0;
 public:
     /**
      * @brief Constructs an Infinite Board

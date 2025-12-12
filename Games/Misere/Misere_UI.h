@@ -56,4 +56,6 @@ public:
    * - Computer: Calls `Misere_AI::get_best_move`.
    */
   virtual Move<char> *get_move(Player<char> *player) override;
+virtual void display_board_matrix(const vector<vector<char>> &matrix) const;
+
 };
