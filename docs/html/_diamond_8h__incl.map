@@ -1,6 +1,6 @@
 <map id="Games/Diamond/Diamond.h" name="Games/Diamond/Diamond.h">
 <area shape="rect" id="Node000001" title=" " alt="" coords="63,5,249,31"/>
-<area shape="rect" id="Node000002" href="$_diamond___board_8h.html" title="Implementation of the Diamond Tic&#45;Tac&#45;Toe game board." alt="" coords="24,79,149,105"/>
+<area shape="rect" id="Node000002" href="$_diamond___board_8h.html" title="Declaration of the Diamond Tic&#45;Tac&#45;Toe game board." alt="" coords="24,79,149,105"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="143,33,111,69,107,66,146,29"/>
 <area shape="rect" id="Node000008" href="$_diamond___u_i_8h.html" title="User Interface implementation for the Diamond game." alt="" coords="174,79,279,105"/>
 <area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="168,29,207,67,201,68,167,34"/>

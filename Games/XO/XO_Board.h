@@ -1,6 +1,6 @@
 /**
  * @file XO_Board.h
- * @brief Implementation of the Standard 3x3 Tic-Tac-Toe
+ * @brief Declaration of the Standard 3x3 Tic-Tac-Toe
  * @author Default
  * @date 2025
  * @version 1.0

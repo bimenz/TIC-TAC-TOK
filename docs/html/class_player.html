@@ -182,7 +182,13 @@ template&lt;typename T&gt; </div>
 <p>Construct a player with name, symbol, and type. </p>
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00149">149</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  150</span>        : <a class="code hl_variable" href="#af0ad0d4ca8584d23a98c723cd703a4f6">name</a>(<a class="code hl_class" href="class_player.html">n</a>), <a class="code hl_variable" href="#a272d6c4dab769930d4f8074918e7708a">symbol</a>(<a class="code hl_class" href="class_player.html">s</a>), <a class="code hl_variable" href="#a81a15b1b507fd5f2157fb15bf0fd283f">type</a>(<a class="code hl_class" href="class_player.html">t</a>), <a class="code hl_variable" href="#a26249e756f850b6585267bfbc928ac79">boardPtr</a>(<span class="keyword">nullptr</span>) {}</div>
+<div class="ttc" id="aclass_player_html"><div class="ttname"><a href="class_player.html">Player</a></div><div class="ttdoc">Base template for all players (human or AI).</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00137">BoardGame_Classes.h:138</a></div></div>
+<div class="ttc" id="aclass_player_html_a26249e756f850b6585267bfbc928ac79"><div class="ttname"><a href="#a26249e756f850b6585267bfbc928ac79">Player::boardPtr</a></div><div class="ttdeci">Board&lt; T &gt; * boardPtr</div><div class="ttdoc">Pointer to the game board.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00143">BoardGame_Classes.h:143</a></div></div>
+<div class="ttc" id="aclass_player_html_a272d6c4dab769930d4f8074918e7708a"><div class="ttname"><a href="#a272d6c4dab769930d4f8074918e7708a">Player::symbol</a></div><div class="ttdeci">T symbol</div><div class="ttdoc">Player�s symbol on board.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00142">BoardGame_Classes.h:142</a></div></div>
+<div class="ttc" id="aclass_player_html_a81a15b1b507fd5f2157fb15bf0fd283f"><div class="ttname"><a href="#a81a15b1b507fd5f2157fb15bf0fd283f">Player::type</a></div><div class="ttdeci">PlayerType type</div><div class="ttdoc">Player type (e.g., HUMAN or COMPUTER).</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00141">BoardGame_Classes.h:141</a></div></div>
+<div class="ttc" id="aclass_player_html_af0ad0d4ca8584d23a98c723cd703a4f6"><div class="ttname"><a href="#af0ad0d4ca8584d23a98c723cd703a4f6">Player::name</a></div><div class="ttdeci">string name</div><div class="ttdoc">Player name.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00140">BoardGame_Classes.h:140</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00143">boardPtr</a>, <a class="el" href="_board_game___classes_8h_source.html#l00140">name</a>, <a class="el" href="_board_game___classes_8h_source.html#l00142">symbol</a>, and <a class="el" href="_board_game___classes_8h_source.html#l00141">type</a>.</p>
 
 </div>
@@ -213,7 +219,8 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00152">152</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  152</span>{}</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
@@ -245,7 +252,8 @@ template&lt;typename T&gt; </div>
 <p>Get a pointer to the game board. </p>
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00164">164</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  164</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="#a26249e756f850b6585267bfbc928ac79">boardPtr</a>; }</div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00143">boardPtr</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_connect_four___u_i_8cpp_source.html#l00046">ConnectFour_UI::get_move()</a>, <a class="el" href="_diamond___u_i_8cpp_source.html#l00048">Diamond_UI::get_move()</a>, <a class="el" href="_five_by_five___u_i_8cpp_source.html#l00041">FiveByFive_UI::get_move()</a>, <a class="el" href="_four_by_four___u_i_8cpp_source.html#l00108">FourByFour_UI::get_move()</a>, <a class="el" href="_i_n_f___u_i_8cpp_source.html#l00072">INF_UI::get_move()</a>, <a class="el" href="_memory___u_i_8cpp_source.html#l00073">Memory_UI::get_move()</a>, <a class="el" href="_misere___u_i_8cpp_source.html#l00076">Misere_UI::get_move()</a>, <a class="el" href="_num_x_o___u_i_8cpp_source.html#l00096">NumXO_UI::get_move()</a>, <a class="el" href="_obstacles___u_i_8cpp_source.html#l00073">Obstacles_UI::get_move()</a>, <a class="el" href="_pyramid___u_i_8cpp_source.html#l00065">Pyramid_UI::get_move()</a>, <a class="el" href="_s_u_s___u_i_8cpp_source.html#l00077">SUS_UI::get_move()</a>, <a class="el" href="_ultimate___u_i_8cpp_source.html#l00181">Ultimate_UI::get_move()</a>, <a class="el" href="_word_x_o___u_i_8cpp_source.html#l00076">WordXO_UI::get_move()</a>, and <a class="el" href="_x_o___u_i_8cpp_source.html#l00060">XO_UI::get_move()</a>.</p>
@@ -280,7 +288,8 @@ template&lt;typename T&gt; </div>
 <p>Get the player's name. </p>
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00155">155</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  155</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="#af0ad0d4ca8584d23a98c723cd703a4f6">name</a>; }</div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00140">name</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_four_by_four___u_i_8cpp_source.html#l00108">FourByFour_UI::get_move()</a>, and <a class="el" href="_board_game___classes_8h_source.html#l00295">GameManager&lt; T &gt;::run()</a>.</p>
@@ -315,7 +324,8 @@ template&lt;typename T&gt; </div>
 <p>Get the player's symbol. </p>
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00161">161</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  161</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="#a272d6c4dab769930d4f8074918e7708a">symbol</a>; }</div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00142">symbol</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_s_u_s___board_8cpp_source.html#l00097">SUS_Board::count_sus()</a>, <a class="el" href="_num_x_o___board_8cpp_source.html#l00169">NumXO_Board::get_available_nums()</a>, <a class="el" href="_four_by_four___a_i_8cpp_source.html#l00462">FourByFour_AI::get_best_move()</a>, <a class="el" href="_misere___a_i_8cpp_source.html#l00046">Misere_AI::get_best_move()</a>, <a class="el" href="_pyramid___a_i_8cpp_source.html#l00154">Pyramid_AI::get_best_move()</a>, <a class="el" href="_connect_four___u_i_8cpp_source.html#l00046">ConnectFour_UI::get_move()</a>, <a class="el" href="_diamond___u_i_8cpp_source.html#l00048">Diamond_UI::get_move()</a>, <a class="el" href="_five_by_five___u_i_8cpp_source.html#l00041">FiveByFive_UI::get_move()</a>, <a class="el" href="_four_by_four___u_i_8cpp_source.html#l00108">FourByFour_UI::get_move()</a>, <a class="el" href="_i_n_f___u_i_8cpp_source.html#l00072">INF_UI::get_move()</a>, <a class="el" href="_memory___u_i_8cpp_source.html#l00073">Memory_UI::get_move()</a>, <a class="el" href="_misere___u_i_8cpp_source.html#l00076">Misere_UI::get_move()</a>, <a class="el" href="_obstacles___u_i_8cpp_source.html#l00073">Obstacles_UI::get_move()</a>, <a class="el" href="_pyramid___u_i_8cpp_source.html#l00065">Pyramid_UI::get_move()</a>, <a class="el" href="_s_u_s___u_i_8cpp_source.html#l00077">SUS_UI::get_move()</a>, <a class="el" href="_ultimate___u_i_8cpp_source.html#l00181">Ultimate_UI::get_move()</a>, <a class="el" href="_x_o___u_i_8cpp_source.html#l00060">XO_UI::get_move()</a>, <a class="el" href="_four_by_four___a_i_8cpp_source.html#l00241">FourByFour_AI::has_immediate_win()</a>, <a class="el" href="_five_by_five___board_8cpp_source.html#l00234">FiveByFive_Board::is_lose()</a>, <a class="el" href="_misere___board_8cpp_source.html#l00096">Misere_Board::is_lose()</a>, <a class="el" href="_s_u_s___board_8cpp_source.html#l00174">SUS_Board::is_lose()</a>, <a class="el" href="_connect_four___board_8cpp_source.html#l00058">ConnectFour_Board::is_win()</a>, <a class="el" href="_diamond___board_8cpp_source.html#l00094">Diamond_Board::is_win()</a>, <a class="el" href="_five_by_five___board_8cpp_source.html#l00208">FiveByFive_Board::is_win()</a>, <a class="el" href="_four_by_four___board_8cpp_source.html#l00096">FourByFour_Board::is_win()</a>, <a class="el" href="_i_n_f___board_8cpp_source.html#l00137">INF_Board::is_win()</a>, <a class="el" href="_memory___board_8cpp_source.html#l00112">Memory_Board::is_win()</a>, <a class="el" href="_obstacles___board_8cpp_source.html#l00105">Obstacles_Board::is_win()</a>, <a class="el" href="_pyramid___board_8cpp_source.html#l00162">Pyramid_Board::is_win()</a>, <a class="el" href="_s_u_s___board_8cpp_source.html#l00149">SUS_Board::is_win()</a>, <a class="el" href="_ultimate___board_8cpp_source.html#l00159">Ultimate_Board::is_win()</a>, <a class="el" href="_x_o___board_8cpp_source.html#l00098">X_O_Board::is_win()</a>, and <a class="el" href="_misere___a_i_8cpp_source.html#l00004">Misere_AI::minimax()</a>.</p>
@@ -350,7 +360,8 @@ template&lt;typename T&gt; </div>
 <p>Get player type (e.g., 'H' or 'C'). </p>
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00158">158</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  158</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="#a81a15b1b507fd5f2157fb15bf0fd283f">type</a>; }</div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00141">type</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_connect_four___u_i_8cpp_source.html#l00046">ConnectFour_UI::get_move()</a>, <a class="el" href="_diamond___u_i_8cpp_source.html#l00048">Diamond_UI::get_move()</a>, <a class="el" href="_five_by_five___u_i_8cpp_source.html#l00041">FiveByFive_UI::get_move()</a>, <a class="el" href="_four_by_four___u_i_8cpp_source.html#l00108">FourByFour_UI::get_move()</a>, <a class="el" href="_i_n_f___u_i_8cpp_source.html#l00072">INF_UI::get_move()</a>, <a class="el" href="_memory___u_i_8cpp_source.html#l00073">Memory_UI::get_move()</a>, <a class="el" href="_misere___u_i_8cpp_source.html#l00076">Misere_UI::get_move()</a>, <a class="el" href="_num_x_o___u_i_8cpp_source.html#l00096">NumXO_UI::get_move()</a>, <a class="el" href="_obstacles___u_i_8cpp_source.html#l00073">Obstacles_UI::get_move()</a>, <a class="el" href="_pyramid___u_i_8cpp_source.html#l00065">Pyramid_UI::get_move()</a>, <a class="el" href="_s_u_s___u_i_8cpp_source.html#l00077">SUS_UI::get_move()</a>, <a class="el" href="_ultimate___u_i_8cpp_source.html#l00181">Ultimate_UI::get_move()</a>, <a class="el" href="_word_x_o___u_i_8cpp_source.html#l00076">WordXO_UI::get_move()</a>, and <a class="el" href="_x_o___u_i_8cpp_source.html#l00060">XO_UI::get_move()</a>.</p>
@@ -385,7 +396,8 @@ template&lt;typename T&gt; </div>
 <p>Assign the board pointer for the player. </p>
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00167">167</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  167</span>{ <a class="code hl_variable" href="#a26249e756f850b6585267bfbc928ac79">boardPtr</a> = <a class="code hl_class" href="class_player.html">b</a>; }</div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00143">boardPtr</a>.</p>
 
 </div>

@@ -1,6 +1,6 @@
 <map id="Games/Misere/Misere.h" name="Games/Misere/Misere.h">
 <area shape="rect" id="Node000001" title=" " alt="" coords="266,5,426,31"/>
-<area shape="rect" id="Node000002" href="$_misere___board_8h.html" title="Implementation of the Misere Tic&#45;Tac&#45;Toe Board." alt="" coords="115,79,228,105"/>
+<area shape="rect" id="Node000002" href="$_misere___board_8h.html" title="Declaration of the Misere Tic&#45;Tac&#45;Toe Board." alt="" coords="115,79,228,105"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="314,33,216,75,214,70,319,30"/>
 <area shape="rect" id="Node000008" href="$_misere___u_i_8h.html" title="User Interface for Misere Tic&#45;Tac&#45;Toe." alt="" coords="252,79,344,105"/>
 <area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="340,29,317,68,313,64,336,33"/>

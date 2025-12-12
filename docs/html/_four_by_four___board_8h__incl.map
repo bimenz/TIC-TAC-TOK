@@ -1,5 +1,5 @@
 <map id="Games/FourByFour/FourByFour_Board.h" name="Games/FourByFour/FourByFour_Board.h">
-<area shape="rect" id="Node000001" title="Implementation of the 4x4 Game Board logic." alt="" coords="128,5,335,46"/>
+<area shape="rect" id="Node000001" title="Declaration of the 4x4 Game Board logic." alt="" coords="128,5,335,46"/>
 <area shape="rect" id="Node000002" href="$_board_game___classes_8h.html" title=" " alt="" coords="72,94,252,120"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,45,184,84,181,80,212,48"/>
 <area shape="rect" id="Node000004" title=" " alt="" coords="5,168,63,193"/>

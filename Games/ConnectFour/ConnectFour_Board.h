@@ -1,6 +1,6 @@
 /**
  * @file ConnectFour_Board.h
- * @brief Implementation of the Connect Four game logic
+ * @brief Declaration of the Connect Four game logic
  * @author Bimen Nagy @bimenz
  * @date 2025
  * @version 1.0

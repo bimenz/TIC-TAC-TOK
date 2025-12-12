@@ -185,7 +185,9 @@ Additional Inherited Members</h2></td></tr>
 <p>Initializes the <a class="el" href="class_u_i.html" title="Base class for handling user interface and input/output.">UI</a> with the game title describing the pyramid goal. </p>
 
 <p class="definition">Definition at line <a class="el" href="_pyramid___u_i_8cpp_source.html#l00028">28</a> of file <a class="el" href="_pyramid___u_i_8cpp_source.html">Pyramid_UI.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">   29</span>    : <a class="code hl_function" href="class_u_i.html#ae50eed41905ca2f8dc103d9bef427fe6">UI&lt;char&gt;</a>(<span class="stringliteral">&quot;Welcome to Pyramid Tic-Tac-Toe! Reach the apex with three in a row.&quot;</span>, 3) {}</div>
+<div class="ttc" id="aclass_u_i_html_ae50eed41905ca2f8dc103d9bef427fe6"><div class="ttname"><a href="class_u_i.html#ae50eed41905ca2f8dc103d9bef427fe6">UI&lt; char &gt;::UI</a></div><div class="ttdeci">UI(string message, int cell_display_width)</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00211">BoardGame_Classes.h:211</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00211">UI&lt; char &gt;::UI()</a>.</p>
 
 </div>
@@ -273,7 +275,13 @@ Additional Inherited Members</h2></td></tr>
 <p>Implements <a class="el" href="class_u_i.html#af9f043033208286cd56240a1f060dd7b">UI&lt; char &gt;</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_pyramid___u_i_8cpp_source.html#l00042">42</a> of file <a class="el" href="_pyramid___u_i_8cpp_source.html">Pyramid_UI.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">   43</span>{</div>
+<div class="line"><span class="lineno">   44</span>    cout &lt;&lt; <span class="stringliteral">&quot;Creating &quot;</span> &lt;&lt; (type == <a class="code hl_enumvalue" href="_board_game___classes_8h.html#abe590f3c9109f404f003d5d7e4f0fccfaa36c6719f4d3207d858cf956ef1e93b6">PlayerType::HUMAN</a> ? <span class="stringliteral">&quot;human&quot;</span> : <span class="stringliteral">&quot;computer&quot;</span>)</div>
+<div class="line"><span class="lineno">   45</span>         &lt;&lt; <span class="stringliteral">&quot; player: &quot;</span> &lt;&lt; name &lt;&lt; <span class="stringliteral">&quot; (&quot;</span> &lt;&lt; symbol &lt;&lt; <span class="stringliteral">&quot;)\n&quot;</span>;</div>
+<div class="line"><span class="lineno">   46</span>    <span class="keywordflow">return</span> <span class="keyword">new</span> Player&lt;char&gt;(name, symbol, type);</div>
+<div class="line"><span class="lineno">   47</span>}</div>
+<div class="ttc" id="a_board_game___classes_8h_html_abe590f3c9109f404f003d5d7e4f0fccfaa36c6719f4d3207d858cf956ef1e93b6"><div class="ttname"><a href="_board_game___classes_8h.html#abe590f3c9109f404f003d5d7e4f0fccfaa36c6719f4d3207d858cf956ef1e93b6">PlayerType::HUMAN</a></div><div class="ttdeci">@ HUMAN</div><div class="ttdoc">A human player.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00028">BoardGame_Classes.h:28</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00028">HUMAN</a>.</p>
 
 </div>
@@ -333,7 +341,84 @@ Additional Inherited Members</h2></td></tr>
 <p>Implements <a class="el" href="class_u_i.html#a8befa259c38c57e6ae2e8ed81c476337">UI&lt; char &gt;</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_pyramid___u_i_8cpp_source.html#l00065">65</a> of file <a class="el" href="_pyramid___u_i_8cpp_source.html">Pyramid_UI.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">   66</span>{</div>
+<div class="line"><span class="lineno">   67</span>    <span class="keywordtype">int</span> x = 0;</div>
+<div class="line"><span class="lineno">   68</span>    <span class="keywordtype">int</span> y = 0;</div>
+<div class="line"><span class="lineno">   69</span> </div>
+<div class="line"><span class="lineno">   70</span>    <span class="keywordflow">if</span> (player-&gt;<a class="code hl_function" href="class_player.html#a2df3bd299bf7aecfa2275ec6902a60f8">get_type</a>() == <a class="code hl_enumvalue" href="_board_game___classes_8h.html#abe590f3c9109f404f003d5d7e4f0fccfaa36c6719f4d3207d858cf956ef1e93b6">PlayerType::HUMAN</a>)</div>
+<div class="line"><span class="lineno">   71</span>    {</div>
+<div class="line"><span class="lineno">   72</span>        cout &lt;&lt; <span class="stringliteral">&quot;\nEnter row (0-2) and column (0-4). &quot;</span></div>
+<div class="line"><span class="lineno">   73</span>                <span class="stringliteral">&quot;Only the pyramid cells are valid (top center, middle trio, base five).\n&quot;</span>;</div>
+<div class="line"><span class="lineno">   74</span>        cout &lt;&lt; <span class="stringliteral">&quot;Row Column: &quot;</span>;</div>
+<div class="line"><span class="lineno">   75</span>        cin &gt;&gt; x &gt;&gt; y;</div>
+<div class="line"><span class="lineno">   76</span> </div>
+<div class="line"><span class="lineno">   77</span>        <span class="keywordflow">while</span> (!cin)</div>
+<div class="line"><span class="lineno">   78</span>        {</div>
+<div class="line"><span class="lineno">   79</span>            cin.clear();</div>
+<div class="line"><span class="lineno">   80</span>            cin.ignore(numeric_limits&lt;streamsize&gt;::max(), <span class="charliteral">&#39;\n&#39;</span>);</div>
+<div class="line"><span class="lineno">   81</span>            cout &lt;&lt; <span class="stringliteral">&quot;Invalid input. Please enter two integers (row column): &quot;</span>;</div>
+<div class="line"><span class="lineno">   82</span>            cin &gt;&gt; x &gt;&gt; y;</div>
+<div class="line"><span class="lineno">   83</span>        }</div>
+<div class="line"><span class="lineno">   84</span>    }</div>
+<div class="line"><span class="lineno">   85</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">   86</span>    {</div>
+<div class="line"><span class="lineno">   87</span>        <span class="comment">// AI or COMPUTER player - use minimax</span></div>
+<div class="line"><span class="lineno">   88</span>        Board&lt;char&gt; *board = player-&gt;<a class="code hl_function" href="class_player.html#a508617eddfae8915d098102d480fc888">get_board_ptr</a>();</div>
+<div class="line"><span class="lineno">   89</span>        Pyramid_Board *pyramid_board = <span class="keyword">dynamic_cast&lt;</span>Pyramid_Board *<span class="keyword">&gt;</span>(board);</div>
+<div class="line"><span class="lineno">   90</span> </div>
+<div class="line"><span class="lineno">   91</span>        <span class="keywordflow">if</span> (pyramid_board)</div>
+<div class="line"><span class="lineno">   92</span>        {</div>
+<div class="line"><span class="lineno">   93</span>            <span class="comment">// Create a temporary opponent player for AI calculation</span></div>
+<div class="line"><span class="lineno">   94</span>            <span class="keywordtype">char</span> opp_symbol = (player-&gt;<a class="code hl_function" href="class_player.html#af56f0bf98c0423a3a75b0848607d03a4">get_symbol</a>() == <span class="charliteral">&#39;X&#39;</span>) ? <span class="charliteral">&#39;O&#39;</span> : <span class="charliteral">&#39;X&#39;</span>;</div>
+<div class="line"><span class="lineno">   95</span>            Player&lt;char&gt; temp_opp(<span class="stringliteral">&quot;Opponent&quot;</span>, opp_symbol, <a class="code hl_enumvalue" href="_board_game___classes_8h.html#abe590f3c9109f404f003d5d7e4f0fccfad19cbc472227d1e3d1d276c2cbc0e513">PlayerType::COMPUTER</a>);</div>
+<div class="line"><span class="lineno">   96</span> </div>
+<div class="line"><span class="lineno">   97</span>            <span class="comment">// Get best move from AI (depth 9 = full search for pyramid)</span></div>
+<div class="line"><span class="lineno">   98</span>            Move&lt;char&gt; *best_move = <a class="code hl_function" href="class_pyramid___a_i.html#afe0fa0fe5ae3f19b215a425f8983052d">Pyramid_AI::get_best_move</a>(</div>
+<div class="line"><span class="lineno">   99</span>                pyramid_board,</div>
+<div class="line"><span class="lineno">  100</span>                player,</div>
+<div class="line"><span class="lineno">  101</span>                &amp;temp_opp,</div>
+<div class="line"><span class="lineno">  102</span>                <a class="code hl_variable" href="class_pyramid___a_i.html#a43ea0e0d2b9164c1280adfb7c6ba7c3f">Pyramid_AI::DEFAULT_DEPTH</a>);</div>
+<div class="line"><span class="lineno">  103</span> </div>
+<div class="line"><span class="lineno">  104</span>            <span class="keywordflow">if</span> (best_move)</div>
+<div class="line"><span class="lineno">  105</span>            {</div>
+<div class="line"><span class="lineno">  106</span>                <span class="keywordflow">return</span> best_move;</div>
+<div class="line"><span class="lineno">  107</span>            }</div>
+<div class="line"><span class="lineno">  108</span>        }</div>
+<div class="line"><span class="lineno">  109</span> </div>
+<div class="line"><span class="lineno">  110</span>        <span class="comment">// Fallback to random if AI fails or board cast fails</span></div>
+<div class="line"><span class="lineno">  111</span>        <span class="keyword">auto</span> matrix = board-&gt;<a class="code hl_function" href="class_board.html#a117f2e61fdb7deccca333bbbc9c62d3a">get_board_matrix</a>();</div>
+<div class="line"><span class="lineno">  112</span>        vector&lt;pair&lt;int, int&gt;&gt; choices;</div>
+<div class="line"><span class="lineno">  113</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> r = 0; r &lt; board-&gt;<a class="code hl_function" href="class_board.html#a93b130eff67bd4476fab27be8341cb78">get_rows</a>(); ++r)</div>
+<div class="line"><span class="lineno">  114</span>        {</div>
+<div class="line"><span class="lineno">  115</span>            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> c = 0; c &lt; board-&gt;<a class="code hl_function" href="class_board.html#ac665e1ed1f49125fab248e2c9ddfd608">get_columns</a>(); ++c)</div>
+<div class="line"><span class="lineno">  116</span>            {</div>
+<div class="line"><span class="lineno">  117</span>                <span class="keywordflow">if</span> (matrix[r][c] == <span class="charliteral">&#39;.&#39;</span>)</div>
+<div class="line"><span class="lineno">  118</span>                {</div>
+<div class="line"><span class="lineno">  119</span>                    choices.emplace_back(r, c);</div>
+<div class="line"><span class="lineno">  120</span>                }</div>
+<div class="line"><span class="lineno">  121</span>            }</div>
+<div class="line"><span class="lineno">  122</span>        }</div>
+<div class="line"><span class="lineno">  123</span> </div>
+<div class="line"><span class="lineno">  124</span>        <span class="keywordflow">if</span> (!choices.empty())</div>
+<div class="line"><span class="lineno">  125</span>        {</div>
+<div class="line"><span class="lineno">  126</span>            <span class="keyword">const</span> <span class="keyword">auto</span> pick = choices[rand() % choices.size()];</div>
+<div class="line"><span class="lineno">  127</span>            x = pick.first;</div>
+<div class="line"><span class="lineno">  128</span>            y = pick.second;</div>
+<div class="line"><span class="lineno">  129</span>        }</div>
+<div class="line"><span class="lineno">  130</span>    }</div>
+<div class="line"><span class="lineno">  131</span> </div>
+<div class="line"><span class="lineno">  132</span>    <span class="keywordflow">return</span> <span class="keyword">new</span> Move&lt;char&gt;(x, y, player-&gt;<a class="code hl_function" href="class_player.html#af56f0bf98c0423a3a75b0848607d03a4">get_symbol</a>());</div>
+<div class="line"><span class="lineno">  133</span>}</div>
+<div class="ttc" id="a_board_game___classes_8h_html_abe590f3c9109f404f003d5d7e4f0fccfad19cbc472227d1e3d1d276c2cbc0e513"><div class="ttname"><a href="_board_game___classes_8h.html#abe590f3c9109f404f003d5d7e4f0fccfad19cbc472227d1e3d1d276c2cbc0e513">PlayerType::COMPUTER</a></div><div class="ttdeci">@ COMPUTER</div><div class="ttdoc">A computer-controlled player.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00029">BoardGame_Classes.h:29</a></div></div>
+<div class="ttc" id="aclass_board_html_a117f2e61fdb7deccca333bbbc9c62d3a"><div class="ttname"><a href="class_board.html#a117f2e61fdb7deccca333bbbc9c62d3a">Board::get_board_matrix</a></div><div class="ttdeci">vector&lt; vector&lt; T &gt; &gt; get_board_matrix() const</div><div class="ttdoc">Return a copy of the current board as a 2D vector.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00085">BoardGame_Classes.h:85</a></div></div>
+<div class="ttc" id="aclass_board_html_a93b130eff67bd4476fab27be8341cb78"><div class="ttname"><a href="class_board.html#a93b130eff67bd4476fab27be8341cb78">Board::get_rows</a></div><div class="ttdeci">int get_rows() const</div><div class="ttdoc">Get number of rows.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00091">BoardGame_Classes.h:91</a></div></div>
+<div class="ttc" id="aclass_board_html_ac665e1ed1f49125fab248e2c9ddfd608"><div class="ttname"><a href="class_board.html#ac665e1ed1f49125fab248e2c9ddfd608">Board::get_columns</a></div><div class="ttdeci">int get_columns() const</div><div class="ttdoc">Get number of columns.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00094">BoardGame_Classes.h:94</a></div></div>
+<div class="ttc" id="aclass_player_html_a2df3bd299bf7aecfa2275ec6902a60f8"><div class="ttname"><a href="class_player.html#a2df3bd299bf7aecfa2275ec6902a60f8">Player::get_type</a></div><div class="ttdeci">PlayerType get_type() const</div><div class="ttdoc">Get player type (e.g., &#39;H&#39; or &#39;C&#39;).</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00158">BoardGame_Classes.h:158</a></div></div>
+<div class="ttc" id="aclass_player_html_a508617eddfae8915d098102d480fc888"><div class="ttname"><a href="class_player.html#a508617eddfae8915d098102d480fc888">Player::get_board_ptr</a></div><div class="ttdeci">Board&lt; T &gt; * get_board_ptr() const</div><div class="ttdoc">Get a pointer to the game board.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00164">BoardGame_Classes.h:164</a></div></div>
+<div class="ttc" id="aclass_player_html_af56f0bf98c0423a3a75b0848607d03a4"><div class="ttname"><a href="class_player.html#af56f0bf98c0423a3a75b0848607d03a4">Player::get_symbol</a></div><div class="ttdeci">T get_symbol() const</div><div class="ttdoc">Get the player&#39;s symbol.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00161">BoardGame_Classes.h:161</a></div></div>
+<div class="ttc" id="aclass_pyramid___a_i_html_a43ea0e0d2b9164c1280adfb7c6ba7c3f"><div class="ttname"><a href="class_pyramid___a_i.html#a43ea0e0d2b9164c1280adfb7c6ba7c3f">Pyramid_AI::DEFAULT_DEPTH</a></div><div class="ttdeci">static const int DEFAULT_DEPTH</div><div class="ttdoc">Recursion depth (9 covers most of the small board).</div><div class="ttdef"><b>Definition</b> <a href="_pyramid___a_i_8h_source.html#l00030">Pyramid_AI.h:30</a></div></div>
+<div class="ttc" id="aclass_pyramid___a_i_html_afe0fa0fe5ae3f19b215a425f8983052d"><div class="ttname"><a href="class_pyramid___a_i.html#afe0fa0fe5ae3f19b215a425f8983052d">Pyramid_AI::get_best_move</a></div><div class="ttdeci">static Move&lt; char &gt; * get_best_move(Pyramid_Board *board, Player&lt; char &gt; *me, Player&lt; char &gt; *opp, int depth=DEFAULT_DEPTH)</div><div class="ttdoc">Calculates the best move for the AI.</div><div class="ttdef"><b>Definition</b> <a href="_pyramid___a_i_8cpp_source.html#l00154">Pyramid_AI.cpp:154</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00029">COMPUTER</a>, <a class="el" href="_pyramid___a_i_8h_source.html#l00030">Pyramid_AI::DEFAULT_DEPTH</a>, <a class="el" href="_pyramid___a_i_8cpp_source.html#l00154">Pyramid_AI::get_best_move()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00085">Board&lt; T &gt;::get_board_matrix()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00164">Player&lt; T &gt;::get_board_ptr()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00094">Board&lt; T &gt;::get_columns()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00091">Board&lt; T &gt;::get_rows()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00161">Player&lt; T &gt;::get_symbol()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00158">Player&lt; T &gt;::get_type()</a>, and <a class="el" href="_board_game___classes_8h_source.html#l00028">HUMAN</a>.</p>
 
 </div>

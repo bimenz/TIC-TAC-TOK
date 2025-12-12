@@ -1,6 +1,6 @@
 /**
  * @file FiveByFive_UI.h
- * @brief User Interface implementation for the 5x5 Tic-Tac-Toe game
+ * @brief User Interface for the 5x5 Tic-Tac-Toe game
  * @author Youssef Saleh @nerdev1
  * @date 2025
  * @version 1.0

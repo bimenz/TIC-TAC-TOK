@@ -188,7 +188,9 @@ Additional Inherited Members</h2></td></tr>
 <p>The <a class="el" href="class_four_by_four___u_i.html" title="UI Handler for 4x4 Game.">FourByFour_UI</a> constructor initializes a user interface for a 4x4 Tic-Tac-Toe game with a welcome message. </p>
 
 <p class="definition">Definition at line <a class="el" href="_four_by_four___u_i_8cpp_source.html#l00073">73</a> of file <a class="el" href="_four_by_four___u_i_8cpp_source.html">FourByFour_UI.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">   73</span>: <a class="code hl_function" href="class_u_i.html#ae50eed41905ca2f8dc103d9bef427fe6">UI&lt;char&gt;</a>(<span class="stringliteral">&quot;Welcome to 4x4 Tic-Tac-Toe&quot;</span>, 5) {}</div>
+<div class="ttc" id="aclass_u_i_html_ae50eed41905ca2f8dc103d9bef427fe6"><div class="ttname"><a href="class_u_i.html#ae50eed41905ca2f8dc103d9bef427fe6">UI&lt; char &gt;::UI</a></div><div class="ttdeci">UI(string message, int cell_display_width)</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00211">BoardGame_Classes.h:211</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00211">UI&lt; char &gt;::UI()</a>.</p>
 
 </div>
@@ -275,7 +277,14 @@ Additional Inherited Members</h2></td></tr>
 <p>Implements <a class="el" href="class_u_i.html#af9f043033208286cd56240a1f060dd7b">UI&lt; char &gt;</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_four_by_four___u_i_8cpp_source.html#l00089">89</a> of file <a class="el" href="_four_by_four___u_i_8cpp_source.html">FourByFour_UI.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">   90</span>{</div>
+<div class="line"><span class="lineno">   91</span>    cout &lt;&lt; <span class="stringliteral">&quot;Creating &quot;</span> &lt;&lt; (type == <a class="code hl_enumvalue" href="_board_game___classes_8h.html#abe590f3c9109f404f003d5d7e4f0fccfaa36c6719f4d3207d858cf956ef1e93b6">PlayerType::HUMAN</a> ? <span class="stringliteral">&quot;human&quot;</span> : <span class="stringliteral">&quot;computer&quot;</span>)</div>
+<div class="line"><span class="lineno">   92</span>         &lt;&lt; <span class="stringliteral">&quot; player: &quot;</span> &lt;&lt; name &lt;&lt; <span class="stringliteral">&quot; (&quot;</span> &lt;&lt; symbol &lt;&lt; <span class="stringliteral">&quot;)\n&quot;</span>;</div>
+<div class="line"><span class="lineno">   93</span> </div>
+<div class="line"><span class="lineno">   94</span>    <span class="keywordflow">return</span> <span class="keyword">new</span> Player&lt;char&gt;(name, symbol, type);</div>
+<div class="line"><span class="lineno">   95</span>}</div>
+<div class="ttc" id="a_board_game___classes_8h_html_abe590f3c9109f404f003d5d7e4f0fccfaa36c6719f4d3207d858cf956ef1e93b6"><div class="ttname"><a href="_board_game___classes_8h.html#abe590f3c9109f404f003d5d7e4f0fccfaa36c6719f4d3207d858cf956ef1e93b6">PlayerType::HUMAN</a></div><div class="ttdeci">@ HUMAN</div><div class="ttdoc">A human player.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00028">BoardGame_Classes.h:28</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00028">HUMAN</a>.</p>
 
 </div>
@@ -324,7 +333,155 @@ Additional Inherited Members</h2></td></tr>
 <p>Implements <a class="el" href="class_u_i.html#a8befa259c38c57e6ae2e8ed81c476337">UI&lt; char &gt;</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_four_by_four___u_i_8cpp_source.html#l00108">108</a> of file <a class="el" href="_four_by_four___u_i_8cpp_source.html">FourByFour_UI.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  109</span>{</div>
+<div class="line"><span class="lineno">  110</span>    <span class="keywordflow">if</span> (!player)</div>
+<div class="line"><span class="lineno">  111</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  112</span> </div>
+<div class="line"><span class="lineno">  113</span>    Board&lt;char&gt; *board = player-&gt;<a class="code hl_function" href="class_player.html#a508617eddfae8915d098102d480fc888">get_board_ptr</a>();</div>
+<div class="line"><span class="lineno">  114</span>    <span class="keywordflow">if</span> (!board)</div>
+<div class="line"><span class="lineno">  115</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  116</span> </div>
+<div class="line"><span class="lineno">  117</span>    <span class="keywordtype">char</span> symbol = player-&gt;<a class="code hl_function" href="class_player.html#af56f0bf98c0423a3a75b0848607d03a4">get_symbol</a>();</div>
+<div class="line"><span class="lineno">  118</span>    <span class="keyword">auto</span> matrix = board-&gt;<a class="code hl_function" href="class_board.html#a117f2e61fdb7deccca333bbbc9c62d3a">get_board_matrix</a>();</div>
+<div class="line"><span class="lineno">  119</span> </div>
+<div class="line"><span class="lineno">  120</span>    <span class="keywordflow">if</span> (player-&gt;<a class="code hl_function" href="class_player.html#a2df3bd299bf7aecfa2275ec6902a60f8">get_type</a>() == <a class="code hl_enumvalue" href="_board_game___classes_8h.html#abe590f3c9109f404f003d5d7e4f0fccfad19cbc472227d1e3d1d276c2cbc0e513">PlayerType::COMPUTER</a>)</div>
+<div class="line"><span class="lineno">  121</span>    {</div>
+<div class="line"><span class="lineno">  122</span>        <span class="keyword">auto</span> *concrete_board = <span class="keyword">dynamic_cast&lt;</span>FourByFour_Board *<span class="keyword">&gt;</span>(board);</div>
+<div class="line"><span class="lineno">  123</span>        <span class="keywordtype">char</span> opp_symbol = (symbol == <span class="charliteral">&#39;X&#39;</span>) ? <span class="charliteral">&#39;O&#39;</span> : <span class="stringliteral">&#39;X&#39;</span>;</div>
+<div class="line"><span class="lineno">  124</span>        Player&lt;char&gt; temp_opp(<span class="stringliteral">&quot;Opponent&quot;</span>, opp_symbol, <a class="code hl_enumvalue" href="_board_game___classes_8h.html#abe590f3c9109f404f003d5d7e4f0fccfaa36c6719f4d3207d858cf956ef1e93b6">PlayerType::HUMAN</a>);</div>
+<div class="line"><span class="lineno">  125</span> </div>
+<div class="line"><span class="lineno">  126</span>        FourByFour_Move *ai_move = <a class="code hl_function" href="class_four_by_four___a_i.html#ae5e838898c9e9e92bdb8ebc31c6ab743">FourByFour_AI::get_best_move</a>(</div>
+<div class="line"><span class="lineno">  127</span>            concrete_board,</div>
+<div class="line"><span class="lineno">  128</span>            player,</div>
+<div class="line"><span class="lineno">  129</span>            &amp;temp_opp,</div>
+<div class="line"><span class="lineno">  130</span>            <a class="code hl_variable" href="class_four_by_four___a_i.html#a4829e23647e22cfb6b813f775b570c36">FourByFour_AI::DEFAULT_DEPTH</a>);</div>
+<div class="line"><span class="lineno">  131</span> </div>
+<div class="line"><span class="lineno">  132</span>        <span class="keywordflow">if</span> (ai_move != <span class="keyword">nullptr</span>)</div>
+<div class="line"><span class="lineno">  133</span>        {</div>
+<div class="line"><span class="lineno">  134</span>            cout &lt;&lt; player-&gt;<a class="code hl_function" href="class_player.html#aed2af19790ba73190e3ebeea589518e1">get_name</a>() &lt;&lt; <span class="stringliteral">&quot; moves from (&quot;</span></div>
+<div class="line"><span class="lineno">  135</span>                 &lt;&lt; ai_move-&gt;<a class="code hl_function" href="class_four_by_four___move.html#a3da88a96c970612122d0573e8eda42f4">get_src_x</a>() &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; ai_move-&gt;<a class="code hl_function" href="class_four_by_four___move.html#adc0539611645d1aabb53591261f5388a">get_src_y</a>()</div>
+<div class="line"><span class="lineno">  136</span>                 &lt;&lt; <span class="stringliteral">&quot;) to (&quot;</span> &lt;&lt; ai_move-&gt;<a class="code hl_function" href="class_four_by_four___move.html#aabc9d8458438905f71b86173aba29a3c">get_dst_x</a>() &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; ai_move-&gt;<a class="code hl_function" href="class_four_by_four___move.html#ad9af3475cc7df92ca7f5c74659012038">get_dst_y</a>() &lt;&lt; <span class="stringliteral">&quot;).\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  137</span>            <span class="keywordflow">return</span> ai_move;</div>
+<div class="line"><span class="lineno">  138</span>        }</div>
+<div class="line"><span class="lineno">  139</span> </div>
+<div class="line"><span class="lineno">  140</span>        <span class="comment">// Fallback to random if AI returns null (shouldn&#39;t happen)</span></div>
+<div class="line"><span class="lineno">  141</span>        cout &lt;&lt; <span class="stringliteral">&quot;AI found no moves, falling back to random.\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  142</span>        vector&lt;tuple&lt;int, int, const Direction *&gt;&gt; options;</div>
+<div class="line"><span class="lineno">  143</span> </div>
+<div class="line"><span class="lineno">  144</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> x = 0; x &lt; matrix.size(); x++)</div>
+<div class="line"><span class="lineno">  145</span>        {</div>
+<div class="line"><span class="lineno">  146</span>            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> y = 0; y &lt; matrix[x].size(); y++)</div>
+<div class="line"><span class="lineno">  147</span>            {</div>
+<div class="line"><span class="lineno">  148</span>                <span class="keywordflow">if</span> (matrix[x][y] != symbol)</div>
+<div class="line"><span class="lineno">  149</span>                    <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  150</span> </div>
+<div class="line"><span class="lineno">  151</span>                <span class="keywordflow">for</span> (<span class="keyword">auto</span> *dir : get_available_directions(matrix, x, y))</div>
+<div class="line"><span class="lineno">  152</span>                {</div>
+<div class="line"><span class="lineno">  153</span>                    options.push_back({x, y, dir});</div>
+<div class="line"><span class="lineno">  154</span>                }</div>
+<div class="line"><span class="lineno">  155</span>            }</div>
+<div class="line"><span class="lineno">  156</span>        }</div>
+<div class="line"><span class="lineno">  157</span> </div>
+<div class="line"><span class="lineno">  158</span>        <span class="keywordflow">if</span> (options.empty())</div>
+<div class="line"><span class="lineno">  159</span>        {</div>
+<div class="line"><span class="lineno">  160</span>            cout &lt;&lt; player-&gt;<a class="code hl_function" href="class_player.html#aed2af19790ba73190e3ebeea589518e1">get_name</a>() &lt;&lt; <span class="stringliteral">&quot; has no available moves.\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  161</span>            <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  162</span>        }</div>
+<div class="line"><span class="lineno">  163</span> </div>
+<div class="line"><span class="lineno">  164</span>        <span class="keyword">auto</span> [sx, sy, dir] = options[rand() % options.size()];</div>
+<div class="line"><span class="lineno">  165</span>        <span class="keywordtype">int</span> <a class="code hl_variable" href="_connect_four___a_i_8h.html#a6199b45f7501379a261dc00fbf03d36c">dx</a> = sx + dir-&gt;dx;</div>
+<div class="line"><span class="lineno">  166</span>        <span class="keywordtype">int</span> <a class="code hl_variable" href="_connect_four___a_i_8h.html#a6a1222a651c5f8c372315fba163c2d23">dy</a> = sy + dir-&gt;dy;</div>
+<div class="line"><span class="lineno">  167</span> </div>
+<div class="line"><span class="lineno">  168</span>        cout &lt;&lt; player-&gt;<a class="code hl_function" href="class_player.html#aed2af19790ba73190e3ebeea589518e1">get_name</a>() &lt;&lt; <span class="stringliteral">&quot; (random) moves (&quot;</span> &lt;&lt; sx &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; sy &lt;&lt; <span class="stringliteral">&quot;) &quot;</span></div>
+<div class="line"><span class="lineno">  169</span>             &lt;&lt; dir-&gt;label &lt;&lt; <span class="stringliteral">&quot; to (&quot;</span> &lt;&lt; <a class="code hl_variable" href="_connect_four___a_i_8h.html#a6199b45f7501379a261dc00fbf03d36c">dx</a> &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; <a class="code hl_variable" href="_connect_four___a_i_8h.html#a6a1222a651c5f8c372315fba163c2d23">dy</a> &lt;&lt; <span class="stringliteral">&quot;).\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  170</span> </div>
+<div class="line"><span class="lineno">  171</span>        <span class="keywordflow">return</span> <span class="keyword">new</span> FourByFour_Move(sx, sy, <a class="code hl_variable" href="_connect_four___a_i_8h.html#a6199b45f7501379a261dc00fbf03d36c">dx</a>, <a class="code hl_variable" href="_connect_four___a_i_8h.html#a6a1222a651c5f8c372315fba163c2d23">dy</a>, symbol);</div>
+<div class="line"><span class="lineno">  172</span>    }</div>
+<div class="line"><span class="lineno">  173</span> </div>
+<div class="line"><span class="lineno">  174</span>    <span class="comment">// Human player</span></div>
+<div class="line"><span class="lineno">  175</span>    <span class="keywordflow">while</span> (<span class="keyword">true</span>)</div>
+<div class="line"><span class="lineno">  176</span>    {</div>
+<div class="line"><span class="lineno">  177</span>        <span class="keywordtype">int</span> sx, sy;</div>
+<div class="line"><span class="lineno">  178</span>        cout &lt;&lt; <span class="stringliteral">&quot;\nEnter source coordinates (row col) for your piece (0 to 3): &quot;</span>;</div>
+<div class="line"><span class="lineno">  179</span> </div>
+<div class="line"><span class="lineno">  180</span>        <span class="keywordflow">if</span> (!(cin &gt;&gt; sx &gt;&gt; sy))</div>
+<div class="line"><span class="lineno">  181</span>        {</div>
+<div class="line"><span class="lineno">  182</span>            clear_input();</div>
+<div class="line"><span class="lineno">  183</span>            cout &lt;&lt; <span class="stringliteral">&quot;Invalid input. Please enter numbers.\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  184</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  185</span>        }</div>
+<div class="line"><span class="lineno">  186</span> </div>
+<div class="line"><span class="lineno">  187</span>        <span class="keywordflow">if</span> (!in_bounds(sx, sy, board-&gt;<a class="code hl_function" href="class_board.html#a93b130eff67bd4476fab27be8341cb78">get_rows</a>(), board-&gt;<a class="code hl_function" href="class_board.html#ac665e1ed1f49125fab248e2c9ddfd608">get_columns</a>()))</div>
+<div class="line"><span class="lineno">  188</span>        {</div>
+<div class="line"><span class="lineno">  189</span>            cout &lt;&lt; <span class="stringliteral">&quot;Coordinates out of range. Try again.\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  190</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  191</span>        }</div>
+<div class="line"><span class="lineno">  192</span> </div>
+<div class="line"><span class="lineno">  193</span>        <span class="keywordflow">if</span> (matrix[sx][sy] != symbol)</div>
+<div class="line"><span class="lineno">  194</span>        {</div>
+<div class="line"><span class="lineno">  195</span>            cout &lt;&lt; <span class="stringliteral">&quot;That cell does not contain one of your pieces. Try again.\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  196</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  197</span>        }</div>
+<div class="line"><span class="lineno">  198</span> </div>
+<div class="line"><span class="lineno">  199</span>        <span class="keyword">auto</span> dirs = get_available_directions(matrix, sx, sy);</div>
+<div class="line"><span class="lineno">  200</span> </div>
+<div class="line"><span class="lineno">  201</span>        <span class="keywordflow">if</span> (dirs.empty())</div>
+<div class="line"><span class="lineno">  202</span>        {</div>
+<div class="line"><span class="lineno">  203</span>            cout &lt;&lt; <span class="stringliteral">&quot;Selected piece has no available moves. Choose another piece.\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  204</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  205</span>        }</div>
+<div class="line"><span class="lineno">  206</span> </div>
+<div class="line"><span class="lineno">  207</span>        cout &lt;&lt; <span class="stringliteral">&quot;Available directions:\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  208</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> *dir : dirs)</div>
+<div class="line"><span class="lineno">  209</span>        {</div>
+<div class="line"><span class="lineno">  210</span>            cout &lt;&lt; <span class="stringliteral">&quot;  [&quot;</span> &lt;&lt; dir-&gt;code &lt;&lt; <span class="stringliteral">&quot;] &quot;</span> &lt;&lt; dir-&gt;label</div>
+<div class="line"><span class="lineno">  211</span>                 &lt;&lt; <span class="stringliteral">&quot; -&gt; (&quot;</span> &lt;&lt; sx + dir-&gt;dx &lt;&lt; <span class="stringliteral">&quot;, &quot;</span> &lt;&lt; sy + dir-&gt;dy &lt;&lt; <span class="stringliteral">&quot;)\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  212</span>        }</div>
+<div class="line"><span class="lineno">  213</span> </div>
+<div class="line"><span class="lineno">  214</span>        cout &lt;&lt; <span class="stringliteral">&quot;Choose direction (u/d/l/r): &quot;</span>;</div>
+<div class="line"><span class="lineno">  215</span>        <span class="keywordtype">char</span> choice;</div>
+<div class="line"><span class="lineno">  216</span>        cin &gt;&gt; choice;</div>
+<div class="line"><span class="lineno">  217</span>        choice = tolower(choice);</div>
+<div class="line"><span class="lineno">  218</span> </div>
+<div class="line"><span class="lineno">  219</span>        <span class="keyword">const</span> Direction *selected = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  220</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> *dir : dirs)</div>
+<div class="line"><span class="lineno">  221</span>        {</div>
+<div class="line"><span class="lineno">  222</span>            <span class="keywordflow">if</span> (dir-&gt;code == choice)</div>
+<div class="line"><span class="lineno">  223</span>            {</div>
+<div class="line"><span class="lineno">  224</span>                selected = dir;</div>
+<div class="line"><span class="lineno">  225</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  226</span>            }</div>
+<div class="line"><span class="lineno">  227</span>        }</div>
+<div class="line"><span class="lineno">  228</span> </div>
+<div class="line"><span class="lineno">  229</span>        <span class="keywordflow">if</span> (!selected)</div>
+<div class="line"><span class="lineno">  230</span>        {</div>
+<div class="line"><span class="lineno">  231</span>            cout &lt;&lt; <span class="stringliteral">&quot;Invalid direction choice. Try again.\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  232</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  233</span>        }</div>
+<div class="line"><span class="lineno">  234</span> </div>
+<div class="line"><span class="lineno">  235</span>        <span class="keywordtype">int</span> <a class="code hl_variable" href="_connect_four___a_i_8h.html#a6199b45f7501379a261dc00fbf03d36c">dx</a> = sx + selected-&gt;dx;</div>
+<div class="line"><span class="lineno">  236</span>        <span class="keywordtype">int</span> <a class="code hl_variable" href="_connect_four___a_i_8h.html#a6a1222a651c5f8c372315fba163c2d23">dy</a> = sy + selected-&gt;dy;</div>
+<div class="line"><span class="lineno">  237</span> </div>
+<div class="line"><span class="lineno">  238</span>        <span class="keywordflow">return</span> <span class="keyword">new</span> FourByFour_Move(sx, sy, <a class="code hl_variable" href="_connect_four___a_i_8h.html#a6199b45f7501379a261dc00fbf03d36c">dx</a>, <a class="code hl_variable" href="_connect_four___a_i_8h.html#a6a1222a651c5f8c372315fba163c2d23">dy</a>, symbol);</div>
+<div class="line"><span class="lineno">  239</span>    }</div>
+<div class="line"><span class="lineno">  240</span>}</div>
+<div class="ttc" id="a_board_game___classes_8h_html_abe590f3c9109f404f003d5d7e4f0fccfad19cbc472227d1e3d1d276c2cbc0e513"><div class="ttname"><a href="_board_game___classes_8h.html#abe590f3c9109f404f003d5d7e4f0fccfad19cbc472227d1e3d1d276c2cbc0e513">PlayerType::COMPUTER</a></div><div class="ttdeci">@ COMPUTER</div><div class="ttdoc">A computer-controlled player.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00029">BoardGame_Classes.h:29</a></div></div>
+<div class="ttc" id="a_connect_four___a_i_8h_html_a6199b45f7501379a261dc00fbf03d36c"><div class="ttname"><a href="_connect_four___a_i_8h.html#a6199b45f7501379a261dc00fbf03d36c">dx</a></div><div class="ttdeci">int dx[4]</div><div class="ttdef"><b>Definition</b> <a href="_connect_four___a_i_8h_source.html#l00003">ConnectFour_AI.h:3</a></div></div>
+<div class="ttc" id="a_connect_four___a_i_8h_html_a6a1222a651c5f8c372315fba163c2d23"><div class="ttname"><a href="_connect_four___a_i_8h.html#a6a1222a651c5f8c372315fba163c2d23">dy</a></div><div class="ttdeci">int dy[4]</div><div class="ttdef"><b>Definition</b> <a href="_connect_four___a_i_8h_source.html#l00004">ConnectFour_AI.h:4</a></div></div>
+<div class="ttc" id="aclass_board_html_a117f2e61fdb7deccca333bbbc9c62d3a"><div class="ttname"><a href="class_board.html#a117f2e61fdb7deccca333bbbc9c62d3a">Board::get_board_matrix</a></div><div class="ttdeci">vector&lt; vector&lt; T &gt; &gt; get_board_matrix() const</div><div class="ttdoc">Return a copy of the current board as a 2D vector.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00085">BoardGame_Classes.h:85</a></div></div>
+<div class="ttc" id="aclass_board_html_a93b130eff67bd4476fab27be8341cb78"><div class="ttname"><a href="class_board.html#a93b130eff67bd4476fab27be8341cb78">Board::get_rows</a></div><div class="ttdeci">int get_rows() const</div><div class="ttdoc">Get number of rows.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00091">BoardGame_Classes.h:91</a></div></div>
+<div class="ttc" id="aclass_board_html_ac665e1ed1f49125fab248e2c9ddfd608"><div class="ttname"><a href="class_board.html#ac665e1ed1f49125fab248e2c9ddfd608">Board::get_columns</a></div><div class="ttdeci">int get_columns() const</div><div class="ttdoc">Get number of columns.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00094">BoardGame_Classes.h:94</a></div></div>
+<div class="ttc" id="aclass_four_by_four___a_i_html_a4829e23647e22cfb6b813f775b570c36"><div class="ttname"><a href="class_four_by_four___a_i.html#a4829e23647e22cfb6b813f775b570c36">FourByFour_AI::DEFAULT_DEPTH</a></div><div class="ttdeci">static const int DEFAULT_DEPTH</div><div class="ttdoc">Default recursion depth for Minimax.</div><div class="ttdef"><b>Definition</b> <a href="_four_by_four___a_i_8h_source.html#l00030">FourByFour_AI.h:30</a></div></div>
+<div class="ttc" id="aclass_four_by_four___a_i_html_ae5e838898c9e9e92bdb8ebc31c6ab743"><div class="ttname"><a href="class_four_by_four___a_i.html#ae5e838898c9e9e92bdb8ebc31c6ab743">FourByFour_AI::get_best_move</a></div><div class="ttdeci">static FourByFour_Move * get_best_move(FourByFour_Board *board, Player&lt; char &gt; *me, Player&lt; char &gt; *opp, int depth=DEFAULT_DEPTH)</div><div class="ttdoc">Calculates the best move for the current board state.</div><div class="ttdef"><b>Definition</b> <a href="_four_by_four___a_i_8cpp_source.html#l00462">FourByFour_AI.cpp:462</a></div></div>
+<div class="ttc" id="aclass_four_by_four___move_html_a3da88a96c970612122d0573e8eda42f4"><div class="ttname"><a href="class_four_by_four___move.html#a3da88a96c970612122d0573e8eda42f4">FourByFour_Move::get_src_x</a></div><div class="ttdeci">int get_src_x() const</div><div class="ttdoc">Get the source row index.</div><div class="ttdef"><b>Definition</b> <a href="_four_by_four___move_8h_source.html#l00044">FourByFour_Move.h:44</a></div></div>
+<div class="ttc" id="aclass_four_by_four___move_html_aabc9d8458438905f71b86173aba29a3c"><div class="ttname"><a href="class_four_by_four___move.html#aabc9d8458438905f71b86173aba29a3c">FourByFour_Move::get_dst_x</a></div><div class="ttdeci">int get_dst_x() const</div><div class="ttdoc">Get the destination row index (alias for standard Move x).</div><div class="ttdef"><b>Definition</b> <a href="_four_by_four___move_8h_source.html#l00050">FourByFour_Move.h:50</a></div></div>
+<div class="ttc" id="aclass_four_by_four___move_html_ad9af3475cc7df92ca7f5c74659012038"><div class="ttname"><a href="class_four_by_four___move.html#ad9af3475cc7df92ca7f5c74659012038">FourByFour_Move::get_dst_y</a></div><div class="ttdeci">int get_dst_y() const</div><div class="ttdoc">Get the destination column index (alias for standard Move y).</div><div class="ttdef"><b>Definition</b> <a href="_four_by_four___move_8h_source.html#l00053">FourByFour_Move.h:53</a></div></div>
+<div class="ttc" id="aclass_four_by_four___move_html_adc0539611645d1aabb53591261f5388a"><div class="ttname"><a href="class_four_by_four___move.html#adc0539611645d1aabb53591261f5388a">FourByFour_Move::get_src_y</a></div><div class="ttdeci">int get_src_y() const</div><div class="ttdoc">Get the source column index.</div><div class="ttdef"><b>Definition</b> <a href="_four_by_four___move_8h_source.html#l00047">FourByFour_Move.h:47</a></div></div>
+<div class="ttc" id="aclass_player_html_a2df3bd299bf7aecfa2275ec6902a60f8"><div class="ttname"><a href="class_player.html#a2df3bd299bf7aecfa2275ec6902a60f8">Player::get_type</a></div><div class="ttdeci">PlayerType get_type() const</div><div class="ttdoc">Get player type (e.g., &#39;H&#39; or &#39;C&#39;).</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00158">BoardGame_Classes.h:158</a></div></div>
+<div class="ttc" id="aclass_player_html_a508617eddfae8915d098102d480fc888"><div class="ttname"><a href="class_player.html#a508617eddfae8915d098102d480fc888">Player::get_board_ptr</a></div><div class="ttdeci">Board&lt; T &gt; * get_board_ptr() const</div><div class="ttdoc">Get a pointer to the game board.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00164">BoardGame_Classes.h:164</a></div></div>
+<div class="ttc" id="aclass_player_html_aed2af19790ba73190e3ebeea589518e1"><div class="ttname"><a href="class_player.html#aed2af19790ba73190e3ebeea589518e1">Player::get_name</a></div><div class="ttdeci">string get_name() const</div><div class="ttdoc">Get the player&#39;s name.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00155">BoardGame_Classes.h:155</a></div></div>
+<div class="ttc" id="aclass_player_html_af56f0bf98c0423a3a75b0848607d03a4"><div class="ttname"><a href="class_player.html#af56f0bf98c0423a3a75b0848607d03a4">Player::get_symbol</a></div><div class="ttdeci">T get_symbol() const</div><div class="ttdoc">Get the player&#39;s symbol.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00161">BoardGame_Classes.h:161</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00029">COMPUTER</a>, <a class="el" href="_four_by_four___a_i_8h_source.html#l00030">FourByFour_AI::DEFAULT_DEPTH</a>, <a class="el" href="_connect_four___a_i_8h_source.html#l00003">dx</a>, <a class="el" href="_connect_four___a_i_8h_source.html#l00004">dy</a>, <a class="el" href="_four_by_four___a_i_8cpp_source.html#l00462">FourByFour_AI::get_best_move()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00085">Board&lt; T &gt;::get_board_matrix()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00164">Player&lt; T &gt;::get_board_ptr()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00094">Board&lt; T &gt;::get_columns()</a>, <a class="el" href="_four_by_four___move_8h_source.html#l00050">FourByFour_Move::get_dst_x()</a>, <a class="el" href="_four_by_four___move_8h_source.html#l00053">FourByFour_Move::get_dst_y()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00155">Player&lt; T &gt;::get_name()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00091">Board&lt; T &gt;::get_rows()</a>, <a class="el" href="_four_by_four___move_8h_source.html#l00044">FourByFour_Move::get_src_x()</a>, <a class="el" href="_four_by_four___move_8h_source.html#l00047">FourByFour_Move::get_src_y()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00161">Player&lt; T &gt;::get_symbol()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00158">Player&lt; T &gt;::get_type()</a>, and <a class="el" href="_board_game___classes_8h_source.html#l00028">HUMAN</a>.</p>
 
 </div>

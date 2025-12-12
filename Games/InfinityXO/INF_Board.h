@@ -1,6 +1,6 @@
 /**
  * @file INF_Board.h
- * @brief Implementation of the Infinite Tic-Tac-Toe Board
+ * @brief Declaration of the Infinite Tic-Tac-Toe Board
  * @author The Whole Team
  * @date 2025
  * @version 1.0

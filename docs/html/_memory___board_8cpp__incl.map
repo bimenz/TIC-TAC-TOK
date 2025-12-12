@@ -6,7 +6,7 @@
 <area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="253,45,291,226,286,226,248,48"/>
 <area shape="rect" id="Node000004" title=" " alt="" coords="334,94,394,120"/>
 <area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="276,44,336,85,330,85,275,49"/>
-<area shape="rect" id="Node000005" href="$_memory___board_8h.html" title="Implementation of the Memory (Match&#45;Match) game board." alt="" coords="122,94,242,120"/>
+<area shape="rect" id="Node000005" href="$_memory___board_8h.html" title="Declaration of the Memory (Match&#45;Match) game board." alt="" coords="122,94,242,120"/>
 <area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="232,44,204,84,200,80,229,48"/>
 <area shape="rect" id="Node000006" href="$_board_game___classes_8h.html" title=" " alt="" coords="78,168,258,193"/>
 <area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="182,118,176,154,171,151,178,122"/>

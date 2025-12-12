@@ -97,14 +97,40 @@ $(function(){initNavTree('_four_by_four___a_i_8cpp_source.html','',''); });
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="class_four_by_four___a_i.html#abf5eaa154e589315c4278c60d800c12b">FourByFour_AI::INF</a> = 1000000;</div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="class_four_by_four___a_i.html#a91ffb429a749f60fc66bd9498ccb8204">FourByFour_AI::DX</a>[4] = {-1, 1, 0, 0};</div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="class_four_by_four___a_i.html#a1dee893fb54a2bf39ca5f38622428889">FourByFour_AI::DY</a>[4] = {0, 0, -1, 1};</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="class_four_by_four___a_i.html#a1dee893fb54a2bf39ca5f38622428889">FourByFour_AI::DY</a>[4] = {0, 0, -1, 1};<span class="comment"></span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> * The function &quot;in_bounds&quot; checks if a given coordinate (x, y) is within the bounds of a 4x4 grid.</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> * @param x The parameter `x` represents the x-coordinate of a cell in a 4x4 grid. The `in_bounds`</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment"> * function is used to check if the given x and y coordinates are within the bounds of the 4x4 grid.</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment"> * @param y The `y` parameter in the `in_bounds` function represents the vertical position in a 4x4</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment"> * grid. It is used to check if a given coordinate is within the bounds of the grid.</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment"> * @return The function `in_bounds` returns a boolean value, which is `true` if the given coordinates</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment"> * `(x, y)` are within the bounds of a 4x4 grid (i.e., if `x` and `y` are both greater than or equal to</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment"> * 0 and less than 4), and `false` otherwise.</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00019" data-start="{" data-end="}">
 <div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="class_four_by_four___a_i.html#a1f9ab3fb52e6deb7b2691e6c0294fa35">   19</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_four_by_four___a_i.html#a1f9ab3fb52e6deb7b2691e6c0294fa35">FourByFour_AI::in_bounds</a>(<span class="keywordtype">int</span> x, <span class="keywordtype">int</span> y)</div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>{</div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keywordflow">return</span> x &gt;= 0 &amp;&amp; x &lt; 4 &amp;&amp; y &gt;= 0 &amp;&amp; y &lt; 4;</div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>}</div>
 </div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment"></span> </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment"> * The function generates possible moves for a given symbol on a 4x4 board based on the current board</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment"> * state.</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="comment"> * @param board The `board` parameter is of type `FourByFour_Board`, which represents the game board</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="comment"> * for a 4x4 game. It contains information about the current state of the game board, such as the</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="comment"> * positions of symbols on the board.</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="comment"> * @param symbol The `symbol` parameter in the `generate_moves` function represents the player&#39;s symbol</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="comment"> * on the game board. It is used to identify the player&#39;s pieces on the board so that valid moves can</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="comment"> * be generated based on the current board state.</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="comment"> * @return The function `generate_moves` returns a vector of `FourByFour_Move` objects, which are</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="comment"> * generated based on the input `FourByFour_Board` and symbol provided.</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00038" data-start="{" data-end="}">
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="class_four_by_four___a_i.html#af7553f66fba09362b1d1b2b47a8e0df9">   38</a></span>std::vector&lt;FourByFour_Move&gt; <a class="code hl_function" href="class_four_by_four___a_i.html#af7553f66fba09362b1d1b2b47a8e0df9">FourByFour_AI::generate_moves</a>(</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keyword">const</span> <a class="code hl_class" href="class_four_by_four___board.html">FourByFour_Board</a> &amp;board,</div>
@@ -136,14 +162,38 @@ $(function(){initNavTree('_four_by_four___a_i_8cpp_source.html','',''); });
 <div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keywordflow">return</span> moves;</div>
 <div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>}</div>
 </div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="comment"></span> </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="comment"> * The function counts the number of possible moves for a given symbol on a FourByFour board.</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="comment"> * @param board The `board` parameter represents the current state of the game board in the FourByFour</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="comment"> * game. It contains information about the positions of the symbols on the board.</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="comment"> * @param symbol Symbol is the player&#39;s symbol (either &#39;X&#39; or &#39;O&#39;) for whom you want to count the</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="comment"> * mobility on the board.</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span><span class="comment"> * @return The function `count_mobility` is returning the number of possible moves that can be made by</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="comment"> * the player with the given symbol on the provided board.</span></div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00079" data-start="{" data-end="}">
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="class_four_by_four___a_i.html#a6c97f95bc3be5eb26d6c2859d153773d">   79</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="class_four_by_four___a_i.html#a6c97f95bc3be5eb26d6c2859d153773d">FourByFour_AI::count_mobility</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_four_by_four___board.html">FourByFour_Board</a> &amp;board, <span class="keywordtype">char</span> symbol)</div>
 <div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>{</div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code hl_function" href="class_four_by_four___a_i.html#af7553f66fba09362b1d1b2b47a8e0df9">generate_moves</a>(board, symbol).size());</div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>}</div>
 </div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="comment"></span> </div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="comment"> * This function counts the occurrences of a specific symbol in the center squares of a 4x4 board.</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="comment"> * @param board The `board` parameter is an object of the `FourByFour_Board` class, which represents</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="comment"> * the game board for a 4x4 game. The `get_board_matrix()` method of the `FourByFour_Board` class</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="comment"> * returns a 2D matrix representing the current state of</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="comment"> * @param symbol The `symbol` parameter represents the player&#39;s symbol (either &#39;X&#39; or &#39;O&#39;) for which</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="comment"> * you want to count the number of occurrences in the center squares of the board. The function</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="comment"> * `count_center_control` takes a `FourByFour_Board` object and the player&#39;s symbol as</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="comment"> * @return The function `count_center_control` returns the count of how many times the symbol appears</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span><span class="comment"> * in the center squares of the board, specifically at positions (1,1), (1,2), (2,1), and (2,2).</span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00097" data-start="{" data-end="}">
 <div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="class_four_by_four___a_i.html#aaeed575bf23ce3a2d32bb6c39882422e">   97</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="class_four_by_four___a_i.html#aaeed575bf23ce3a2d32bb6c39882422e">FourByFour_AI::count_center_control</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_four_by_four___board.html">FourByFour_Board</a> &amp;board, <span class="keywordtype">char</span> symbol)</div>
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>{</div>
@@ -163,7 +213,22 @@ $(function(){initNavTree('_four_by_four___a_i_8cpp_source.html','',''); });
 <div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    <span class="keywordflow">return</span> count;</div>
 <div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>}</div>
 </div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="comment"></span> </div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span><span class="comment"> * The function `count_threats` in the `FourByFour_AI` class calculates the number of potential threats</span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span><span class="comment"> * (lines of 3 with 2 symbols and 1 empty space) for a given symbol on a 4x4 board.</span></div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span><span class="comment"> * @param board The `FourByFour_AI::count_threats` function you provided is used to count potential</span></div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span><span class="comment"> * threats in a 4x4 board for a given symbol. The function iterates through all possible lines of 3 in</span></div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span><span class="comment"> * horizontal, vertical, diagonal, and anti-diagonal directions to check for threats</span></div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span><span class="comment"> * @param symbol The `symbol` parameter in the `count_threats` function represents the player&#39;s symbol</span></div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span><span class="comment"> * (either &#39;X&#39; or &#39;O&#39;) for which you want to count the threats on the board. The function analyzes the</span></div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span><span class="comment"> * board to find potential threats where the player could win by placing one more symbol in</span></div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><span class="comment"> * @return The function `count_threats` in the provided code snippet returns the total number of</span></div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><span class="comment"> * potential threats (lines of 3 with 2 symbols of the given `symbol` and 1 empty space) on the</span></div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="comment"> * FourByFour board represented by the `board` parameter.</span></div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00130" data-start="{" data-end="}">
 <div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="class_four_by_four___a_i.html#a9b273f1a3071c911b027ba2cfdd721ee">  130</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="class_four_by_four___a_i.html#a9b273f1a3071c911b027ba2cfdd721ee">FourByFour_AI::count_threats</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_four_by_four___board.html">FourByFour_Board</a> &amp;board, <span class="keywordtype">char</span> symbol)</div>
 <div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>{</div>
@@ -263,7 +328,20 @@ $(function(){initNavTree('_four_by_four___a_i_8cpp_source.html','',''); });
 <div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>    <span class="keywordflow">return</span> threats;</div>
 <div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>}</div>
 </div>
-<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span></div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span><span class="comment"></span> </div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span><span class="comment"> * The function checks if a player has an immediate win in a FourByFour game board.</span></div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span><span class="comment"> * @param board The `board` parameter represents the current state of the game board in a FourByFour</span></div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span><span class="comment"> * game. It contains information about the positions of the players&#39; symbols on the board.</span></div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span><span class="comment"> * @param player The `player` parameter is a pointer to an object of type `Player&lt;char&gt;`, which</span></div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span><span class="comment"> * represents a player in the game. The `Player` class is a template class that takes a type parameter,</span></div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span><span class="comment"> * in this case, `char`. The `player` object has a method `get_symbol()`</span></div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span><span class="comment"> * @return The function `has_immediate_win` returns a boolean value indicating whether the player has</span></div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span><span class="comment"> * an immediate win on the board. If there is a move that results in a win for the player, the function</span></div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span><span class="comment"> * returns true. Otherwise, it returns false.</span></div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00241" data-start="{" data-end="}">
 <div class="line"><a id="l00241" name="l00241"></a><span class="lineno"><a class="line" href="class_four_by_four___a_i.html#a2f7d63d2294b2b5a5c93f51c3f22fedf">  241</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_four_by_four___a_i.html#a2f7d63d2294b2b5a5c93f51c3f22fedf">FourByFour_AI::has_immediate_win</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_four_by_four___board.html">FourByFour_Board</a> &amp;board, <a class="code hl_class" href="class_player.html">Player&lt;char&gt;</a> *player)</div>
 <div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>{</div>
@@ -287,7 +365,25 @@ $(function(){initNavTree('_four_by_four___a_i_8cpp_source.html','',''); });
 <div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>}</div>
 </div>
-<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span></div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span><span class="comment"></span> </div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span><span class="comment"> * The evaluate function in the FourByFour_AI class calculates a score based on mobility, center</span></div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span><span class="comment"> * control, threats, and immediate win conditions for a given game board state.</span></div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span><span class="comment"> * @param board The `board` parameter represents the current state of the game board in the FourByFour</span></div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span><span class="comment"> * game. It contains information about the positions of symbols on the board.</span></div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span><span class="comment"> * @param max_symbol The `max_symbol` parameter represents the symbol used by the maximizing player in</span></div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span><span class="comment"> * the game. In many two-player games like Tic-Tac-Toe or Connect Four, players are represented by</span></div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span><span class="comment"> * symbols such as &#39;X&#39; or &#39;O&#39;. The `max_symbol` is the symbol used by the player whose</span></div>
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span><span class="comment"> * @param min_symbol The `min_symbol` parameter in the `evaluate` function represents the symbol used</span></div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span><span class="comment"> * by the opponent player in the game. It is necessary to differentiate between the symbols used by the</span></div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span><span class="comment"> * two players (max and min) to evaluate the game state accurately.</span></div>
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span><span class="comment"> * @return The evaluate function returns an integer score that represents the evaluation of the current</span></div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span><span class="comment"> * game state based on various factors such as mobility difference, center control, threats, and quick</span></div>
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span><span class="comment"> * tactical cues. The score is calculated by summing up the contributions from these factors, and it is</span></div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span><span class="comment"> * used to determine the best move for the AI player in the FourByFour game.</span></div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00281" data-start="{" data-end="}">
 <div class="line"><a id="l00281" name="l00281"></a><span class="lineno"><a class="line" href="class_four_by_four___a_i.html#a58ca0f1dd707767273841b5c3e0f805a">  281</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="class_four_by_four___a_i.html#a58ca0f1dd707767273841b5c3e0f805a">FourByFour_AI::evaluate</a>(</div>
 <div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>    <span class="keyword">const</span> <a class="code hl_class" href="class_four_by_four___board.html">FourByFour_Board</a> &amp;board,</div>
@@ -327,7 +423,47 @@ $(function(){initNavTree('_four_by_four___a_i_8cpp_source.html','',''); });
 <div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="_connect_four___a_i_8h.html#a6022636447fb1e9167f36950918a0342">score</a>;</div>
 <div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>}</div>
 </div>
-<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span></div>
+<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span><span class="comment"></span> </div>
+<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span><span class="comment"> * The above function implements the minimax algorithm with alpha-beta pruning for a FourByFour game AI</span></div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span><span class="comment"> * to determine the best move based on maximizing player&#39;s symbol and minimizing player&#39;s symbol.</span></div>
+<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span><span class="comment"> * @param board The `board` parameter represents the current state of the game board in the FourByFour</span></div>
+<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span><span class="comment"> * game. It is of type `FourByFour_Board`, which likely contains information about the positions of the</span></div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span><span class="comment"> * game pieces.</span></div>
+<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span><span class="comment"> * @param me The `me` parameter represents the player object for the current player (AI) in the minimax</span></div>
+<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span><span class="comment"> * algorithm. It is used to determine the moves and evaluate the board state from the perspective of</span></div>
+<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span><span class="comment"> * the AI player during the minimax search.</span></div>
+<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span><span class="comment"> * @param opp The `opp` parameter in the `minimax` function represents the opponent player in the game.</span></div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span><span class="comment"> * It is a pointer to a `Player&lt;char&gt;` object, which likely contains information about the opponent&#39;s</span></div>
+<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span><span class="comment"> * moves, symbols, and other relevant data for the game being played. This parameter is used in the</span></div>
+<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span><span class="comment"> * @param depth The `depth` parameter in the `minimax` function represents the current depth in the</span></div>
+<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span><span class="comment"> * game tree that the algorithm is exploring. It is used to control the depth of the search and</span></div>
+<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span><span class="comment"> * determine when to stop the recursive calls and evaluate the board state.</span></div>
+<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span><span class="comment"> * @param alpha Alpha is the best value that the maximizing player can guarantee at that level or</span></div>
+<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span><span class="comment"> * above. It represents the minimum score that the maximizing player is assured of.</span></div>
+<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span><span class="comment"> * @param beta In the minimax algorithm, the parameter `beta` represents the maximum score that the</span></div>
+<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span><span class="comment"> * minimizing player (opponent) is assured of. It is used in conjunction with the `alpha` parameter to</span></div>
+<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span><span class="comment"> * perform alpha-beta pruning, which helps in reducing the number of nodes that need to be evaluated in</span></div>
+<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span><span class="comment"> * the search</span></div>
+<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span><span class="comment"> * @param maximizing The `maximizing` parameter in the `minimax` function indicates whether the current</span></div>
+<div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span><span class="comment"> * player is maximizing or not. When `maximizing` is true, it means that the player is trying to</span></div>
+<div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span><span class="comment"> * maximize their score in the game tree, and when it&#39;s false, the player is trying to</span></div>
+<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span><span class="comment"> * @param max_symbol The `max_symbol` parameter in the `minimax` function represents the symbol used by</span></div>
+<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span><span class="comment"> * the maximizing player in the game. This symbol is typically associated with the player who is trying</span></div>
+<div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span><span class="comment"> * to maximize their score or chances of winning in the game. In the context of your code snippet,</span></div>
+<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span><span class="comment"> * `max_symbol`</span></div>
+<div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span><span class="comment"> * @param min_symbol The `min_symbol` parameter in the `minimax` function represents the symbol used by</span></div>
+<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span><span class="comment"> * the opponent player in the game. It is necessary to differentiate between the symbols used by the</span></div>
+<div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span><span class="comment"> * two players (your player represented by `max_symbol` and the opponent player represented by</span></div>
+<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span><span class="comment"> * `min_symbol`) for evaluation and</span></div>
+<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span><span class="comment"> * @return The `minimax` function is returning an integer value representing the evaluation of the</span></div>
+<div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span><span class="comment"> * current board state based on the minimax algorithm. The evaluation can be a score indicating the</span></div>
+<div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span><span class="comment"> * desirability of the board state for the maximizing player (`me`) or the minimizing player (`opp`).</span></div>
+<div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span><span class="comment"> * The function calculates this evaluation recursively by exploring possible moves and choosing the</span></div>
+<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span><span class="comment"> * best move for the current player while considering the opponent&#39;s moves</span></div>
+<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00359" data-start="{" data-end="}">
 <div class="line"><a id="l00359" name="l00359"></a><span class="lineno"><a class="line" href="class_four_by_four___a_i.html#ac22a2e9045165ce138fbb1117bc5ded1">  359</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="class_four_by_four___a_i.html#ac22a2e9045165ce138fbb1117bc5ded1">FourByFour_AI::minimax</a>(</div>
 <div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span>    <a class="code hl_class" href="class_four_by_four___board.html">FourByFour_Board</a> &amp;board,</div>
@@ -413,7 +549,26 @@ $(function(){initNavTree('_four_by_four___a_i_8cpp_source.html','',''); });
 <div class="line"><a id="l00440" name="l00440"></a><span class="lineno">  440</span>    }</div>
 <div class="line"><a id="l00441" name="l00441"></a><span class="lineno">  441</span>}</div>
 </div>
-<div class="line"><a id="l00442" name="l00442"></a><span class="lineno">  442</span></div>
+<div class="line"><a id="l00442" name="l00442"></a><span class="lineno">  442</span><span class="comment"></span> </div>
+<div class="line"><a id="l00443" name="l00443"></a><span class="lineno">  443</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00444" name="l00444"></a><span class="lineno">  444</span><span class="comment"> * The function `get_best_move` implements a minimax algorithm with alpha-beta pruning to find the best</span></div>
+<div class="line"><a id="l00445" name="l00445"></a><span class="lineno">  445</span><span class="comment"> * move for a player in a FourByFour game.</span></div>
+<div class="line"><a id="l00446" name="l00446"></a><span class="lineno">  446</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00447" name="l00447"></a><span class="lineno">  447</span><span class="comment"> * @param board The `board` parameter represents the current state of the FourByFour game board. It is</span></div>
+<div class="line"><a id="l00448" name="l00448"></a><span class="lineno">  448</span><span class="comment"> * a pointer to a `FourByFour_Board` object.</span></div>
+<div class="line"><a id="l00449" name="l00449"></a><span class="lineno">  449</span><span class="comment"> * @param me The `me` parameter in the `get_best_move` function represents the player object for the AI</span></div>
+<div class="line"><a id="l00450" name="l00450"></a><span class="lineno">  450</span><span class="comment"> * player that the function is trying to find the best move for. It contains information about the AI</span></div>
+<div class="line"><a id="l00451" name="l00451"></a><span class="lineno">  451</span><span class="comment"> * player, such as its symbol (e.g., &#39;X&#39; or &#39;O&#39;).</span></div>
+<div class="line"><a id="l00452" name="l00452"></a><span class="lineno">  452</span><span class="comment"> * @param opp The `opp` parameter in the `get_best_move` function represents the opponent player in the</span></div>
+<div class="line"><a id="l00453" name="l00453"></a><span class="lineno">  453</span><span class="comment"> * game. It is of type `Player&lt;char&gt;*`, which means it is a pointer to an object of the `Player` class</span></div>
+<div class="line"><a id="l00454" name="l00454"></a><span class="lineno">  454</span><span class="comment"> * templated with `char`. The `opp` player object is used to</span></div>
+<div class="line"><a id="l00455" name="l00455"></a><span class="lineno">  455</span><span class="comment"> * @param depth The `depth` parameter in the `get_best_move` function represents the depth of the</span></div>
+<div class="line"><a id="l00456" name="l00456"></a><span class="lineno">  456</span><span class="comment"> * minimax algorithm. It determines how many moves ahead the AI will consider while evaluating the best</span></div>
+<div class="line"><a id="l00457" name="l00457"></a><span class="lineno">  457</span><span class="comment"> * move. A higher depth value means the AI will look further into the future, but it also increases the</span></div>
+<div class="line"><a id="l00458" name="l00458"></a><span class="lineno">  458</span><span class="comment"> * computational complexity of</span></div>
+<div class="line"><a id="l00459" name="l00459"></a><span class="lineno">  459</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00460" name="l00460"></a><span class="lineno">  460</span><span class="comment"> * @return A pointer to the best move found by the AI algorithm is being returned.</span></div>
+<div class="line"><a id="l00461" name="l00461"></a><span class="lineno">  461</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00462" data-start="{" data-end="}">
 <div class="line"><a id="l00462" name="l00462"></a><span class="lineno"><a class="line" href="class_four_by_four___a_i.html#ae5e838898c9e9e92bdb8ebc31c6ab743">  462</a></span><a class="code hl_class" href="class_four_by_four___move.html">FourByFour_Move</a> *<a class="code hl_function" href="class_four_by_four___a_i.html#ae5e838898c9e9e92bdb8ebc31c6ab743">FourByFour_AI::get_best_move</a>(</div>
 <div class="line"><a id="l00463" name="l00463"></a><span class="lineno">  463</span>    <a class="code hl_class" href="class_four_by_four___board.html">FourByFour_Board</a> *board,</div>

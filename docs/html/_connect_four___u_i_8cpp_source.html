@@ -98,9 +98,24 @@ $(function(){initNavTree('_connect_four___u_i_8cpp_source.html','',''); });
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="_connect_four___u_i_8h.html">ConnectFour_UI.h</a>&quot;</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">using namespace </span>std;</div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"></span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> * The ConnectFour_UI constructor initializes the UI with a welcome message for the Connect-Four game</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> * and a board size of 7.</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment"> */</span></div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="class_connect_four___u_i.html#a31bce651887bdeb060aed69a4dcab463">   12</a></span><a class="code hl_function" href="class_connect_four___u_i.html#a31bce651887bdeb060aed69a4dcab463">ConnectFour_UI::ConnectFour_UI</a>() : <a class="code hl_function" href="class_u_i.html#ae50eed41905ca2f8dc103d9bef427fe6">UI</a>&lt;char&gt;(<span class="stringliteral">&quot;Welcome to Connect-Four!&quot;</span>, 7) {}</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment"></span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment"> * The function creates a player object based on the given name, symbol, and player type.</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment"> * @param name The `name` parameter is a string that represents the name of the player being created.</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment"> * @param symbol The `symbol` parameter represents the character symbol associated with the player,</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment"> * such as &#39;X&#39; or &#39;O&#39; in a game like Connect Four.</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment"> * @param type The `type` parameter in the `create_player` function is of type `PlayerType`. It is used</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment"> * to determine whether the player being created is a human player or a computer player.</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment"> * @return A pointer to a `Player&lt;char&gt;` object is being returned.</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00025" data-start="{" data-end="}">
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="class_connect_four___u_i.html#afb5c65170de7fc72fe856353c754f783">   25</a></span><a class="code hl_class" href="class_player.html">Player&lt;char&gt;</a> *<a class="code hl_function" href="class_connect_four___u_i.html#afb5c65170de7fc72fe856353c754f783">ConnectFour_UI::create_player</a>(<span class="keywordtype">string</span> &amp;name, <span class="keywordtype">char</span> symbol, <a class="code hl_enumeration" href="_board_game___classes_8h.html#abe590f3c9109f404f003d5d7e4f0fccf">PlayerType</a> type)</div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>{</div>
@@ -111,7 +126,19 @@ $(function(){initNavTree('_connect_four___u_i_8cpp_source.html','',''); });
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keywordflow">return</span> <span class="keyword">new</span> <a class="code hl_class" href="class_player.html">Player&lt;char&gt;</a>(name, symbol, type);</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>}</div>
 </div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="comment"></span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="comment"> * The function `get_move` in the ConnectFour_UI class prompts a human player to choose a column or</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="comment"> * generates a random column for a computer player, then returns a Move object with the chosen column</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="comment"> * and player&#39;s symbol.</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="comment"> * @param player The `player` parameter is an object of type `Player&lt;char&gt;`, which represents a player</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="comment"> * in a game of Connect Four. The `Player` class has methods such as `get_type()`, `get_board_ptr()`,</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="comment"> * and `get_symbol()` that are used to retrieve information about the player</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment"> * @return A new Move object is being returned with a column index specified by the variable `y`, a row</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment"> * index of -1, and the player&#39;s symbol.</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00046" data-start="{" data-end="}">
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="class_connect_four___u_i.html#a3b8fec2373471044c0e2c0f307a20834">   46</a></span><a class="code hl_class" href="class_move.html">Move&lt;char&gt;</a> *<a class="code hl_function" href="class_connect_four___u_i.html#a3b8fec2373471044c0e2c0f307a20834">ConnectFour_UI::get_move</a>(<a class="code hl_class" href="class_player.html">Player&lt;char&gt;</a> *player)</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>{</div>

@@ -108,7 +108,7 @@ Include dependency graph for Diamond_Board.cpp:</div>
 <area shape="poly" title=" " alt="" coords="251,45,291,226,286,226,247,48"/>
 <area shape="rect" title=" " alt="" coords="334,94,394,120"/>
 <area shape="poly" title=" " alt="" coords="275,44,335,85,330,85,274,49"/>
-<area shape="rect" href="_diamond___board_8h.html" title="Implementation of the Diamond Tic&#45;Tac&#45;Toe game board." alt="" coords="118,94,244,120"/>
+<area shape="rect" href="_diamond___board_8h.html" title="Declaration of the Diamond Tic&#45;Tac&#45;Toe game board." alt="" coords="118,94,244,120"/>
 <area shape="poly" title=" " alt="" coords="231,44,202,84,198,80,227,48"/>
 <area shape="rect" href="_board_game___classes_8h.html" title=" " alt="" coords="78,168,258,193"/>
 <area shape="poly" title=" " alt="" coords="180,118,175,153,170,151,177,122"/>
@@ -159,7 +159,10 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>The function <span class="tt"><a class="el" href="#a9d1f68859a156a31bddbc24b06e29a62" title="The function IsValidCell checks if a cell with coordinates (x, y) is within a certain distance from t...">IsValidCell</a></span> returns a boolean value indicating whether the cell at coordinates (x, y) is valid. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="_diamond___board_8cpp_source.html#l00021">21</a> of file <a class="el" href="_diamond___board_8cpp_source.html">Diamond_Board.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">   22</span>{</div>
+<div class="line"><span class="lineno">   23</span>    <span class="keywordflow">return</span> (abs(x - 3) + abs(y - 3) &lt;= 3);</div>
+<div class="line"><span class="lineno">   24</span>}</div>
+</div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="_diamond___board_8cpp_source.html#l00030">Diamond_Board::Diamond_Board()</a>, and <a class="el" href="_diamond___board_8cpp_source.html#l00094">Diamond_Board::is_win()</a>.</p>
 
 </div>

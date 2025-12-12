@@ -1,6 +1,6 @@
 <map id="Games/Obstacles/Obstacles.h" name="Games/Obstacles/Obstacles.h">
 <area shape="rect" id="Node000001" title=" " alt="" coords="129,5,330,31"/>
-<area shape="rect" id="Node000002" href="$_obstacles___board_8h.html" title="Implementation of the Obstacles Game Board." alt="" coords="16,79,149,105"/>
+<area shape="rect" id="Node000002" href="$_obstacles___board_8h.html" title="Declaration of the Obstacles Game Board." alt="" coords="16,79,149,105"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="203,34,123,74,120,70,206,29"/>
 <area shape="rect" id="Node000008" href="$_obstacles___u_i_8h.html" title="User Interface for the Obstacles Game." alt="" coords="173,79,286,105"/>
 <area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="231,29,232,64,227,62,228,34"/>

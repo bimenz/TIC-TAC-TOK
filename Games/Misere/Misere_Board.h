@@ -1,6 +1,6 @@
 /**
  * @file Misere_Board.h
- * @brief Implementation of the Misere Tic-Tac-Toe Board
+ * @brief Declaration of the Misere Tic-Tac-Toe Board
  * @author Amar Ayman @3mortal-dev
  * @date 2025
  * @version 1.0

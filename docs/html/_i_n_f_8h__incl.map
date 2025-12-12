@@ -1,6 +1,6 @@
 <map id="Games/InfinityXO/INF.h" name="Games/InfinityXO/INF.h">
 <area shape="rect" id="Node000001" title=" " alt="" coords="130,5,291,31"/>
-<area shape="rect" id="Node000002" href="$_i_n_f___board_8h.html" title="Implementation of the Infinite Tic&#45;Tac&#45;Toe Board." alt="" coords="218,79,313,105"/>
+<area shape="rect" id="Node000002" href="$_i_n_f___board_8h.html" title="Declaration of the Infinite Tic&#45;Tac&#45;Toe Board." alt="" coords="218,79,313,105"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,29,250,67,244,67,219,34"/>
 <area shape="rect" id="Node000009" href="$_i_n_f___u_i_8h.html" title="User Interface for Infinite Tic&#45;Tac&#45;Toe." alt="" coords="118,79,194,105"/>
 <area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="203,29,176,68,172,65,200,33"/>

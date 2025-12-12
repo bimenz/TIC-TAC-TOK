@@ -157,7 +157,52 @@ Private Member Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>An <a class="el" href="struct_a_i__move.html" title="Helper structure to store a move and its associated score.">AI_move</a> structure containing the best move and its score </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="_misere___a_i_8cpp_source.html#l00046">46</a> of file <a class="el" href="_misere___a_i_8cpp_source.html">Misere_AI.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">   47</span>{</div>
+<div class="line"><span class="lineno">   48</span>  <span class="keywordtype">int</span> best_score = INT_MIN; <span class="comment">// Because it&#39;s doing it for AI only</span></div>
+<div class="line"><span class="lineno">   49</span>  AI_move&lt;char&gt; best_move;</div>
+<div class="line"><span class="lineno">   50</span>  best_move.<a class="code hl_variable" href="struct_a_i__move.html#a2c94e8eccdefddadd8477d82caccd328">score</a> = best_score;</div>
+<div class="line"><span class="lineno">   51</span> </div>
+<div class="line"><span class="lineno">   52</span>  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> x = 0; x &lt; board-&gt;<a class="code hl_function" href="class_board.html#a93b130eff67bd4476fab27be8341cb78">get_rows</a>(); ++x)</div>
+<div class="line"><span class="lineno">   53</span>  {</div>
+<div class="line"><span class="lineno">   54</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> y = 0; y &lt; board-&gt;<a class="code hl_function" href="class_board.html#ac665e1ed1f49125fab248e2c9ddfd608">get_columns</a>(); ++y)</div>
+<div class="line"><span class="lineno">   55</span>    {</div>
+<div class="line"><span class="lineno">   56</span>      <span class="keywordflow">if</span> (board-&gt;<a class="code hl_function" href="class_board.html#a93558c58e60ca4291c6044828afd260b">get_cell</a>(x, y) == <span class="charliteral">&#39;.&#39;</span>)</div>
+<div class="line"><span class="lineno">   57</span>      {</div>
+<div class="line"><span class="lineno">   58</span>        <span class="comment">// Perform move</span></div>
+<div class="line"><span class="lineno">   59</span>        Move&lt;char&gt; current_move(x, y, ai_player-&gt;get_symbol());</div>
+<div class="line"><span class="lineno">   60</span>        board-&gt;<a class="code hl_function" href="class_misere___board.html#a32c93d676416311b19754f60b1468450">update_board</a>(&amp;current_move);</div>
+<div class="line"><span class="lineno">   61</span> </div>
+<div class="line"><span class="lineno">   62</span>        <span class="keywordtype">int</span> <a class="code hl_function" href="_connect_four___a_i_8h.html#a6022636447fb1e9167f36950918a0342">score</a> = <a class="code hl_function" href="#a5d2d81928b42f9caceb11027066ce088">minimax</a>(board, opponent, ai_player, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">   63</span> </div>
+<div class="line"><span class="lineno">   64</span>        <span class="comment">// Undo move</span></div>
+<div class="line"><span class="lineno">   65</span>        Move&lt;char&gt; undo_move(x, y, 0);</div>
+<div class="line"><span class="lineno">   66</span>        board-&gt;<a class="code hl_function" href="class_misere___board.html#a32c93d676416311b19754f60b1468450">update_board</a>(&amp;undo_move);</div>
+<div class="line"><span class="lineno">   67</span> </div>
+<div class="line"><span class="lineno">   68</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="_connect_four___a_i_8h.html#a6022636447fb1e9167f36950918a0342">score</a> &gt; best_score)</div>
+<div class="line"><span class="lineno">   69</span>        {</div>
+<div class="line"><span class="lineno">   70</span>          best_score = <a class="code hl_function" href="_connect_four___a_i_8h.html#a6022636447fb1e9167f36950918a0342">score</a>;</div>
+<div class="line"><span class="lineno">   71</span>          best_move.<a class="code hl_variable" href="struct_a_i__move.html#a2c94e8eccdefddadd8477d82caccd328">score</a> = <a class="code hl_function" href="_connect_four___a_i_8h.html#a6022636447fb1e9167f36950918a0342">score</a>;</div>
+<div class="line"><span class="lineno">   72</span> </div>
+<div class="line"><span class="lineno">   73</span>          <span class="keywordflow">if</span> (best_move.<a class="code hl_variable" href="struct_a_i__move.html#ae0e7b33f35da949f89cbe95e421dd585">move</a> != <span class="keyword">nullptr</span>)</div>
+<div class="line"><span class="lineno">   74</span>            <span class="keyword">delete</span> best_move.<a class="code hl_variable" href="struct_a_i__move.html#ae0e7b33f35da949f89cbe95e421dd585">move</a>;</div>
+<div class="line"><span class="lineno">   75</span> </div>
+<div class="line"><span class="lineno">   76</span>          best_move.<a class="code hl_variable" href="struct_a_i__move.html#ae0e7b33f35da949f89cbe95e421dd585">move</a> = <span class="keyword">new</span> Move&lt;char&gt;(x, y, ai_player-&gt;get_symbol()); <span class="comment">// Don&#39;t worry, it&#39;s deleted in UI.cpp file</span></div>
+<div class="line"><span class="lineno">   77</span>        }</div>
+<div class="line"><span class="lineno">   78</span>      }</div>
+<div class="line"><span class="lineno">   79</span>    }</div>
+<div class="line"><span class="lineno">   80</span>  }</div>
+<div class="line"><span class="lineno">   81</span> </div>
+<div class="line"><span class="lineno">   82</span>  <span class="keywordflow">return</span> best_move;</div>
+<div class="line"><span class="lineno">   83</span>}</div>
+<div class="ttc" id="a_connect_four___a_i_8h_html_a6022636447fb1e9167f36950918a0342"><div class="ttname"><a href="_connect_four___a_i_8h.html#a6022636447fb1e9167f36950918a0342">score</a></div><div class="ttdeci">int score(pair&lt; int, int &gt;lst, vector&lt; vector&lt; char &gt; &gt; board)</div><div class="ttdef"><b>Definition</b> <a href="_connect_four___a_i_8h_source.html#l00006">ConnectFour_AI.h:6</a></div></div>
+<div class="ttc" id="aclass_board_html_a93558c58e60ca4291c6044828afd260b"><div class="ttname"><a href="class_board.html#a93558c58e60ca4291c6044828afd260b">Board::get_cell</a></div><div class="ttdeci">T get_cell(int x, int y)</div><div class="ttdoc">Get the symbol in a specific cell.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00097">BoardGame_Classes.h:97</a></div></div>
+<div class="ttc" id="aclass_board_html_a93b130eff67bd4476fab27be8341cb78"><div class="ttname"><a href="class_board.html#a93b130eff67bd4476fab27be8341cb78">Board::get_rows</a></div><div class="ttdeci">int get_rows() const</div><div class="ttdoc">Get number of rows.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00091">BoardGame_Classes.h:91</a></div></div>
+<div class="ttc" id="aclass_board_html_ac665e1ed1f49125fab248e2c9ddfd608"><div class="ttname"><a href="class_board.html#ac665e1ed1f49125fab248e2c9ddfd608">Board::get_columns</a></div><div class="ttdeci">int get_columns() const</div><div class="ttdoc">Get number of columns.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00094">BoardGame_Classes.h:94</a></div></div>
+<div class="ttc" id="aclass_misere___a_i_html_a5d2d81928b42f9caceb11027066ce088"><div class="ttname"><a href="#a5d2d81928b42f9caceb11027066ce088">Misere_AI::minimax</a></div><div class="ttdeci">int minimax(Misere_Board *board, Player&lt; char &gt; *current_player, Player&lt; char &gt; *other_player, bool is_maximizing)</div><div class="ttdoc">Recursive Minimax algorithm.</div><div class="ttdef"><b>Definition</b> <a href="_misere___a_i_8cpp_source.html#l00004">Misere_AI.cpp:4</a></div></div>
+<div class="ttc" id="aclass_misere___board_html_a32c93d676416311b19754f60b1468450"><div class="ttname"><a href="class_misere___board.html#a32c93d676416311b19754f60b1468450">Misere_Board::update_board</a></div><div class="ttdeci">bool update_board(Move&lt; char &gt; *move) override</div><div class="ttdoc">Updates the board with a move.</div><div class="ttdef"><b>Definition</b> <a href="_misere___board_8cpp_source.html#l00054">Misere_Board.cpp:54</a></div></div>
+<div class="ttc" id="astruct_a_i__move_html_a2c94e8eccdefddadd8477d82caccd328"><div class="ttname"><a href="struct_a_i__move.html#a2c94e8eccdefddadd8477d82caccd328">AI_move::score</a></div><div class="ttdeci">int score</div><div class="ttdoc">Score value (e.g., 10 for win, -10 for loss).</div><div class="ttdef"><b>Definition</b> <a href="_misere___a_i_8h_source.html#l00040">Misere_AI.h:40</a></div></div>
+<div class="ttc" id="astruct_a_i__move_html_ae0e7b33f35da949f89cbe95e421dd585"><div class="ttname"><a href="struct_a_i__move.html#ae0e7b33f35da949f89cbe95e421dd585">AI_move::move</a></div><div class="ttdeci">Move&lt; char &gt; * move</div><div class="ttdoc">Pointer to the move object.</div><div class="ttdef"><b>Definition</b> <a href="_misere___a_i_8h_source.html#l00039">Misere_AI.h:39</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00097">Board&lt; T &gt;::get_cell()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00094">Board&lt; T &gt;::get_columns()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00091">Board&lt; T &gt;::get_rows()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00161">Player&lt; T &gt;::get_symbol()</a>, <a class="el" href="_misere___a_i_8cpp_source.html#l00004">minimax()</a>, <a class="el" href="_misere___a_i_8h_source.html#l00039">AI_move&lt; any_type &gt;::move</a>, <a class="el" href="_misere___a_i_8h_source.html#l00040">AI_move&lt; any_type &gt;::score</a>, <a class="el" href="_connect_four___a_i_8h_source.html#l00006">score()</a>, and <a class="el" href="_misere___board_8cpp_source.html#l00054">Misere_Board::update_board()</a>.</p>
 
 </div>
@@ -213,7 +258,50 @@ Private Member Functions</h2></td></tr>
 <dl class="section note"><dt>Note</dt><dd>Uses a boolean flag <span class="tt">is_maximizing</span> to handle the turn logic explicitly, ensuring the algorithm correctly identifies who is trying to force a loss on whom. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="_misere___a_i_8cpp_source.html#l00004">4</a> of file <a class="el" href="_misere___a_i_8cpp_source.html">Misere_AI.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">    5</span>{</div>
+<div class="line"><span class="lineno">    6</span>  <span class="comment">// Base cases</span></div>
+<div class="line"><span class="lineno">    7</span>  <span class="keywordflow">if</span> (board-&gt;<a class="code hl_function" href="class_misere___board.html#a186fb7b780c5d17db6919b352dcb3194">is_lose</a>(current_player))</div>
+<div class="line"><span class="lineno">    8</span>    <span class="keywordflow">return</span> is_maximizing ? -10 : 10;</div>
+<div class="line"><span class="lineno">    9</span> </div>
+<div class="line"><span class="lineno">   10</span>  <span class="keywordflow">if</span> (board-&gt;<a class="code hl_function" href="class_misere___board.html#a186fb7b780c5d17db6919b352dcb3194">is_lose</a>(other_player))</div>
+<div class="line"><span class="lineno">   11</span>    <span class="keywordflow">return</span> is_maximizing ? 10 : -10;</div>
+<div class="line"><span class="lineno">   12</span> </div>
+<div class="line"><span class="lineno">   13</span>  <span class="keywordflow">if</span> (board-&gt;<a class="code hl_function" href="class_misere___board.html#aab74b353342b36b268bd2c46f5c788f9">is_draw</a>(current_player))</div>
+<div class="line"><span class="lineno">   14</span>    <span class="keywordflow">return</span> 0;</div>
+<div class="line"><span class="lineno">   15</span> </div>
+<div class="line"><span class="lineno">   16</span>  <span class="keywordtype">int</span> best_score = is_maximizing ? INT_MIN : INT_MAX;</div>
+<div class="line"><span class="lineno">   17</span> </div>
+<div class="line"><span class="lineno">   18</span>  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> x = 0; x &lt; board-&gt;<a class="code hl_function" href="class_board.html#a93b130eff67bd4476fab27be8341cb78">get_rows</a>(); ++x)</div>
+<div class="line"><span class="lineno">   19</span>  {</div>
+<div class="line"><span class="lineno">   20</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> y = 0; y &lt; board-&gt;<a class="code hl_function" href="class_board.html#ac665e1ed1f49125fab248e2c9ddfd608">get_columns</a>(); ++y)</div>
+<div class="line"><span class="lineno">   21</span>    {</div>
+<div class="line"><span class="lineno">   22</span>      <span class="keywordflow">if</span> (board-&gt;<a class="code hl_function" href="class_board.html#a93558c58e60ca4291c6044828afd260b">get_cell</a>(x, y) == <span class="charliteral">&#39;.&#39;</span>)</div>
+<div class="line"><span class="lineno">   23</span>      {</div>
+<div class="line"><span class="lineno">   24</span>        Move&lt;char&gt; current_move(x, y, current_player-&gt;<a class="code hl_function" href="class_player.html#af56f0bf98c0423a3a75b0848607d03a4">get_symbol</a>());</div>
+<div class="line"><span class="lineno">   25</span>        board-&gt;<a class="code hl_function" href="class_misere___board.html#a32c93d676416311b19754f60b1468450">update_board</a>(&amp;current_move);</div>
+<div class="line"><span class="lineno">   26</span> </div>
+<div class="line"><span class="lineno">   27</span>        <span class="comment">// Recurse with the other player and min flag</span></div>
+<div class="line"><span class="lineno">   28</span>        <span class="keywordtype">int</span> <a class="code hl_function" href="_connect_four___a_i_8h.html#a6022636447fb1e9167f36950918a0342">score</a> = <a class="code hl_function" href="#a5d2d81928b42f9caceb11027066ce088">minimax</a>(board, other_player, current_player, !is_maximizing);</div>
+<div class="line"><span class="lineno">   29</span> </div>
+<div class="line"><span class="lineno">   30</span>        <span class="comment">// Undo move (just for not editing the board while checking for the best move)</span></div>
+<div class="line"><span class="lineno">   31</span>        Move&lt;char&gt; undo_move(x, y, 0);</div>
+<div class="line"><span class="lineno">   32</span>        board-&gt;<a class="code hl_function" href="class_misere___board.html#a32c93d676416311b19754f60b1468450">update_board</a>(&amp;undo_move);</div>
+<div class="line"><span class="lineno">   33</span> </div>
+<div class="line"><span class="lineno">   34</span>        <span class="comment">// Update best score</span></div>
+<div class="line"><span class="lineno">   35</span>        <span class="keywordflow">if</span> (is_maximizing)</div>
+<div class="line"><span class="lineno">   36</span>          best_score = max(best_score, <a class="code hl_function" href="_connect_four___a_i_8h.html#a6022636447fb1e9167f36950918a0342">score</a>);</div>
+<div class="line"><span class="lineno">   37</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">   38</span>          best_score = min(best_score, <a class="code hl_function" href="_connect_four___a_i_8h.html#a6022636447fb1e9167f36950918a0342">score</a>);</div>
+<div class="line"><span class="lineno">   39</span>      }</div>
+<div class="line"><span class="lineno">   40</span>    }</div>
+<div class="line"><span class="lineno">   41</span>  }</div>
+<div class="line"><span class="lineno">   42</span> </div>
+<div class="line"><span class="lineno">   43</span>  <span class="keywordflow">return</span> best_score;</div>
+<div class="line"><span class="lineno">   44</span>}</div>
+<div class="ttc" id="aclass_misere___board_html_a186fb7b780c5d17db6919b352dcb3194"><div class="ttname"><a href="class_misere___board.html#a186fb7b780c5d17db6919b352dcb3194">Misere_Board::is_lose</a></div><div class="ttdeci">bool is_lose(Player&lt; char &gt; *player) override</div><div class="ttdoc">Checks if the player has lost.</div><div class="ttdef"><b>Definition</b> <a href="_misere___board_8cpp_source.html#l00096">Misere_Board.cpp:96</a></div></div>
+<div class="ttc" id="aclass_misere___board_html_aab74b353342b36b268bd2c46f5c788f9"><div class="ttname"><a href="class_misere___board.html#aab74b353342b36b268bd2c46f5c788f9">Misere_Board::is_draw</a></div><div class="ttdeci">bool is_draw(Player&lt; char &gt; *player) override</div><div class="ttdoc">Checks for a draw.</div><div class="ttdef"><b>Definition</b> <a href="_misere___board_8cpp_source.html#l00136">Misere_Board.cpp:136</a></div></div>
+<div class="ttc" id="aclass_player_html_af56f0bf98c0423a3a75b0848607d03a4"><div class="ttname"><a href="class_player.html#af56f0bf98c0423a3a75b0848607d03a4">Player::get_symbol</a></div><div class="ttdeci">T get_symbol() const</div><div class="ttdoc">Get the player&#39;s symbol.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00161">BoardGame_Classes.h:161</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00097">Board&lt; T &gt;::get_cell()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00094">Board&lt; T &gt;::get_columns()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00091">Board&lt; T &gt;::get_rows()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00161">Player&lt; T &gt;::get_symbol()</a>, <a class="el" href="_misere___board_8cpp_source.html#l00136">Misere_Board::is_draw()</a>, <a class="el" href="_misere___board_8cpp_source.html#l00096">Misere_Board::is_lose()</a>, <a class="el" href="_misere___a_i_8cpp_source.html#l00004">minimax()</a>, <a class="el" href="_connect_four___a_i_8h_source.html#l00006">score()</a>, and <a class="el" href="_misere___board_8cpp_source.html#l00054">Misere_Board::update_board()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_misere___a_i_8cpp_source.html#l00046">get_best_move()</a>, and <a class="el" href="_misere___a_i_8cpp_source.html#l00004">minimax()</a>.</p>

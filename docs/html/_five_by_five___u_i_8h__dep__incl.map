@@ -1,5 +1,5 @@
 <map id="Games/FiveByFive/FiveByFive_UI.h" name="Games/FiveByFive/FiveByFive_UI.h">
-<area shape="rect" id="Node000001" title="User Interface implementation for the 5x5 Tic&#45;Tac&#45;Toe game." alt="" coords="111,5,346,31"/>
+<area shape="rect" id="Node000001" title="User Interface for the 5x5 Tic&#45;Tac&#45;Toe game." alt="" coords="111,5,346,31"/>
 <area shape="rect" id="Node000002" href="$_five_by_five_8h.html" title=" " alt="" coords="5,86,220,112"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,42,132,88,129,84,200,38"/>
 <area shape="rect" id="Node000005" href="$_five_by_five___u_i_8cpp.html" title=" " alt="" coords="244,79,448,120"/>

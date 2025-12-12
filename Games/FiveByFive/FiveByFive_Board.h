@@ -1,6 +1,6 @@
 /**
  * @file FiveByFive_Board.h
- * @brief 5x5 Tic-Tac-Toe board implementation with connection counting
+ * @brief 5x5 Tic-Tac-Toe board declarations with connection counting
  * @author Youssef Saleh @nerdev1
  * @date 2025
  * @version 1.0

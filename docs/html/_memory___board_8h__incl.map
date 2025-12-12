@@ -1,5 +1,5 @@
 <map id="Games/Memory/Memory_Board.h" name="Games/Memory/Memory_Board.h">
-<area shape="rect" id="Node000001" title="Implementation of the Memory (Match&#45;Match) game board." alt="" coords="73,5,239,46"/>
+<area shape="rect" id="Node000001" title="Declaration of the Memory (Match&#45;Match) game board." alt="" coords="73,5,239,46"/>
 <area shape="rect" id="Node000002" href="$_board_game___classes_8h.html" title=" " alt="" coords="66,94,246,120"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,44,159,79,153,78,155,49"/>
 <area shape="rect" id="Node000003" title=" " alt="" coords="5,168,59,193"/>

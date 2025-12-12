@@ -1,6 +1,6 @@
 /**
  * @file WordXO_Board.h
- * @brief Implementation of the Word Tic-Tac-Toe Board
+ * @brief Declaration of the Word Tic-Tac-Toe Board
  * @author Amar Ayman
  * @date 2025
  * @version 1.0

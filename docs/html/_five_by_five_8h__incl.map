@@ -1,8 +1,8 @@
 <map id="Games/FiveByFive/FiveByFive.h" name="Games/FiveByFive/FiveByFive.h">
 <area shape="rect" id="Node000001" title=" " alt="" coords="194,5,408,31"/>
-<area shape="rect" id="Node000002" href="$_five_by_five___board_8h.html" title="5x5 Tic&#45;Tac&#45;Toe board implementation with connection counting" alt="" coords="232,79,371,105"/>
+<area shape="rect" id="Node000002" href="$_five_by_five___board_8h.html" title="5x5 Tic&#45;Tac&#45;Toe board declarations with connection counting" alt="" coords="232,79,371,105"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="303,29,304,64,299,62,300,34"/>
-<area shape="rect" id="Node000010" href="$_five_by_five___u_i_8h.html" title="User Interface implementation for the 5x5 Tic&#45;Tac&#45;Toe game." alt="" coords="88,79,208,105"/>
+<area shape="rect" id="Node000010" href="$_five_by_five___u_i_8h.html" title="User Interface for the 5x5 Tic&#45;Tac&#45;Toe game." alt="" coords="88,79,208,105"/>
 <area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="273,33,189,74,186,70,277,30"/>
 <area shape="rect" id="Node000011" href="$_five_by_five___a_i_8h.html" title=" " alt="" coords="396,79,514,105"/>
 <area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="328,29,418,72,412,73,327,34"/>

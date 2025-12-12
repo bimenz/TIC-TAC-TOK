@@ -199,7 +199,17 @@ Additional Inherited Members</h2></td></tr>
 <p>Initializes a 3x3 Misere board with all cells empty. Sets all cells to the blank_symbol (' ') to start the game. The move counter (n_moves) is inherited from <a class="el" href="class_board.html" title="Base template for any board used in board games.">Board</a> and starts at 0. </p>
 
 <p class="definition">Definition at line <a class="el" href="_misere___board_8cpp_source.html#l00024">24</a> of file <a class="el" href="_misere___board_8cpp_source.html">Misere_Board.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">   24</span>                           : <a class="code hl_function" href="class_board.html#ae5dfded241ee3644196e2f6074d1d0b1">Board</a>(3, 3)</div>
+<div class="line"><span class="lineno">   25</span>{</div>
+<div class="line"><span class="lineno">   26</span>  <span class="comment">// Initialize all cells with blank_symbol</span></div>
+<div class="line"><span class="lineno">   27</span>  <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;row : <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>)</div>
+<div class="line"><span class="lineno">   28</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> &amp;cell : row)</div>
+<div class="line"><span class="lineno">   29</span>      cell = <a class="code hl_variable" href="#a99803c5ace03558c12e48b1f268270e1">blank_symbol</a>;</div>
+<div class="line"><span class="lineno">   30</span>}</div>
+<div class="ttc" id="aclass_board_html_ae5dfded241ee3644196e2f6074d1d0b1"><div class="ttname"><a href="class_board.html#ae5dfded241ee3644196e2f6074d1d0b1">Board&lt; char &gt;::Board</a></div><div class="ttdeci">Board(int rows, int columns)</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00055">BoardGame_Classes.h:55</a></div></div>
+<div class="ttc" id="aclass_board_html_af00c1fc363eb640ca276b8a572040040"><div class="ttname"><a href="class_board.html#af00c1fc363eb640ca276b8a572040040">Board&lt; char &gt;::board</a></div><div class="ttdeci">vector&lt; vector&lt; char &gt; &gt; board</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00048">BoardGame_Classes.h:48</a></div></div>
+<div class="ttc" id="aclass_misere___board_html_a99803c5ace03558c12e48b1f268270e1"><div class="ttname"><a href="#a99803c5ace03558c12e48b1f268270e1">Misere_Board::blank_symbol</a></div><div class="ttdeci">char blank_symbol</div><div class="ttdoc">Character used to represent an empty cell on the board.</div><div class="ttdef"><b>Definition</b> <a href="_misere___board_8h_source.html#l00039">Misere_Board.h:39</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_misere___board_8h_source.html#l00039">blank_symbol</a>, <a class="el" href="_board_game___classes_8h_source.html#l00055">Board&lt; char &gt;::Board()</a>, and <a class="el" href="_board_game___classes_8h_source.html#l00048">Board&lt; char &gt;::board</a>.</p>
 
 </div>
@@ -255,7 +265,12 @@ Additional Inherited Members</h2></td></tr>
 <p>Implements <a class="el" href="class_board.html#ae0e4575ec3cc4b6eb9f367ffb2beed13">Board&lt; char &gt;</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_misere___board_8cpp_source.html#l00155">155</a> of file <a class="el" href="_misere___board_8cpp_source.html">Misere_Board.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  156</span>{</div>
+<div class="line"><span class="lineno">  157</span>  <span class="keywordflow">return</span> <a class="code hl_function" href="#a186fb7b780c5d17db6919b352dcb3194">is_lose</a>(player) || <a class="code hl_function" href="#aab74b353342b36b268bd2c46f5c788f9">is_draw</a>(player);</div>
+<div class="line"><span class="lineno">  158</span>}</div>
+<div class="ttc" id="aclass_misere___board_html_a186fb7b780c5d17db6919b352dcb3194"><div class="ttname"><a href="#a186fb7b780c5d17db6919b352dcb3194">Misere_Board::is_lose</a></div><div class="ttdeci">bool is_lose(Player&lt; char &gt; *player) override</div><div class="ttdoc">Checks if the player has lost.</div><div class="ttdef"><b>Definition</b> <a href="_misere___board_8cpp_source.html#l00096">Misere_Board.cpp:96</a></div></div>
+<div class="ttc" id="aclass_misere___board_html_aab74b353342b36b268bd2c46f5c788f9"><div class="ttname"><a href="#aab74b353342b36b268bd2c46f5c788f9">Misere_Board::is_draw</a></div><div class="ttdeci">bool is_draw(Player&lt; char &gt; *player) override</div><div class="ttdoc">Checks for a draw.</div><div class="ttdef"><b>Definition</b> <a href="_misere___board_8cpp_source.html#l00136">Misere_Board.cpp:136</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_misere___board_8cpp_source.html#l00136">is_draw()</a>, and <a class="el" href="_misere___board_8cpp_source.html#l00096">is_lose()</a>.</p>
 
 </div>
@@ -308,7 +323,11 @@ Additional Inherited Members</h2></td></tr>
 <p>Implements <a class="el" href="class_board.html#a8dbe2a243881986f3e53b45799d377fc">Board&lt; char &gt;</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_misere___board_8cpp_source.html#l00136">136</a> of file <a class="el" href="_misere___board_8cpp_source.html">Misere_Board.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  137</span>{</div>
+<div class="line"><span class="lineno">  138</span>  <span class="keywordflow">return</span> (<a class="code hl_variable" href="class_board.html#a5952baefabced65fecec333de638408d">n_moves</a> == 9 &amp;&amp; !<a class="code hl_function" href="#a186fb7b780c5d17db6919b352dcb3194">is_lose</a>(player));</div>
+<div class="line"><span class="lineno">  139</span>}</div>
+<div class="ttc" id="aclass_board_html_a5952baefabced65fecec333de638408d"><div class="ttname"><a href="class_board.html#a5952baefabced65fecec333de638408d">Board&lt; char &gt;::n_moves</a></div><div class="ttdeci">int n_moves</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00049">BoardGame_Classes.h:49</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_misere___board_8cpp_source.html#l00096">is_lose()</a>, and <a class="el" href="_board_game___classes_8h_source.html#l00049">Board&lt; char &gt;::n_moves</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_misere___board_8cpp_source.html#l00155">game_is_over()</a>, and <a class="el" href="_misere___a_i_8cpp_source.html#l00004">Misere_AI::minimax()</a>.</p>
@@ -364,7 +383,32 @@ Additional Inherited Members</h2></td></tr>
 <p>Implements <a class="el" href="class_board.html#a207d5f6feb77f81c51d1462f0245890d">Board&lt; char &gt;</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_misere___board_8cpp_source.html#l00096">96</a> of file <a class="el" href="_misere___board_8cpp_source.html">Misere_Board.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">   97</span>{</div>
+<div class="line"><span class="lineno">   98</span>  <span class="keyword">const</span> <span class="keywordtype">char</span> sym = toupper(player-&gt;<a class="code hl_function" href="class_player.html#af56f0bf98c0423a3a75b0848607d03a4">get_symbol</a>());</div>
+<div class="line"><span class="lineno">   99</span> </div>
+<div class="line"><span class="lineno">  100</span>  <span class="keyword">auto</span> all_equal = [&amp;](<span class="keywordtype">char</span> a, <span class="keywordtype">char</span> b, <span class="keywordtype">char</span> c)</div>
+<div class="line"><span class="lineno">  101</span>  {</div>
+<div class="line"><span class="lineno">  102</span>    <span class="keywordflow">return</span> a == b &amp;&amp; b == c &amp;&amp; a != <a class="code hl_variable" href="#a99803c5ace03558c12e48b1f268270e1">blank_symbol</a>;</div>
+<div class="line"><span class="lineno">  103</span>  };</div>
+<div class="line"><span class="lineno">  104</span> </div>
+<div class="line"><span class="lineno">  105</span>  <span class="comment">// Check rows and columns</span></div>
+<div class="line"><span class="lineno">  106</span>  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; <a class="code hl_variable" href="class_board.html#a948d978e3b5fc460559b588f5dee9572">rows</a>; ++i)</div>
+<div class="line"><span class="lineno">  107</span>  {</div>
+<div class="line"><span class="lineno">  108</span>    <span class="keywordflow">if</span> ((all_equal(<a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[i][0], <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[i][1], <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[i][2]) &amp;&amp; <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[i][0] == sym) ||</div>
+<div class="line"><span class="lineno">  109</span>        (all_equal(<a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[0][i], <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[1][i], <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[2][i]) &amp;&amp; <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[0][i] == sym))</div>
+<div class="line"><span class="lineno">  110</span>      <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  111</span>  }</div>
+<div class="line"><span class="lineno">  112</span> </div>
+<div class="line"><span class="lineno">  113</span>  <span class="comment">// Check diagonals</span></div>
+<div class="line"><span class="lineno">  114</span>  <span class="keywordflow">if</span> ((all_equal(<a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[0][0], <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[1][1], <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[2][2]) &amp;&amp; <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[1][1] == sym) ||</div>
+<div class="line"><span class="lineno">  115</span>      (all_equal(<a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[0][2], <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[1][1], <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[2][0]) &amp;&amp; <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[1][1] == sym))</div>
+<div class="line"><span class="lineno">  116</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  117</span> </div>
+<div class="line"><span class="lineno">  118</span>  <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  119</span>}</div>
+<div class="ttc" id="aclass_board_html_a948d978e3b5fc460559b588f5dee9572"><div class="ttname"><a href="class_board.html#a948d978e3b5fc460559b588f5dee9572">Board&lt; char &gt;::rows</a></div><div class="ttdeci">int rows</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00046">BoardGame_Classes.h:46</a></div></div>
+<div class="ttc" id="aclass_player_html_af56f0bf98c0423a3a75b0848607d03a4"><div class="ttname"><a href="class_player.html#af56f0bf98c0423a3a75b0848607d03a4">Player::get_symbol</a></div><div class="ttdeci">T get_symbol() const</div><div class="ttdoc">Get the player&#39;s symbol.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00161">BoardGame_Classes.h:161</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_misere___board_8h_source.html#l00039">blank_symbol</a>, <a class="el" href="_board_game___classes_8h_source.html#l00048">Board&lt; char &gt;::board</a>, <a class="el" href="_board_game___classes_8h_source.html#l00161">Player&lt; T &gt;::get_symbol()</a>, and <a class="el" href="_board_game___classes_8h_source.html#l00046">Board&lt; char &gt;::rows</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_misere___board_8cpp_source.html#l00155">game_is_over()</a>, <a class="el" href="_misere___board_8cpp_source.html#l00136">is_draw()</a>, and <a class="el" href="_misere___a_i_8cpp_source.html#l00004">Misere_AI::minimax()</a>.</p>
@@ -401,7 +445,8 @@ Additional Inherited Members</h2></td></tr>
 <p>Implements <a class="el" href="class_board.html#ab316fe3e79677b4617fc3d90d6c48f33">Board&lt; char &gt;</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_misere___board_8h_source.html#l00064">64</a> of file <a class="el" href="_misere___board_8h_source.html">Misere_Board.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">   64</span>{ <span class="keywordflow">return</span> <span class="keyword">false</span>; };</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="a32c93d676416311b19754f60b1468450" name="a32c93d676416311b19754f60b1468450"></a>
@@ -460,7 +505,35 @@ Additional Inherited Members</h2></td></tr>
 <p>Implements <a class="el" href="class_board.html#a93d9dec601dda58b7e206ccb47633e57">Board&lt; char &gt;</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_misere___board_8cpp_source.html#l00054">54</a> of file <a class="el" href="_misere___board_8cpp_source.html">Misere_Board.cpp</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">   55</span>{</div>
+<div class="line"><span class="lineno">   56</span>  <span class="keywordtype">int</span> x = move-&gt;<a class="code hl_function" href="class_move.html#a9d4f543a81e361f872d37bcfb64d5b55">get_x</a>();</div>
+<div class="line"><span class="lineno">   57</span>  <span class="keywordtype">int</span> y = move-&gt;<a class="code hl_function" href="class_move.html#a96469802a55c9083a1e93c7edec8a00c">get_y</a>();</div>
+<div class="line"><span class="lineno">   58</span>  <span class="keywordtype">char</span> mark = move-&gt;<a class="code hl_function" href="class_move.html#a595bf740852c05a1cb425ef2640fd4ff">get_symbol</a>();</div>
+<div class="line"><span class="lineno">   59</span> </div>
+<div class="line"><span class="lineno">   60</span>  <span class="comment">// Validate move and apply if valid</span></div>
+<div class="line"><span class="lineno">   61</span>  <span class="keywordflow">if</span> (!(x &lt; 0 || x &gt;= <a class="code hl_variable" href="class_board.html#a948d978e3b5fc460559b588f5dee9572">rows</a> || y &lt; 0 || y &gt;= <a class="code hl_variable" href="class_board.html#afaf8842d9d52ac724e8c2f5642ecafc7">columns</a>) &amp;&amp;</div>
+<div class="line"><span class="lineno">   62</span>      (<a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[x][y] == <a class="code hl_variable" href="#a99803c5ace03558c12e48b1f268270e1">blank_symbol</a> || mark == 0))</div>
+<div class="line"><span class="lineno">   63</span>  {</div>
+<div class="line"><span class="lineno">   64</span> </div>
+<div class="line"><span class="lineno">   65</span>    <span class="keywordflow">if</span> (mark == 0)</div>
+<div class="line"><span class="lineno">   66</span>    { <span class="comment">// Undo move</span></div>
+<div class="line"><span class="lineno">   67</span>      <a class="code hl_variable" href="class_board.html#a5952baefabced65fecec333de638408d">n_moves</a>--;</div>
+<div class="line"><span class="lineno">   68</span>      <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[x][y] = <a class="code hl_variable" href="#a99803c5ace03558c12e48b1f268270e1">blank_symbol</a>;</div>
+<div class="line"><span class="lineno">   69</span>    }</div>
+<div class="line"><span class="lineno">   70</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">   71</span>    { <span class="comment">// Apply move</span></div>
+<div class="line"><span class="lineno">   72</span>      <a class="code hl_variable" href="class_board.html#a5952baefabced65fecec333de638408d">n_moves</a>++;</div>
+<div class="line"><span class="lineno">   73</span>      <a class="code hl_variable" href="class_board.html#af00c1fc363eb640ca276b8a572040040">board</a>[x][y] = toupper(mark);</div>
+<div class="line"><span class="lineno">   74</span>    }</div>
+<div class="line"><span class="lineno">   75</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">   76</span>  }</div>
+<div class="line"><span class="lineno">   77</span>  <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   78</span>}</div>
+<div class="ttc" id="aclass_board_html_afaf8842d9d52ac724e8c2f5642ecafc7"><div class="ttname"><a href="class_board.html#afaf8842d9d52ac724e8c2f5642ecafc7">Board&lt; char &gt;::columns</a></div><div class="ttdeci">int columns</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00047">BoardGame_Classes.h:47</a></div></div>
+<div class="ttc" id="aclass_move_html_a595bf740852c05a1cb425ef2640fd4ff"><div class="ttname"><a href="class_move.html#a595bf740852c05a1cb425ef2640fd4ff">Move::get_symbol</a></div><div class="ttdeci">T get_symbol() const</div><div class="ttdoc">Get the move symbol.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00127">BoardGame_Classes.h:127</a></div></div>
+<div class="ttc" id="aclass_move_html_a96469802a55c9083a1e93c7edec8a00c"><div class="ttname"><a href="class_move.html#a96469802a55c9083a1e93c7edec8a00c">Move::get_y</a></div><div class="ttdeci">int get_y() const</div><div class="ttdoc">Get column index.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00124">BoardGame_Classes.h:124</a></div></div>
+<div class="ttc" id="aclass_move_html_a9d4f543a81e361f872d37bcfb64d5b55"><div class="ttname"><a href="class_move.html#a9d4f543a81e361f872d37bcfb64d5b55">Move::get_x</a></div><div class="ttdeci">int get_x() const</div><div class="ttdoc">Get row index.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00121">BoardGame_Classes.h:121</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_misere___board_8h_source.html#l00039">blank_symbol</a>, <a class="el" href="_board_game___classes_8h_source.html#l00048">Board&lt; char &gt;::board</a>, <a class="el" href="_board_game___classes_8h_source.html#l00047">Board&lt; char &gt;::columns</a>, <a class="el" href="_board_game___classes_8h_source.html#l00127">Move&lt; T &gt;::get_symbol()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00121">Move&lt; T &gt;::get_x()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00124">Move&lt; T &gt;::get_y()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00049">Board&lt; char &gt;::n_moves</a>, and <a class="el" href="_board_game___classes_8h_source.html#l00046">Board&lt; char &gt;::rows</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_misere___a_i_8cpp_source.html#l00046">Misere_AI::get_best_move()</a>, and <a class="el" href="_misere___a_i_8cpp_source.html#l00004">Misere_AI::minimax()</a>.</p>

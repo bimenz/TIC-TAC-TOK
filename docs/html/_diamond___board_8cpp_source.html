@@ -98,14 +98,31 @@ $(function(){initNavTree('_diamond___board_8cpp_source.html','',''); });
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="_diamond___board_8h.html">Diamond_Board.h</a>&quot;</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">using namespace </span>std;</div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"></span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> * The function `IsValidCell` checks if a cell with coordinates (x, y) is within a certain distance</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> * from the center (3, 3).</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment"> * @param x The `x` parameter in the `IsValidCell` function represents the x-coordinate of a cell in a</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment"> * grid.</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment"> * @param y The `y` parameter in the `IsValidCell` function represents the y-coordinate of a cell in a</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment"> * grid. The function checks if the cell at coordinates `(x, y)` is valid based on a specific</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment"> * condition.</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment"> * @return The function `IsValidCell` returns a boolean value indicating whether the cell at</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment"> * coordinates (x, y) is valid.</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00021" data-start="{" data-end="}">
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="_diamond___board_8cpp.html#a9d1f68859a156a31bddbc24b06e29a62">   21</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="_diamond___board_8cpp.html#a9d1f68859a156a31bddbc24b06e29a62">IsValidCell</a>(<span class="keywordtype">int</span> x, <span class="keywordtype">int</span> y)</div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>{</div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keywordflow">return</span> (abs(x - 3) + abs(y - 3) &lt;= 3);</div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>}</div>
 </div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment"></span> </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment"> * The Diamond_Board constructor initializes a 7x7 board with blank symbols, filling invalid cells with</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="comment"> * &#39;#&#39; symbols.</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00030" data-start="{" data-end="}">
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="class_diamond___board.html#a46b141be4a62a22373d34ef04c9c536a">   30</a></span><a class="code hl_function" href="class_diamond___board.html#a46b141be4a62a22373d34ef04c9c536a">Diamond_Board::Diamond_Board</a>() : <a class="code hl_function" href="class_board.html#ae5dfded241ee3644196e2f6074d1d0b1">Board</a>(7, 7)</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>{</div>
@@ -122,7 +139,18 @@ $(function(){initNavTree('_diamond___board_8cpp_source.html','',''); });
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    }</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>}</div>
 </div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="comment"></span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment"> * The function `update_board` in C++ validates and applies a move on a diamond-shaped board.</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment"> * @param move The `update_board` function in the provided code snippet takes a `Move&lt;char&gt;*` pointer</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="comment"> * as a parameter. The `Move` class template is parameterized with `char`, indicating that it deals</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="comment"> * with moves containing characters.</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="comment"> * @return The `update_board` function returns a boolean value. It returns `true` if the move was</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="comment"> * successfully applied (either applied or undone), and `false` if the move was invalid and not</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="comment"> * applied.</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00056" data-start="{" data-end="}">
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="class_diamond___board.html#a83aa6596af67e9358f87e2e8b46ff966">   56</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_diamond___board.html#a83aa6596af67e9358f87e2e8b46ff966">Diamond_Board::update_board</a>(<a class="code hl_class" href="class_move.html">Move&lt;char&gt;</a> *move)</div>
 <div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>{</div>
@@ -151,7 +179,18 @@ $(function(){initNavTree('_diamond___board_8cpp_source.html','',''); });
 <div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>}</div>
 </div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="comment"></span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="comment"> * The function `is_win` in the `Diamond_Board` class checks if a player has won by forming a line of</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="comment"> * at least 3 symbols in a row in multiple directions on the board.</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="comment"> * @param player The `player` parameter in the `is_win` function represents the player who made the</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="comment"> * last move on the Diamond Board. The function checks if this player has won the game based on the</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="comment"> * current state of the board and the last move made.</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="comment"> * @return The function `is_win` returns a boolean value. It returns `true` if the player has won the</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="comment"> * game based on the current board state and the last move made, otherwise it returns `false`.</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00094" data-start="{" data-end="}">
 <div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="class_diamond___board.html#a572e15094b77d71aa6d9cd10678590df">   94</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_diamond___board.html#a572e15094b77d71aa6d9cd10678590df">Diamond_Board::is_win</a>(<a class="code hl_class" href="class_player.html">Player&lt;char&gt;</a> *player)</div>
 <div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>{</div>
@@ -245,14 +284,32 @@ $(function(){initNavTree('_diamond___board_8cpp_source.html','',''); });
 <div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>}</div>
 </div>
-<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span></div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span><span class="comment"></span> </div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span><span class="comment"> * The function checks if the game is a draw by verifying if the number of moves is 25 and the player</span></div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span><span class="comment"> * has not won.</span></div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span><span class="comment"> * @param player The `player` parameter is a pointer to an object of type `Player&lt;char&gt;`.</span></div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span><span class="comment"> * @return The function `is_draw` is returning a boolean value. It returns true if the number of moves</span></div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span><span class="comment"> * is equal to 25 and the player has not won, otherwise it returns false.</span></div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00195" data-start="{" data-end="}">
 <div class="line"><a id="l00195" name="l00195"></a><span class="lineno"><a class="line" href="class_diamond___board.html#acd5e376d6a158790d64b6af810e19208">  195</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_diamond___board.html#acd5e376d6a158790d64b6af810e19208">Diamond_Board::is_draw</a>(<a class="code hl_class" href="class_player.html">Player&lt;char&gt;</a> *player)</div>
 <div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>{</div>
 <div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>    <span class="keywordflow">return</span> (<a class="code hl_variable" href="class_board.html#a5952baefabced65fecec333de638408d">n_moves</a> == 25 &amp;&amp; !<a class="code hl_function" href="class_diamond___board.html#a572e15094b77d71aa6d9cd10678590df">is_win</a>(player));</div>
 <div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>}</div>
 </div>
-<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span></div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span><span class="comment"></span> </div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span><span class="comment"> * The function `game_is_over` in the `Diamond_Board` class checks if the game is over by determining</span></div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span><span class="comment"> * if a player has won or if the game is a draw.</span></div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span><span class="comment"> * @param player The `player` parameter is a pointer to an object of type `Player&lt;char&gt;`.</span></div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span><span class="comment"> * @return The `game_is_over` function is returning a boolean value, which is determined by the result</span></div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span><span class="comment"> * of the `is_win(player)` or `is_draw(player)` functions.</span></div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00209" data-start="{" data-end="}">
 <div class="line"><a id="l00209" name="l00209"></a><span class="lineno"><a class="line" href="class_diamond___board.html#ab9a80d3f5348d69311542f419b15be91">  209</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_diamond___board.html#ab9a80d3f5348d69311542f419b15be91">Diamond_Board::game_is_over</a>(<a class="code hl_class" href="class_player.html">Player&lt;char&gt;</a> *player)</div>
 <div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>{</div>
@@ -262,7 +319,7 @@ $(function(){initNavTree('_diamond___board_8cpp_source.html','',''); });
 <div class="ttc" id="a_connect_four___a_i_8h_html_a6199b45f7501379a261dc00fbf03d36c"><div class="ttname"><a href="_connect_four___a_i_8h.html#a6199b45f7501379a261dc00fbf03d36c">dx</a></div><div class="ttdeci">int dx[4]</div><div class="ttdef"><b>Definition</b> <a href="_connect_four___a_i_8h_source.html#l00003">ConnectFour_AI.h:3</a></div></div>
 <div class="ttc" id="a_connect_four___a_i_8h_html_a6a1222a651c5f8c372315fba163c2d23"><div class="ttname"><a href="_connect_four___a_i_8h.html#a6a1222a651c5f8c372315fba163c2d23">dy</a></div><div class="ttdeci">int dy[4]</div><div class="ttdef"><b>Definition</b> <a href="_connect_four___a_i_8h_source.html#l00004">ConnectFour_AI.h:4</a></div></div>
 <div class="ttc" id="a_diamond___board_8cpp_html_a9d1f68859a156a31bddbc24b06e29a62"><div class="ttname"><a href="_diamond___board_8cpp.html#a9d1f68859a156a31bddbc24b06e29a62">IsValidCell</a></div><div class="ttdeci">bool IsValidCell(int x, int y)</div><div class="ttdoc">The function IsValidCell checks if a cell with coordinates (x, y) is within a certain distance from t...</div><div class="ttdef"><b>Definition</b> <a href="#l00021">Diamond_Board.cpp:21</a></div></div>
-<div class="ttc" id="a_diamond___board_8h_html"><div class="ttname"><a href="_diamond___board_8h.html">Diamond_Board.h</a></div><div class="ttdoc">Implementation of the Diamond Tic-Tac-Toe game board.</div></div>
+<div class="ttc" id="a_diamond___board_8h_html"><div class="ttname"><a href="_diamond___board_8h.html">Diamond_Board.h</a></div><div class="ttdoc">Declaration of the Diamond Tic-Tac-Toe game board.</div></div>
 <div class="ttc" id="aclass_board_html_a5952baefabced65fecec333de638408d"><div class="ttname"><a href="class_board.html#a5952baefabced65fecec333de638408d">Board&lt; char &gt;::n_moves</a></div><div class="ttdeci">int n_moves</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00049">BoardGame_Classes.h:49</a></div></div>
 <div class="ttc" id="aclass_board_html_a948d978e3b5fc460559b588f5dee9572"><div class="ttname"><a href="class_board.html#a948d978e3b5fc460559b588f5dee9572">Board&lt; char &gt;::rows</a></div><div class="ttdeci">int rows</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00046">BoardGame_Classes.h:46</a></div></div>
 <div class="ttc" id="aclass_board_html_ae5dfded241ee3644196e2f6074d1d0b1"><div class="ttname"><a href="class_board.html#ae5dfded241ee3644196e2f6074d1d0b1">Board&lt; char &gt;::Board</a></div><div class="ttdeci">Board(int rows, int columns)</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00055">BoardGame_Classes.h:55</a></div></div>

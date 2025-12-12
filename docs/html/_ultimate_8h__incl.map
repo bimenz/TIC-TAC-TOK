@@ -1,6 +1,6 @@
 <map id="Games/UltimateXO/Ultimate.h" name="Games/UltimateXO/Ultimate.h">
 <area shape="rect" id="Node000001" title=" " alt="" coords="103,5,302,31"/>
-<area shape="rect" id="Node000002" href="$_ultimate___board_8h.html" title="Implementation of the Ultimate (9x9) Tic&#45;Tac&#45;Toe Board." alt="" coords="5,79,128,105"/>
+<area shape="rect" id="Node000002" href="$_ultimate___board_8h.html" title="Declaration of the Ultimate (9x9) Tic&#45;Tac&#45;Toe Board." alt="" coords="5,79,128,105"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,34,105,74,101,69,181,29"/>
 <area shape="rect" id="Node000008" href="$_ultimate___u_i_8h.html" title="User Interface for Ultimate Tic&#45;Tac&#45;Toe." alt="" coords="151,79,254,105"/>
 <area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="204,29,205,64,200,62,201,34"/>

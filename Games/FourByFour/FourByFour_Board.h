@@ -1,6 +1,6 @@
 /**
  * @file FourByFour_Board.h
- * @brief Implementation of the 4x4 Game Board logic
+ * @brief Declaration of the 4x4 Game Board logic
  * @author Hossam A.Menem @hossammenem
  * @date 2025
  * @version 1.0

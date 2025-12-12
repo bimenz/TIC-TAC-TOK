@@ -1,6 +1,6 @@
 <map id="Games/NumXO/NumXO.h" name="Games/NumXO/NumXO.h">
 <area shape="rect" id="Node000001" title=" " alt="" coords="202,5,379,31"/>
-<area shape="rect" id="Node000002" href="$_num_x_o___board_8h.html" title="Implementation of the Numerical Tic&#45;Tac&#45;Toe Board." alt="" coords="230,79,351,105"/>
+<area shape="rect" id="Node000002" href="$_num_x_o___board_8h.html" title="Declaration of the Numerical Tic&#45;Tac&#45;Toe Board." alt="" coords="230,79,351,105"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="292,29,293,64,288,62,289,34"/>
 <area shape="rect" id="Node000009" href="$_num_x_o___u_i_8h.html" title="User Interface for Numerical Tic&#45;Tac&#45;Toe." alt="" coords="106,79,206,105"/>
 <area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="266,33,194,74,191,69,270,30"/>

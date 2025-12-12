@@ -98,7 +98,10 @@ $(function(){initNavTree('_five_by_five___board_8cpp_source.html','',''); });
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="_five_by_five___board_8h.html">FiveByFive_Board.h</a>&quot;</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">using namespace </span>std;</div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"></span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> * The FiveByFive_Board constructor initializes a 5x5 board with all cells set to a blank symbol.</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00011" data-start="{" data-end="}">
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="class_five_by_five___board.html#aa0fa14ef0d659af87ccb32abd1399763">   11</a></span><a class="code hl_function" href="class_five_by_five___board.html#aa0fa14ef0d659af87ccb32abd1399763">FiveByFive_Board::FiveByFive_Board</a>() : <a class="code hl_function" href="class_board.html#ae5dfded241ee3644196e2f6074d1d0b1">Board</a>(5, 5)</div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>{</div>
@@ -108,7 +111,19 @@ $(function(){initNavTree('_five_by_five___board_8cpp_source.html','',''); });
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>            cell = <a class="code hl_variable" href="class_five_by_five___board.html#a74b23dfd35ae27c867e2c62aef688166">blank_symbol</a>;</div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>}</div>
 </div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment"></span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment"> * The function `update_board` in C++ validates and applies a move on a 5x5 board based on the provided</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment"> * coordinates and symbol.</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment"> * @param move The `update_board` function takes a `Move` object as a parameter. The `Move` class seems</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment"> * to have methods `get_x()`, `get_y()`, and `get_symbol()` to retrieve the x-coordinate, y-coordinate,</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment"> * and symbol of the move, respectively.</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment"> * @return The `update_board` function returns a boolean value. It returns `true` if the move was</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="comment"> * successfully applied (either marking a position on the board or undoing a move), and it returns</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="comment"> * `false` if the move is invalid (out of bounds or trying to mark a position that is already taken).</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00031" data-start="{" data-end="}">
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="class_five_by_five___board.html#a2bedabc06b12e86d25b8a5a4a894bc46">   31</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_five_by_five___board.html#a2bedabc06b12e86d25b8a5a4a894bc46">FiveByFive_Board::update_board</a>(<a class="code hl_class" href="class_move.html">Move&lt;char&gt;</a> *move)</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>{</div>
@@ -136,7 +151,11 @@ $(function(){initNavTree('_five_by_five___board_8cpp_source.html','',''); });
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>}</div>
 </div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="comment"></span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="comment"> * The function `count_connections` in C++ counts the number of 3-symbol connections in rows, columns,</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="comment"> * and diagonals on a 5x5 board.</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00061" data-start="{" data-end="}">
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="class_five_by_five___board.html#aae26c9914b0e4ca5a59a3a25f6591a64">   61</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_five_by_five___board.html#aae26c9914b0e4ca5a59a3a25f6591a64">FiveByFive_Board::count_connections</a>()</div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>{</div>
@@ -273,7 +292,19 @@ $(function(){initNavTree('_five_by_five___board_8cpp_source.html','',''); });
 <div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>    }</div>
 <div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>}</div>
 </div>
-<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span></div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span><span class="comment"></span> </div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span><span class="comment"> * The function checks if a player has won on a 5x5 board based on the number of connections made.</span></div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span><span class="comment"> * @param player It looks like the `is_win` function is checking for a win condition in a game on a 5x5</span></div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span><span class="comment"> * board. The `Player` class is templated with `char` type, and the `player` parameter is an instance</span></div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span><span class="comment"> * of this class representing a player in the game.</span></div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span><span class="comment"> * @return The function `is_win` returns a boolean value indicating whether the player has won on a 5x5</span></div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span><span class="comment"> * board. If the number of moves is not equal to 24, it returns false. If the number of moves is 24 and</span></div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span><span class="comment"> * the player has more than half of the total connections on the board, it returns true indicating a</span></div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span><span class="comment"> * win for the player. Otherwise, it returns false.</span></div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00208" data-start="{" data-end="}">
 <div class="line"><a id="l00208" name="l00208"></a><span class="lineno"><a class="line" href="class_five_by_five___board.html#a7c4890b7fad859b096e5247dbd8d097d">  208</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_five_by_five___board.html#a7c4890b7fad859b096e5247dbd8d097d">FiveByFive_Board::is_win</a>(<a class="code hl_class" href="class_player.html">Player&lt;char&gt;</a> *player)</div>
 <div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>{</div>
@@ -290,7 +321,18 @@ $(function(){initNavTree('_five_by_five___board_8cpp_source.html','',''); });
 <div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>}</div>
 </div>
-<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span></div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span><span class="comment"></span> </div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span><span class="comment"> * The function checks if a player has lost in a game on a 5x5 board.</span></div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span><span class="comment"> * @param player It looks like the `is_lose` function is checking for a lose condition in a game on a</span></div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span><span class="comment"> * 5x5 board. The function takes a `Player&lt;char&gt;* player` as a parameter. The `Player` class seems to</span></div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span><span class="comment"> * be a template class that takes a `char` type as</span></div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span><span class="comment"> * @return The function `is_lose` will return `true` if the number of moves is 24 and the player&#39;s</span></div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span><span class="comment"> * connections are less than half of the total possible connections on the board. Otherwise, it will</span></div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span><span class="comment"> * return `false`.</span></div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00234" data-start="{" data-end="}">
 <div class="line"><a id="l00234" name="l00234"></a><span class="lineno"><a class="line" href="class_five_by_five___board.html#a4e60eae019e8cafe04ad1638135cce61">  234</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_five_by_five___board.html#a4e60eae019e8cafe04ad1638135cce61">FiveByFive_Board::is_lose</a>(<a class="code hl_class" href="class_player.html">Player&lt;char&gt;</a> *player)</div>
 <div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>{</div>
@@ -306,21 +348,41 @@ $(function(){initNavTree('_five_by_five___board_8cpp_source.html','',''); });
 <div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>}</div>
 </div>
-<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span></div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span><span class="comment"></span> </div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span><span class="comment"> * The function checks if the game is a draw by verifying if the number of moves is 24 and there is no</span></div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span><span class="comment"> * win for the player.</span></div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span><span class="comment"> * @param player The `player` parameter is a pointer to an object of type `Player&lt;char&gt;`.</span></div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span><span class="comment"> * @return The function `is_draw` is returning a boolean value. It checks if the number of moves made</span></div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span><span class="comment"> * on the board is 24 and if the player has not won yet. If both conditions are true, it returns</span></div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span><span class="comment"> * `true`, indicating that the game is a draw. Otherwise, it returns `false`.</span></div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00258" data-start="{" data-end="}">
 <div class="line"><a id="l00258" name="l00258"></a><span class="lineno"><a class="line" href="class_five_by_five___board.html#ad85b76f7430aaddc8d12637bdb8bd5cd">  258</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_five_by_five___board.html#ad85b76f7430aaddc8d12637bdb8bd5cd">FiveByFive_Board::is_draw</a>(<a class="code hl_class" href="class_player.html">Player&lt;char&gt;</a> *player)</div>
 <div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>{</div>
 <div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>    <span class="keywordflow">return</span> (<a class="code hl_variable" href="class_board.html#a5952baefabced65fecec333de638408d">n_moves</a> == 24 &amp;&amp; !<a class="code hl_function" href="class_five_by_five___board.html#a7c4890b7fad859b096e5247dbd8d097d">is_win</a>(player));</div>
 <div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>}</div>
 </div>
-<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span></div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span><span class="comment"></span> </div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span><span class="comment"> * The function checks if the game is over by determining if a player has won or if the game is a draw.</span></div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span><span class="comment"> * @param player Player&lt;char&gt; *player is a pointer to an object representing a player in the game. The</span></div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span><span class="comment"> * player object contains information about the player, such as their symbol (char) and possibly other</span></div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span><span class="comment"> * attributes related to the game.</span></div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span><span class="comment"> * @return The function `game_is_over` is returning a boolean value, which is determined by the logical</span></div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span><span class="comment"> * OR operation between the results of the functions `is_win(player)` and `is_draw(player)`.</span></div>
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00273" data-start="{" data-end="}">
 <div class="line"><a id="l00273" name="l00273"></a><span class="lineno"><a class="line" href="class_five_by_five___board.html#aa9f9f517a2dc14dfb3754d0b5b862211">  273</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_five_by_five___board.html#aa9f9f517a2dc14dfb3754d0b5b862211">FiveByFive_Board::game_is_over</a>(<a class="code hl_class" href="class_player.html">Player&lt;char&gt;</a> *player)</div>
 <div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>{</div>
 <div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="class_five_by_five___board.html#a7c4890b7fad859b096e5247dbd8d097d">is_win</a>(player) || <a class="code hl_function" href="class_five_by_five___board.html#ad85b76f7430aaddc8d12637bdb8bd5cd">is_draw</a>(player);</div>
 <div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>}</div>
 </div>
-<div class="ttc" id="a_five_by_five___board_8h_html"><div class="ttname"><a href="_five_by_five___board_8h.html">FiveByFive_Board.h</a></div><div class="ttdoc">5x5 Tic-Tac-Toe board implementation with connection counting</div></div>
+<div class="ttc" id="a_five_by_five___board_8h_html"><div class="ttname"><a href="_five_by_five___board_8h.html">FiveByFive_Board.h</a></div><div class="ttdoc">5x5 Tic-Tac-Toe board declarations with connection counting</div></div>
 <div class="ttc" id="aclass_board_html_a5952baefabced65fecec333de638408d"><div class="ttname"><a href="class_board.html#a5952baefabced65fecec333de638408d">Board&lt; char &gt;::n_moves</a></div><div class="ttdeci">int n_moves</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00049">BoardGame_Classes.h:49</a></div></div>
 <div class="ttc" id="aclass_board_html_a948d978e3b5fc460559b588f5dee9572"><div class="ttname"><a href="class_board.html#a948d978e3b5fc460559b588f5dee9572">Board&lt; char &gt;::rows</a></div><div class="ttdeci">int rows</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00046">BoardGame_Classes.h:46</a></div></div>
 <div class="ttc" id="aclass_board_html_ae5dfded241ee3644196e2f6074d1d0b1"><div class="ttname"><a href="class_board.html#ae5dfded241ee3644196e2f6074d1d0b1">Board&lt; char &gt;::Board</a></div><div class="ttdeci">Board(int rows, int columns)</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00055">BoardGame_Classes.h:55</a></div></div>

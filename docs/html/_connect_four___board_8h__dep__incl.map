@@ -1,5 +1,5 @@
 <map id="Games/ConnectFour/ConnectFour_Board.h" name="Games/ConnectFour/ConnectFour_Board.h">
-<area shape="rect" id="Node000001" title="Implementation of the Connect Four game logic." alt="" coords="115,5,310,46"/>
+<area shape="rect" id="Node000001" title="Declaration of the Connect Four game logic." alt="" coords="115,5,310,46"/>
 <area shape="rect" id="Node000002" href="$_connect_four_8h.html" title=" " alt="" coords="5,94,201,135"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,58,130,95,126,92,177,54"/>
 <area shape="rect" id="Node000005" href="$_connect_four___board_8cpp.html" title=" " alt="" coords="225,94,421,135"/>

@@ -1,6 +1,6 @@
 /**
  * @file Ultimate_Board.h
- * @brief Implementation of the Ultimate (9x9) Tic-Tac-Toe Board
+ * @brief Declaration of the Ultimate (9x9) Tic-Tac-Toe Board
  * @author The Whole Team
  * @date 2025
  * @version 1.0

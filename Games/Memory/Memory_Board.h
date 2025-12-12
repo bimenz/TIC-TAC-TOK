@@ -1,6 +1,6 @@
 /**
  * @file Memory_Board.h
- * @brief Implementation of the Memory (Match-Match) game board
+ * @brief Declaration of the Memory (Match-Match) game board
  * @author The Whole Team
  * @date 2025
  * @version 1.0

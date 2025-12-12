@@ -1,6 +1,6 @@
 /**
  * @file Diamond_Board.h
- * @brief Implementation of the Diamond Tic-Tac-Toe game board
+ * @brief Declaration of the Diamond Tic-Tac-Toe game board
  * @author Bimen Nagy @bimenz
  * @date 2025
  * @version 1.0

@@ -92,30 +92,61 @@ $(function(){initNavTree('_four_by_four___move_8h_source.html','',''); });
   <div class="headertitle"><div class="title">FourByFour_Move.h</div></div>
 </div><!--header-->
 <div class="contents">
-<a href="_four_by_four___move_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<a href="_four_by_four___move_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment"> * @file FourByFour_Move.h</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment"> * @brief Definition of a move in the 4x4 game variant</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment"> * @author Hossam A.Menem @hossammenem</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment"> * @date 2025</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment"> * @version 1.0</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment"> * @details</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment"> * Unlike standard Tic-Tac-Toe where moves are simply placed on an empty spot,</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment"> * this variant involves moving pieces from a source location to a destination.</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment"> * This class extends the standard Move class to include source coordinates.</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment"> */</span></div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &quot;<a class="code" href="_board_game___classes_8h.html">../../BoardGame_Classes.h</a>&quot;</span></div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment"></span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">/**</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment"> * @class FourByFour_Move</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment"> * @brief Represents a movement action from one cell to another</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment"> *</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment"> * This class encapsulates the data required to move a piece on the 4x4 board.</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment"> * It stores both the source coordinates (where the piece is currently) and</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment"> * the destination coordinates (where the piece is going).</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment"> */</span></div>
 <div class="foldopen" id="foldopen00026" data-start="{" data-end="};">
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="class_four_by_four___move.html">   26</a></span><span class="keyword">class </span><a class="code hl_function" href="class_four_by_four___move.html#af8236d4d10753e03bb0a91d322862c30">FourByFour_Move</a> : <span class="keyword">public</span> <a class="code hl_function" href="class_move.html#a100102cb072a2857304023233dac7b42">Move</a>&lt;char&gt;</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>{</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="class_four_by_four___move.html#abf51fe97ca48f422e45882b63b40c0a3">   28</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_four_by_four___move.html#abf51fe97ca48f422e45882b63b40c0a3">src_x</a>; </div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="class_four_by_four___move.html#ae0d59a26aba5c4fbadecb5da92d5390e">   29</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_four_by_four___move.html#ae0d59a26aba5c4fbadecb5da92d5390e">src_y</a>; </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="class_four_by_four___move.html#abf51fe97ca48f422e45882b63b40c0a3">   28</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_four_by_four___move.html#abf51fe97ca48f422e45882b63b40c0a3">src_x</a>; <span class="comment">///&lt; Row index of the piece&#39;s starting position</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="class_four_by_four___move.html#ae0d59a26aba5c4fbadecb5da92d5390e">   29</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_four_by_four___move.html#ae0d59a26aba5c4fbadecb5da92d5390e">src_y</a>; <span class="comment">///&lt; Column index of the piece&#39;s starting position</span></div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keyword">public</span>:<span class="comment"></span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="comment">    /**</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="comment">     * @brief Constructs a move object</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="comment">     * @param source_x Row index of the source cell</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="comment">     * @param source_y Column index of the source cell</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="comment">     * @param dest_x Row index of the target cell</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="comment">     * @param dest_y Column index of the target cell</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="comment">     * @param symbol The player&#39;s symbol (&#39;X&#39; or &#39;O&#39;)</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="comment">     */</span></div>
 <div class="foldopen" id="foldopen00040" data-start="{" data-end="}">
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="class_four_by_four___move.html#af8236d4d10753e03bb0a91d322862c30">   40</a></span>    <a class="code hl_function" href="class_four_by_four___move.html#af8236d4d10753e03bb0a91d322862c30">FourByFour_Move</a>(<span class="keywordtype">int</span> source_x, <span class="keywordtype">int</span> source_y, <span class="keywordtype">int</span> dest_x, <span class="keywordtype">int</span> dest_y, <span class="keywordtype">char</span> <a class="code hl_variable" href="class_move.html#a0bec25acdce91feab1b4c21c26505088">symbol</a>)</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>            : <a class="code hl_function" href="class_move.html#a100102cb072a2857304023233dac7b42">Move</a>&lt;char&gt;(dest_x, dest_y, <a class="code hl_variable" href="class_move.html#a0bec25acdce91feab1b4c21c26505088">symbol</a>), <a class="code hl_variable" href="class_four_by_four___move.html#abf51fe97ca48f422e45882b63b40c0a3">src_x</a>(source_x), <a class="code hl_variable" href="class_four_by_four___move.html#ae0d59a26aba5c4fbadecb5da92d5390e">src_y</a>(source_y) {}</div>
 </div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment"></span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment">    /** @brief Get the source row index */</span></div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="class_four_by_four___move.html#a3da88a96c970612122d0573e8eda42f4">   44</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_four_by_four___move.html#a3da88a96c970612122d0573e8eda42f4">get_src_x</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_four_by_four___move.html#abf51fe97ca48f422e45882b63b40c0a3">src_x</a>; }</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="comment"></span> </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment">    /** @brief Get the source column index */</span></div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="class_four_by_four___move.html#adc0539611645d1aabb53591261f5388a">   47</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_four_by_four___move.html#adc0539611645d1aabb53591261f5388a">get_src_y</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_four_by_four___move.html#ae0d59a26aba5c4fbadecb5da92d5390e">src_y</a>; }</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="comment"></span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="comment">    /** @brief Get the destination row index (alias for standard Move x) */</span></div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="class_four_by_four___move.html#aabc9d8458438905f71b86173aba29a3c">   50</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_four_by_four___move.html#aabc9d8458438905f71b86173aba29a3c">get_dst_x</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_function" href="class_move.html#a9d4f543a81e361f872d37bcfb64d5b55">get_x</a>(); }</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="comment"></span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="comment">    /** @brief Get the destination column index (alias for standard Move y) */</span></div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="class_four_by_four___move.html#ad9af3475cc7df92ca7f5c74659012038">   53</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_four_by_four___move.html#ad9af3475cc7df92ca7f5c74659012038">get_dst_y</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_function" href="class_move.html#a96469802a55c9083a1e93c7edec8a00c">get_y</a>(); }</div>
 <div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>};</div>
 </div>

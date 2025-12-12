@@ -1,5 +1,5 @@
 <map id="Games/InfinityXO/INF_Board.h" name="Games/InfinityXO/INF_Board.h">
-<area shape="rect" id="Node000001" title="Implementation of the Infinite Tic&#45;Tac&#45;Toe Board." alt="" coords="151,5,302,46"/>
+<area shape="rect" id="Node000001" title="Declaration of the Infinite Tic&#45;Tac&#45;Toe Board." alt="" coords="151,5,302,46"/>
 <area shape="rect" id="Node000002" href="$_board_game___classes_8h.html" title=" " alt="" coords="66,94,246,120"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,45,179,84,175,80,207,48"/>
 <area shape="rect" id="Node000007" title=" " alt="" coords="270,94,327,120"/>

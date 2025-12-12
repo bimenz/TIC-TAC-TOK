@@ -2,7 +2,7 @@
 <area shape="rect" id="Node000001" title="User Interface implementation for the 4x4 game." alt="" coords="63,5,302,31"/>
 <area shape="rect" id="Node000002" href="$_board_game___classes_8h.html" title=" " alt="" coords="79,153,260,178"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,34,127,53,114,65,104,80,101,97,107,113,120,128,138,144,132,144,117,132,103,116,96,97,99,78,110,62,123,49,156,30"/>
-<area shape="rect" id="Node000007" href="$_four_by_four___board_8h.html" title="Implementation of the 4x4 Game Board logic." alt="" coords="276,79,417,105"/>
+<area shape="rect" id="Node000007" href="$_four_by_four___board_8h.html" title="Declaration of the 4x4 Game Board logic." alt="" coords="276,79,417,105"/>
 <area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="211,29,307,71,303,73,210,34"/>
 <area shape="rect" id="Node000010" href="$_four_by_four___move_8h.html" title="Definition of a move in the 4x4 game variant." alt="" coords="113,79,252,105"/>
 <area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="184,29,185,64,180,62,182,34"/>

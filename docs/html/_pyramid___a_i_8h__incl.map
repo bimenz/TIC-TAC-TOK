@@ -1,6 +1,6 @@
 <map id="Games/PyramidXO/Pyramid_AI.h" name="Games/PyramidXO/Pyramid_AI.h">
 <area shape="rect" id="Node000001" title="AI Implementation for Pyramid Tic&#45;Tac&#45;Toe." alt="" coords="253,5,470,31"/>
-<area shape="rect" id="Node000002" href="$_pyramid___board_8h.html" title="Implementation of the Pyramid Tic&#45;Tac&#45;Toe Board." alt="" coords="251,79,373,105"/>
+<area shape="rect" id="Node000002" href="$_pyramid___board_8h.html" title="Declaration of the Pyramid Tic&#45;Tac&#45;Toe Board." alt="" coords="251,79,373,105"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="355,29,331,68,327,64,351,33"/>
 <area shape="rect" id="Node000003" href="$_board_game___classes_8h.html" title=" " alt="" coords="54,153,234,178"/>
 <area shape="poly" id="edge10_Node000001_Node000003" title=" " alt="" coords="329,33,288,54,241,81,202,112,168,143,165,139,198,108,239,77,286,50,333,30"/>

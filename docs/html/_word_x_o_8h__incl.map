@@ -1,6 +1,6 @@
 <map id="Games/WordXO/WordXO.h" name="Games/WordXO/WordXO.h">
 <area shape="rect" id="Node000001" title=" " alt="" coords="134,5,314,31"/>
-<area shape="rect" id="Node000002" href="$_word_x_o___board_8h.html" title="Implementation of the Word Tic&#45;Tac&#45;Toe Board." alt="" coords="27,79,149,105"/>
+<area shape="rect" id="Node000002" href="$_word_x_o___board_8h.html" title="Declaration of the Word Tic&#45;Tac&#45;Toe Board." alt="" coords="27,79,149,105"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,34,126,74,123,69,203,29"/>
 <area shape="rect" id="Node000008" href="$_word_x_o___u_i_8h.html" title="User Interface for Word Tic&#45;Tac&#45;Toe." alt="" coords="173,79,275,105"/>
 <area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="225,29,226,64,222,62,223,34"/>

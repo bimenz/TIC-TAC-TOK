@@ -1,6 +1,6 @@
 <map id="Games/XO/XO.h" name="Games/XO/XO.h">
 <area shape="rect" id="Node000001" title=" " alt="" coords="149,5,270,31"/>
-<area shape="rect" id="Node000002" href="$_x_o___board_8h.html" title="Implementation of the Standard 3x3 Tic&#45;Tac&#45;Toe." alt="" coords="56,79,149,105"/>
+<area shape="rect" id="Node000002" href="$_x_o___board_8h.html" title="Declaration of the Standard 3x3 Tic&#45;Tac&#45;Toe." alt="" coords="56,79,149,105"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,34,135,72,132,68,193,30"/>
 <area shape="rect" id="Node000008" href="$_x_o___u_i_8h.html" title="User Interface for Standard Tic&#45;Tac&#45;Toe." alt="" coords="173,79,246,105"/>
 <area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="211,29,212,64,207,62,208,34"/>

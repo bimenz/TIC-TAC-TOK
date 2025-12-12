@@ -1,6 +1,6 @@
 /**
  * @file Obstacles_Board.h
- * @brief Implementation of the Obstacles Game Board
+ * @brief Declaration of the Obstacles Game Board
  * @author The Whole Team
  * @date 2025
  * @version 1.0

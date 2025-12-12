@@ -1,6 +1,6 @@
 /**
  * @file Pyramid_Board.h
- * @brief Implementation of the Pyramid Tic-Tac-Toe Board
+ * @brief Declaration of the Pyramid Tic-Tac-Toe Board
  * @author Hossam Khero @hossammenem
  * @date 2025
  * @version 1.0

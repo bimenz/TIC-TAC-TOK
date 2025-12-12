@@ -219,7 +219,13 @@ template&lt;typename T&gt; </div>
 <p>Construct the <a class="el" href="class_u_i.html" title="Base class for handling user interface and input/output.">UI</a> and display a welcome message. </p>
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00211">211</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  212</span>        : <a class="code hl_variable" href="#a6c79c489ae9aa3a7860fb58e5a14ddfe">cell_width</a>(<a class="code hl_class" href="class_u_i.html">cell_display_width</a>)</div>
+<div class="line"><span class="lineno">  213</span>    {</div>
+<div class="line"><span class="lineno">  214</span>        <a class="code hl_class" href="class_u_i.html">cout</a> &lt;&lt; <a class="code hl_class" href="class_u_i.html">message</a> &lt;&lt; <a class="code hl_class" href="class_u_i.html">endl</a>;</div>
+<div class="line"><span class="lineno">  215</span>    };</div>
+<div class="ttc" id="aclass_u_i_html"><div class="ttname"><a href="class_u_i.html">UI</a></div><div class="ttdoc">Base class for handling user interface and input/output.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00177">BoardGame_Classes.h:178</a></div></div>
+<div class="ttc" id="aclass_u_i_html_a6c79c489ae9aa3a7860fb58e5a14ddfe"><div class="ttname"><a href="#a6c79c489ae9aa3a7860fb58e5a14ddfe">UI::cell_width</a></div><div class="ttdeci">int cell_width</div><div class="ttdoc">Width of each displayed board cell.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00180">BoardGame_Classes.h:180</a></div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00180">cell_width</a>.</p>
 
 </div>
@@ -250,7 +256,8 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00217">217</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  217</span>{};</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="a1012e508ff7df030714c62ddf6b261a7" name="a1012e508ff7df030714c62ddf6b261a7"></a>
@@ -279,7 +286,8 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00219">219</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  219</span>{}</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
@@ -355,7 +363,28 @@ template&lt;typename T&gt; </div>
 <p>Reimplemented in <a class="el" href="class_memory___u_i.html#a9ca7376cbc620472390f3b75a474a1d8">Memory_UI</a>, and <a class="el" href="class_ultimate___u_i.html#a54a331b274e029cc7527d0a52dd01f0c">Ultimate_UI</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00242">242</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  243</span>    {</div>
+<div class="line"><span class="lineno">  244</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="class_u_i.html">matrix</a>.empty() || <a class="code hl_class" href="class_u_i.html">matrix</a>[0].empty())</div>
+<div class="line"><span class="lineno">  245</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  246</span> </div>
+<div class="line"><span class="lineno">  247</span>        <span class="keywordtype">int</span> <a class="code hl_class" href="class_u_i.html">rows</a> = <a class="code hl_class" href="class_u_i.html">matrix</a>.size();</div>
+<div class="line"><span class="lineno">  248</span>        <span class="keywordtype">int</span> <a class="code hl_class" href="class_u_i.html">cols</a> = <a class="code hl_class" href="class_u_i.html">matrix</a>[0].size();</div>
+<div class="line"><span class="lineno">  249</span> </div>
+<div class="line"><span class="lineno">  250</span>        <a class="code hl_class" href="class_u_i.html">cout</a> &lt;&lt; <span class="stringliteral">&quot;\n    &quot;</span>;</div>
+<div class="line"><span class="lineno">  251</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code hl_class" href="class_u_i.html">j</a> = 0; <a class="code hl_class" href="class_u_i.html">j</a> &lt; <a class="code hl_class" href="class_u_i.html">cols</a>; ++<a class="code hl_class" href="class_u_i.html">j</a>)</div>
+<div class="line"><span class="lineno">  252</span>            <a class="code hl_class" href="class_u_i.html">cout</a> &lt;&lt; <a class="code hl_class" href="class_u_i.html">setw</a>(<a class="code hl_variable" href="#a6c79c489ae9aa3a7860fb58e5a14ddfe">cell_width</a> + 1) &lt;&lt; <a class="code hl_class" href="class_u_i.html">j</a>;</div>
+<div class="line"><span class="lineno">  253</span>        <a class="code hl_class" href="class_u_i.html">cout</a> &lt;&lt; <span class="stringliteral">&quot;\n   &quot;</span> &lt;&lt; <a class="code hl_class" href="class_u_i.html">string</a>((<a class="code hl_variable" href="#a6c79c489ae9aa3a7860fb58e5a14ddfe">cell_width</a> + 2) * <a class="code hl_class" href="class_u_i.html">cols</a>, <span class="charliteral">&#39;-&#39;</span>) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  254</span> </div>
+<div class="line"><span class="lineno">  255</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code hl_class" href="class_u_i.html">i</a> = 0; <a class="code hl_class" href="class_u_i.html">i</a> &lt; <a class="code hl_class" href="class_u_i.html">rows</a>; ++<a class="code hl_class" href="class_u_i.html">i</a>)</div>
+<div class="line"><span class="lineno">  256</span>        {</div>
+<div class="line"><span class="lineno">  257</span>            <a class="code hl_class" href="class_u_i.html">cout</a> &lt;&lt; <a class="code hl_class" href="class_u_i.html">setw</a>(2) &lt;&lt; <a class="code hl_class" href="class_u_i.html">i</a> &lt;&lt; <span class="stringliteral">&quot; |&quot;</span>;</div>
+<div class="line"><span class="lineno">  258</span>            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> <a class="code hl_class" href="class_u_i.html">j</a> = 0; <a class="code hl_class" href="class_u_i.html">j</a> &lt; <a class="code hl_class" href="class_u_i.html">cols</a>; ++<a class="code hl_class" href="class_u_i.html">j</a>)</div>
+<div class="line"><span class="lineno">  259</span>                <a class="code hl_class" href="class_u_i.html">cout</a> &lt;&lt; <a class="code hl_class" href="class_u_i.html">setw</a>(<a class="code hl_variable" href="#a6c79c489ae9aa3a7860fb58e5a14ddfe">cell_width</a>) &lt;&lt; <a class="code hl_class" href="class_u_i.html">matrix</a>[<a class="code hl_class" href="class_u_i.html">i</a>][<a class="code hl_class" href="class_u_i.html">j</a>] &lt;&lt; <span class="stringliteral">&quot; |&quot;</span>;</div>
+<div class="line"><span class="lineno">  260</span>            <a class="code hl_class" href="class_u_i.html">cout</a> &lt;&lt; <span class="stringliteral">&quot;\n   &quot;</span> &lt;&lt; <a class="code hl_class" href="class_u_i.html">string</a>((<a class="code hl_variable" href="#a6c79c489ae9aa3a7860fb58e5a14ddfe">cell_width</a> + 2) * <a class="code hl_class" href="class_u_i.html">cols</a>, <span class="charliteral">&#39;-&#39;</span>) &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  261</span>        }</div>
+<div class="line"><span class="lineno">  262</span>        <a class="code hl_class" href="class_u_i.html">cout</a> &lt;&lt; <a class="code hl_class" href="class_u_i.html">endl</a>;</div>
+<div class="line"><span class="lineno">  263</span>    }</div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00180">cell_width</a>.</p>
 
 </div>
@@ -388,7 +417,8 @@ template&lt;typename T&gt; </div>
 <p>Display any message to the user. </p>
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00222">222</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  222</span>{ <a class="code hl_class" href="class_u_i.html">cout</a> &lt;&lt; <a class="code hl_class" href="class_u_i.html">message</a> &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>; }</div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="a8befa259c38c57e6ae2e8ed81c476337" name="a8befa259c38c57e6ae2e8ed81c476337"></a>
@@ -450,7 +480,13 @@ template&lt;typename T&gt; </div>
 <p>Ask the user for the player's name. </p>
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00185">185</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  186</span>    {</div>
+<div class="line"><span class="lineno">  187</span>        <span class="keywordtype">string</span> <a class="code hl_class" href="class_u_i.html">name</a>;</div>
+<div class="line"><span class="lineno">  188</span>        <a class="code hl_class" href="class_u_i.html">cout</a> &lt;&lt; <span class="stringliteral">&quot;Enter &quot;</span> &lt;&lt; <a class="code hl_class" href="class_u_i.html">player_label</a> &lt;&lt; <span class="stringliteral">&quot; name: &quot;</span>;</div>
+<div class="line"><span class="lineno">  189</span>        <a class="code hl_class" href="class_u_i.html">getline</a>(<a class="code hl_class" href="class_u_i.html">cin</a> &gt;&gt; <a class="code hl_class" href="class_u_i.html">ws</a>, <a class="code hl_class" href="class_u_i.html">name</a>);</div>
+<div class="line"><span class="lineno">  190</span>        <span class="keywordflow">return</span> <a class="code hl_class" href="class_u_i.html">name</a>;</div>
+<div class="line"><span class="lineno">  191</span>    }</div>
+</div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="_board_game___classes_8h_source.html#l00337">setup_players()</a>.</p>
 
 </div>
@@ -487,7 +523,15 @@ template&lt;typename T&gt; </div>
 <p>Ask the user to choose the player type from a list. </p>
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00196">196</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  197</span>    {</div>
+<div class="line"><span class="lineno">  198</span>        <a class="code hl_class" href="class_u_i.html">cout</a> &lt;&lt; <span class="stringliteral">&quot;Choose &quot;</span> &lt;&lt; <a class="code hl_class" href="class_u_i.html">player_label</a> &lt;&lt; <span class="stringliteral">&quot; type:\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  199</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> <a class="code hl_class" href="class_u_i.html">i</a> = 0; <a class="code hl_class" href="class_u_i.html">i</a> &lt; <a class="code hl_class" href="class_u_i.html">options</a>.size(); ++<a class="code hl_class" href="class_u_i.html">i</a>)</div>
+<div class="line"><span class="lineno">  200</span>            <a class="code hl_class" href="class_u_i.html">cout</a> &lt;&lt; <a class="code hl_class" href="class_u_i.html">i</a> + 1 &lt;&lt; <span class="stringliteral">&quot;. &quot;</span> &lt;&lt; <a class="code hl_class" href="class_u_i.html">options</a>[<a class="code hl_class" href="class_u_i.html">i</a>] &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
+<div class="line"><span class="lineno">  201</span>        <span class="keywordtype">int</span> <a class="code hl_class" href="class_u_i.html">choice</a>;</div>
+<div class="line"><span class="lineno">  202</span>        <a class="code hl_class" href="class_u_i.html">cin</a> &gt;&gt; <a class="code hl_class" href="class_u_i.html">choice</a>;</div>
+<div class="line"><span class="lineno">  203</span>        <span class="keywordflow">return</span> (<a class="code hl_class" href="class_u_i.html">choice</a> == 2) ? <a class="code hl_class" href="class_u_i.html">PlayerType::COMPUTER</a> : <a class="code hl_class" href="class_u_i.html">PlayerType::HUMAN</a>;</div>
+<div class="line"><span class="lineno">  204</span>    }</div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="_board_game___classes_8h_source.html#l00029">COMPUTER</a>, and <a class="el" href="_board_game___classes_8h_source.html#l00028">HUMAN</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_board_game___classes_8h_source.html#l00337">setup_players()</a>.</p>
@@ -525,7 +569,24 @@ template&lt;typename T&gt; </div>
 <p>Reimplemented in <a class="el" href="class_num_x_o___u_i.html#aaa23498040fe59bd41b9278fa412ee04">NumXO_UI</a>, <a class="el" href="class_s_u_s___u_i.html#ac6340e45474680c71c6dcda9a6701616">SUS_UI</a>, and <a class="el" href="class_word_x_o___u_i.html#ae4f0a0c84c392274373dcf9a2005dcfa">WordXO_UI</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00337">337</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  338</span>{</div>
+<div class="line"><span class="lineno">  339</span>    <a class="code hl_class" href="class_u_i.html">Player&lt;T&gt;</a> **<a class="code hl_class" href="class_u_i.html">players</a> = <span class="keyword">new</span> <a class="code hl_class" href="class_u_i.html">Player&lt;T&gt;</a> *[2];</div>
+<div class="line"><span class="lineno">  340</span>    <a class="code hl_class" href="class_u_i.html">vector&lt;string&gt;</a> <a class="code hl_class" href="class_u_i.html">type_options</a> = {<span class="stringliteral">&quot;Human&quot;</span>, <span class="stringliteral">&quot;Computer&quot;</span>};</div>
+<div class="line"><span class="lineno">  341</span> </div>
+<div class="line"><span class="lineno">  342</span>    <span class="keywordtype">string</span> <a class="code hl_class" href="class_u_i.html">nameX</a> = <a class="code hl_function" href="#a7b1603de1f73fbb4006e4f00a27c44da">get_player_name</a>(<span class="stringliteral">&quot;Player X&quot;</span>);</div>
+<div class="line"><span class="lineno">  343</span>    <a class="code hl_class" href="class_u_i.html">PlayerType</a> <a class="code hl_class" href="class_u_i.html">typeX</a> = <a class="code hl_function" href="#ac3d45fea2bbcaa0372d8e5101e116ca1">get_player_type_choice</a>(<span class="stringliteral">&quot;Player X&quot;</span>, <a class="code hl_class" href="class_u_i.html">type_options</a>);</div>
+<div class="line"><span class="lineno">  344</span>    <a class="code hl_class" href="class_u_i.html">players</a>[0] = <a class="code hl_function" href="#af9f043033208286cd56240a1f060dd7b">create_player</a>(<a class="code hl_class" href="class_u_i.html">nameX</a>, <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="class_u_i.html">T</a><span class="keyword">&gt;</span>(<span class="charliteral">&#39;X&#39;</span>), <a class="code hl_class" href="class_u_i.html">typeX</a>);</div>
+<div class="line"><span class="lineno">  345</span> </div>
+<div class="line"><span class="lineno">  346</span>    <span class="keywordtype">string</span> <a class="code hl_class" href="class_u_i.html">nameO</a> = <a class="code hl_function" href="#a7b1603de1f73fbb4006e4f00a27c44da">get_player_name</a>(<span class="stringliteral">&quot;Player O&quot;</span>);</div>
+<div class="line"><span class="lineno">  347</span>    <a class="code hl_class" href="class_u_i.html">PlayerType</a> <a class="code hl_class" href="class_u_i.html">typeO</a> = <a class="code hl_function" href="#ac3d45fea2bbcaa0372d8e5101e116ca1">get_player_type_choice</a>(<span class="stringliteral">&quot;Player O&quot;</span>, <a class="code hl_class" href="class_u_i.html">type_options</a>);</div>
+<div class="line"><span class="lineno">  348</span>    <a class="code hl_class" href="class_u_i.html">players</a>[1] = <a class="code hl_function" href="#af9f043033208286cd56240a1f060dd7b">create_player</a>(<a class="code hl_class" href="class_u_i.html">nameO</a>, <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="class_u_i.html">T</a><span class="keyword">&gt;</span>(<span class="charliteral">&#39;O&#39;</span>), <a class="code hl_class" href="class_u_i.html">typeO</a>);</div>
+<div class="line"><span class="lineno">  349</span> </div>
+<div class="line"><span class="lineno">  350</span>    <span class="keywordflow">return</span> <a class="code hl_class" href="class_u_i.html">players</a>;</div>
+<div class="line"><span class="lineno">  351</span>}</div>
+<div class="ttc" id="aclass_u_i_html_a7b1603de1f73fbb4006e4f00a27c44da"><div class="ttname"><a href="#a7b1603de1f73fbb4006e4f00a27c44da">UI::get_player_name</a></div><div class="ttdeci">virtual string get_player_name(string player_label)</div><div class="ttdoc">Ask the user for the player&#39;s name.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00185">BoardGame_Classes.h:185</a></div></div>
+<div class="ttc" id="aclass_u_i_html_ac3d45fea2bbcaa0372d8e5101e116ca1"><div class="ttname"><a href="#ac3d45fea2bbcaa0372d8e5101e116ca1">UI::get_player_type_choice</a></div><div class="ttdeci">virtual PlayerType get_player_type_choice(string player_label, const vector&lt; string &gt; &amp;options)</div><div class="ttdoc">Ask the user to choose the player type from a list.</div><div class="ttdef"><b>Definition</b> <a href="_board_game___classes_8h_source.html#l00196">BoardGame_Classes.h:196</a></div></div>
+<div class="ttc" id="aclass_u_i_html_af9f043033208286cd56240a1f060dd7b"><div class="ttname"><a href="#af9f043033208286cd56240a1f060dd7b">UI::create_player</a></div><div class="ttdeci">virtual Player&lt; T &gt; * create_player(string &amp;name, T symbol, PlayerType type)=0</div><div class="ttdoc">Create a player object based on input name, symbol, and type.</div></div>
+</div><!-- fragment -->
 <p class="reference">References <a class="el" href="#af9f043033208286cd56240a1f060dd7b">create_player()</a>, <a class="el" href="_board_game___classes_8h_source.html#l00185">get_player_name()</a>, and <a class="el" href="_board_game___classes_8h_source.html#l00196">get_player_type_choice()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_game_launcher_8h_source.html#l00074">launchConnectFour()</a>, <a class="el" href="_game_launcher_8h_source.html#l00124">launchDiamond()</a>, <a class="el" href="_game_launcher_8h_source.html#l00161">launchFiveByFive()</a>, <a class="el" href="_game_launcher_8h_source.html#l00136">launchFourByFour()</a>, <a class="el" href="_game_launcher_8h_source.html#l00043">launchINF()</a>, <a class="el" href="_game_launcher_8h_source.html#l00114">launchMemory()</a>, <a class="el" href="_game_launcher_8h_source.html#l00053">launchMisere()</a>, <a class="el" href="_game_launcher_8h_source.html#l00104">launchNumXO()</a>, <a class="el" href="_game_launcher_8h_source.html#l00170">launchObstacles()</a>, <a class="el" href="_game_launcher_8h_source.html#l00064">launchPyramid()</a>, <a class="el" href="_game_launcher_8h_source.html#l00084">launchSUS()</a>, <a class="el" href="_game_launcher_8h_source.html#l00150">launchUltimateXO()</a>, <a class="el" href="_game_launcher_8h_source.html#l00094">launchWordXO()</a>, and <a class="el" href="_game_launcher_8h_source.html#l00033">launchXO()</a>.</p>
@@ -558,7 +619,8 @@ template&lt;typename T&gt; </div>
 <p>Width of each displayed board cell. </p>
 
 <p class="definition">Definition at line <a class="el" href="_board_game___classes_8h_source.html#l00180">180</a> of file <a class="el" href="_board_game___classes_8h_source.html">BoardGame_Classes.h</a>.</p>
-
+<div class="fragment"><div class="line"><span class="lineno">  180</span>{}; <span class="comment">///&lt; Width of each displayed board cell</span></div>
+</div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="_board_game___classes_8h_source.html#l00242">display_board_matrix()</a>, and <a class="el" href="_board_game___classes_8h_source.html#l00211">UI()</a>.</p>
 
 </div>
