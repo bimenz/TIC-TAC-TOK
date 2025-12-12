@@ -700,7 +700,7 @@ void Display::display_word(
 
             if (cell != blank_symbol)
             {
-                cout << RED_TEXT << " " << cell << " " << RESET;
+                cout << GREEN_TEXT << " " << cell << " " << RESET;
             }
             else
             {
