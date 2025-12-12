@@ -51,5 +51,5 @@ Move<char> *SUS_UI::get_move(Player<char> *player)
 }
 
 void SUS_UI::display_board_matrix(const vector<vector<char>>& matrix) const {
-    Display::display_board(matrix, BoardShape::RECTANGLE, 'S', 'U', '.');
+    Display::display_board(matrix, BoardShape::RECTANGLE, 'S', 'U', ' ');
 }

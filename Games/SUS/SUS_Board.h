@@ -8,7 +8,7 @@ using namespace std;
 class SUS_Board : public Board<char>
 {
 private:
-    char blank_symbol = '.'; ///< Character used to represent an empty cell on the board.
+    char blank_symbol = ' '; ///< Character used to represent an empty cell on the board.
     map<char, int> pl_sus_count = {{'S', 0}, {'U', 0}};
     int current_sus_count = 0;
 

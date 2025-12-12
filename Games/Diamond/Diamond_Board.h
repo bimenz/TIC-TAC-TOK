@@ -6,7 +6,7 @@ using namespace std;
 
 class Diamond_Board : public Board<char> {
 private:
-    char blank_symbol = '.'; ///< Character used to represent an empty cell on the board.
+    char blank_symbol = ' '; ///< Character used to represent an empty cell on the board.
     pair<int,int> lst_move;
 public:
     Diamond_Board();

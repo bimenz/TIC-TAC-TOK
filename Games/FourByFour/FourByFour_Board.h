@@ -9,7 +9,7 @@ using namespace std;
 
 class FourByFour_Board : public Board<char> {
 private:
-    char blank_symbol = '.';
+    char blank_symbol = ' ';
     pair<int,int> lst_move={-1,-1};
 
     vector<array<pair<int, int>, 3>> build_winning_lines();

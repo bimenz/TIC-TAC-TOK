@@ -189,5 +189,5 @@ Move<char>* FourByFour_UI::get_move(Player<char>* player) {
 
 //display_rectangle(board, player1_symbol, player2_symbol, blank_symbol);
 void FourByFour_UI::display_board_matrix(const vector<vector<char>>& matrix) const {
-    Display::display_board(matrix, BoardShape::RECTANGLE, 'X', 'O', '.');
+    Display::display_board(matrix, BoardShape::RECTANGLE, 'X', 'O', ' ');
 }

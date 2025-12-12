@@ -6,7 +6,7 @@ using namespace std;
 
 class INF_Board : public Board<char> {
 private:
-    char blank_symbol = '.'; ///< Character used to represent an empty cell on the board.
+    char blank_symbol = ' '; ///< Character used to represent an empty cell on the board.
     queue<pair<int,int>>q;
     int count=0;
 public:
