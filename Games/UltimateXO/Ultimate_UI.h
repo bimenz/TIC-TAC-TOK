@@ -1,8 +1,25 @@
+/**
+ * @file Ultimate_UI.h
+ * @brief User Interface for Ultimate Tic-Tac-Toe
+ * @author The Whole Team
+ * @date 2025
+ * @version 1.0
+ *
+ * @details
+ * Handles the complex visualization required for a 9x9 board.
+ * Uses ANSI color codes to distinguish between the 9 different sub-boards
+ * to make the grid readable in a terminal environment.
+ */
+
 #pragma once
 #include "../../BoardGame_Classes.h"
 
 using namespace std;
 
+/**
+ * @class Ultimate_UI
+ * @brief UI Handler for Ultimate Tic-Tac-Toe
+ */
 class Ultimate_UI : public UI<char>
 {
 
@@ -26,14 +43,39 @@ private:
     // string get_cell_color(int row, int col) const;
 
 public:
+    /**
+     * @brief Constructs the Ultimate UI
+     */
     Ultimate_UI();
 
+    /**
+     * @brief Destroys the UI
+     */
     ~Ultimate_UI() {};
 
+    /**
+     * @brief Creates a player for Ultimate Tic-Tac-Toe
+     * @param name Player name
+     * @param symbol Player symbol
+     * @param type PlayerType
+     * @return Pointer to new Player
+     */
     Player<char> *create_player(string &name, char symbol, PlayerType type);
 
+    /**
+     * @brief Prompts user for a move
+     * @param player Current player
+     * @return Pointer to Move object
+     */
     virtual Move<char> *get_move(Player<char> *player);
 
-    // Override display_board_matrix to show colored boards
+    /**
+     * @brief Custom display function for the 9x9 colored grid
+     * @param matrix The 9x9 board state
+     *
+     * @details
+     * Overrides the default display to print the board with the
+     * predefined background colors for each sub-section.
+     */
     virtual void display_board_matrix(const vector<vector<char>> &matrix) const;
 };

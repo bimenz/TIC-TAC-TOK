@@ -1,0 +1,15 @@
+<map id="Games/Misere/Misere_Board.cpp" name="Games/Misere/Misere_Board.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="81,5,231,46"/>
+<area shape="rect" id="Node000002" href="$_misere___board_8h.html" title="Declaration of the Misere Tic&#45;Tac&#45;Toe Board." alt="" coords="100,94,212,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,44,159,79,153,78,155,49"/>
+<area shape="rect" id="Node000003" href="$_board_game___classes_8h.html" title=" " alt="" coords="66,168,246,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="157,118,159,153,153,151,155,122"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,241,59,267"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="136,196,67,236,65,231,134,192"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="83,241,141,267"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="151,192,129,230,126,226,146,195"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="164,241,236,267"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="165,191,187,228,182,227,162,196"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="260,241,326,267"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="180,191,259,233,254,234,179,196"/>
+</map>

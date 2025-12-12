@@ -1,0 +1,20 @@
+<map id="Games/ConnectFour/ConnectFour.h" name="Games/ConnectFour/ConnectFour.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="144,5,340,46"/>
+<area shape="rect" id="Node000002" href="$_connect_four___board_8h.html" title="Declaration of the Connect Four game logic." alt="" coords="5,94,154,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,49,120,89,117,85,203,45"/>
+<area shape="rect" id="Node000008" href="$_connect_four___u_i_8h.html" title="User Interface implementation for Connect Four." alt="" coords="178,94,306,120"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="243,44,245,79,240,77,241,49"/>
+<area shape="rect" id="Node000009" href="$_connect_four___a_i_8h.html" title=" " alt="" coords="330,94,458,120"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="280,44,360,86,355,87,280,49"/>
+<area shape="rect" id="Node000003" href="$_board_game___classes_8h.html" title=" " alt="" coords="71,168,251,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,118,138,157,133,158,93,123"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="10,241,64,267"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="142,196,72,236,69,231,138,192"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="88,241,146,267"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="156,192,134,230,130,226,151,195"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="169,241,240,267"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="169,191,192,228,187,227,167,196"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="265,241,331,267"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="185,191,264,233,259,234,183,196"/>
+<area shape="poly" id="edge8_Node000008_Node000003" title=" " alt="" coords="231,119,187,160,184,155,226,122"/>
+</map>

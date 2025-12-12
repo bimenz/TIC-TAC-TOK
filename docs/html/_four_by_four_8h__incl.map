@@ -1,0 +1,27 @@
+<map id="Games/FourByFour/FourByFour.h" name="Games/FourByFour/FourByFour.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="155,5,373,31"/>
+<area shape="rect" id="Node000002" href="$_four_by_four___board_8h.html" title="Declaration of the 4x4 Game Board logic." alt="" coords="276,153,417,178"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="272,29,335,139,330,139,270,34"/>
+<area shape="rect" id="Node000010" href="$_four_by_four___u_i_8h.html" title="User Interface implementation for the 4x4 game." alt="" coords="154,79,275,105"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="258,29,234,68,229,65,254,33"/>
+<area shape="rect" id="Node000003" href="$_board_game___classes_8h.html" title=" " alt="" coords="79,226,260,252"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="314,180,215,223,212,218,319,178"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="269,300,326,326"/>
+<area shape="poly" id="edge9_Node000002_Node000005" title=" " alt="" coords="344,177,325,227,306,287,302,284,320,225,339,180"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="335,226,385,252"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="350,176,357,212,353,210,347,181"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="410,226,462,252"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="362,176,412,217,406,216,361,181"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,300,59,326"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="147,255,70,295,68,290,145,250"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="192,250,265,292,260,292,190,255"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="83,300,154,326"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="163,251,138,289,134,285,159,253"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="179,300,245,326"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="178,250,200,287,194,286,175,255"/>
+<area shape="poly" id="edge12_Node000010_Node000002" title=" " alt="" coords="237,103,314,144,309,146,237,108"/>
+<area shape="poly" id="edge11_Node000010_Node000003" title=" " alt="" coords="165,107,132,126,116,138,104,154,100,170,106,186,120,202,138,217,132,218,116,206,102,189,95,171,99,152,112,135,129,121,169,103"/>
+<area shape="rect" id="Node000011" href="$_four_by_four___move_8h.html" title="Definition of a move in the 4x4 game variant." alt="" coords="113,153,252,178"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="211,103,197,140,192,137,208,107"/>
+<area shape="poly" id="edge14_Node000011_Node000003" title=" " alt="" coords="182,176,177,212,172,210,179,181"/>
+</map>

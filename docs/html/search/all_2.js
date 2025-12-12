@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['can_5fnot_5fplay_5fsymbol_0',['can_not_play_symbol',['../class_ultimate___board.html#ad28be268bb802f81b33b6a92f08b897e',1,'Ultimate_Board']]],
+  ['cell_5fwidth_1',['cell_width',['../class_u_i.html#a6c79c489ae9aa3a7860fb58e5a14ddfe',1,'UI']]],
+  ['cleanup_2',['cleanup',['../_game_launcher_8h.html#a0bed11bdd8204303db8da34a3a1478b1',1,'GameLauncher.h']]],
+  ['columns_3',['columns',['../class_board.html#afaf8842d9d52ac724e8c2f5642ecafc7',1,'Board']]],
+  ['computer_4',['COMPUTER',['../_board_game___classes_8h.html#abe590f3c9109f404f003d5d7e4f0fccfad19cbc472227d1e3d1d276c2cbc0e513',1,'BoardGame_Classes.h']]],
+  ['connectfour_2eh_5',['ConnectFour.h',['../_connect_four_8h.html',1,'']]],
+  ['connectfour_5fai_2eh_6',['ConnectFour_AI.h',['../_connect_four___a_i_8h.html',1,'']]],
+  ['connectfour_5fboard_7',['ConnectFour_Board',['../class_connect_four___board.html',1,'ConnectFour_Board'],['../class_connect_four___board.html#aea08d86e51f3795c03d77d256e516582',1,'ConnectFour_Board::ConnectFour_Board()']]],
+  ['connectfour_5fboard_2ecpp_8',['ConnectFour_Board.cpp',['../_connect_four___board_8cpp.html',1,'']]],
+  ['connectfour_5fboard_2eh_9',['ConnectFour_Board.h',['../_connect_four___board_8h.html',1,'']]],
+  ['connectfour_5fui_10',['ConnectFour_UI',['../class_connect_four___u_i.html',1,'ConnectFour_UI'],['../class_connect_four___u_i.html#a31bce651887bdeb060aed69a4dcab463',1,'ConnectFour_UI::ConnectFour_UI()']]],
+  ['connectfour_5fui_2ecpp_11',['ConnectFour_UI.cpp',['../_connect_four___u_i_8cpp.html',1,'']]],
+  ['connectfour_5fui_2eh_12',['ConnectFour_UI.h',['../_connect_four___u_i_8h.html',1,'']]],
+  ['count_13',['count',['../class_i_n_f___board.html#a2bf62e718e7a4835e9a16a8cfc4f172d',1,'INF_Board']]],
+  ['count_5fcenter_5fcontrol_14',['count_center_control',['../class_four_by_four___a_i.html#aaeed575bf23ce3a2d32bb6c39882422e',1,'FourByFour_AI']]],
+  ['count_5fconnections_15',['count_connections',['../class_five_by_five___board.html#aae26c9914b0e4ca5a59a3a25f6591a64',1,'FiveByFive_Board']]],
+  ['count_5fline_5fpotential_16',['count_line_potential',['../class_pyramid___a_i.html#ac1cadf44a0a82297ad69bf37e80330d5',1,'Pyramid_AI']]],
+  ['count_5fmobility_17',['count_mobility',['../class_four_by_four___a_i.html#a6c97f95bc3be5eb26d6c2859d153773d',1,'FourByFour_AI']]],
+  ['count_5fsus_18',['count_sus',['../class_s_u_s___board.html#a658c6843e2380e1206cf5b5f9a2096fc',1,'SUS_Board']]],
+  ['count_5fthreats_19',['count_threats',['../class_four_by_four___a_i.html#a9b273f1a3071c911b027ba2cfdd721ee',1,'FourByFour_AI']]],
+  ['create_5fplayer_20',['create_player',['../class_u_i.html#af9f043033208286cd56240a1f060dd7b',1,'UI::create_player()'],['../class_connect_four___u_i.html#afb5c65170de7fc72fe856353c754f783',1,'ConnectFour_UI::create_player()'],['../class_diamond___u_i.html#a9c4e43d9cf1a603c3e487bbfabd13a83',1,'Diamond_UI::create_player()'],['../class_five_by_five___u_i.html#ac24d6acd1955bd5fa36ba6bb28b83ad1',1,'FiveByFive_UI::create_player()'],['../class_four_by_four___u_i.html#ab46596831b003b16525d2d4985385f14',1,'FourByFour_UI::create_player()'],['../class_i_n_f___u_i.html#ae4aa38b529b0ebb3cbccf17ea3c240e2',1,'INF_UI::create_player()'],['../class_memory___u_i.html#a76f32adce63f56fc0644985e7469cd43',1,'Memory_UI::create_player()'],['../class_misere___u_i.html#a82dbeacd5352a48f9ed367a76d4c0f5f',1,'Misere_UI::create_player()'],['../class_num_x_o___u_i.html#a4c17a2c47624cef8fe09c12de3e22954',1,'NumXO_UI::create_player()'],['../class_obstacles___u_i.html#a728b5359cfb9363887095a0a7083c5c3',1,'Obstacles_UI::create_player()'],['../class_pyramid___u_i.html#a6b3dacd34693a3d6e0c67fd98da28013',1,'Pyramid_UI::create_player()'],['../class_s_u_s___u_i.html#a03be65e7b3ef9d336bb5078cd7b604a8',1,'SUS_UI::create_player()'],['../class_ultimate___u_i.html#abe64db750af679a811bdc12d24046428',1,'Ultimate_UI::create_player()'],['../class_word_x_o___u_i.html#a2593932df599097a73265ef213fc732c',1,'WordXO_UI::create_player()'],['../class_x_o___u_i.html#abd2ec8bc2c0ad1e60499c84e45ad6776',1,'XO_UI::create_player()']]],
+  ['current_5fsus_5fcount_21',['current_sus_count',['../class_s_u_s___board.html#a5fd5582c8d6b039a1193bdf7b7856ded',1,'SUS_Board']]]
+];

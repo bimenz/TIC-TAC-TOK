@@ -1,0 +1,19 @@
+<map id="Games/XO/XO_Board.cpp" name="Games/XO/XO_Board.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="165,5,341,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,226,77,252"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="218,33,177,54,132,81,94,113,67,154,55,183,48,212,43,210,50,182,63,151,90,110,129,77,174,49,222,30"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="261,226,328,252"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="257,30,292,212,287,211,253,33"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="334,79,394,105"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="272,29,335,70,330,71,271,34"/>
+<area shape="rect" id="Node000005" href="$_x_o___board_8h.html" title="Declaration of the Standard 3x3 Tic&#45;Tac&#45;Toe." alt="" coords="143,79,235,105"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="244,29,212,69,208,66,241,33"/>
+<area shape="rect" id="Node000006" href="$_board_game___classes_8h.html" title=" " alt="" coords="78,153,258,178"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="187,103,178,139,173,136,184,107"/>
+<area shape="poly" id="edge8_Node000006_Node000002" title=" " alt="" coords="148,180,77,221,74,216,144,178"/>
+<area shape="poly" id="edge9_Node000006_Node000003" title=" " alt="" coords="190,176,262,218,257,219,188,181"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="102,226,156,252"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="164,177,145,214,141,211,159,180"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="180,226,238,252"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="176,176,197,213,192,212,173,181"/>
+</map>

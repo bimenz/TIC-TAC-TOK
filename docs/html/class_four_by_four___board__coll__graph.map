@@ -1,0 +1,7 @@
+<map id="FourByFour_Board" name="FourByFour_Board">
+<area shape="rect" id="Node000001" title="Manages the 4x4 board state and game rules." alt="" coords="5,787,149,1036"/>
+<area shape="rect" id="Node000002" href="$class_board.html" title=" " alt="" coords="11,407,143,738"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,750,80,788,75,787,77,755"/>
+<area shape="rect" id="Node000003" href="$class_board.html" title="Base template for any board used in board games." alt="" coords="11,5,143,336"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="78,348,80,407,75,407,77,353"/>
+</map>

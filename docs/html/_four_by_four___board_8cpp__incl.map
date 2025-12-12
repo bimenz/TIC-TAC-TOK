@@ -1,0 +1,29 @@
+<map id="Games/FourByFour/FourByFour_Board.cpp" name="Games/FourByFour/FourByFour_Board.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="355,5,562,46"/>
+<area shape="rect" id="Node000002" href="$_four_by_four___board_8h.html" title="Declaration of the 4x4 Game Board logic." alt="" coords="263,94,404,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="430,45,367,88,364,83,425,48"/>
+<area shape="rect" id="Node000010" href="$_four_by_four___move_8h.html" title="Definition of a move in the 4x4 game variant." alt="" coords="100,94,239,120"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="384,48,230,92,228,87,388,45"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="428,94,489,120"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="460,44,461,80,456,77,457,49"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="513,94,570,120"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="480,44,520,83,515,83,478,49"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="593,94,652,120"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="500,44,587,87,581,87,499,49"/>
+<area shape="rect" id="Node000003" href="$_board_game___classes_8h.html" title=" " alt="" coords="79,168,260,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="303,121,212,164,210,159,308,119"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="269,241,326,267"/>
+<area shape="poly" id="edge9_Node000002_Node000005" title=" " alt="" coords="333,119,306,228,302,225,328,121"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="335,168,385,193"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="339,118,353,154,348,152,336,122"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="410,168,462,193"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="351,118,409,159,404,159,350,123"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,241,59,267"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="147,196,70,236,68,231,145,191"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="192,191,265,233,260,234,190,196"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="83,241,154,267"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="163,192,138,231,134,227,159,195"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="179,241,245,267"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="178,191,200,228,194,227,175,196"/>
+<area shape="poly" id="edge11_Node000010_Node000003" title=" " alt="" coords="171,118,172,153,167,151,168,122"/>
+</map>

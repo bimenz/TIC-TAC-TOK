@@ -1,0 +1,23 @@
+<map id="Games/Misere/Misere_UI.h" name="Games/Misere/Misere_UI.h">
+<area shape="rect" id="Node000001" title="User Interface for Misere Tic&#45;Tac&#45;Toe." alt="" coords="33,5,215,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,374,59,399"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,34,89,56,63,86,43,124,37,144,35,164,35,240,35,358,29,358,29,240,29,164,32,142,38,121,59,83,85,52,111,29"/>
+<area shape="rect" id="Node000003" href="$_board_game___classes_8h.html" title=" " alt="" coords="78,300,258,326"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="120,29,111,70,100,126,97,189,101,221,110,251,123,271,140,290,135,290,119,274,106,253,96,222,92,189,94,125,105,69,119,34"/>
+<area shape="rect" id="Node000007" href="$_misere___a_i_8h.html" title="AI Implementation for Misere Tic&#45;Tac&#45;Toe." alt="" coords="120,79,211,105"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="131,29,153,65,148,66,131,34"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="146,329,70,368,67,364,144,324"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="83,374,141,399"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="161,325,133,363,129,359,156,327"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="164,374,236,399"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="175,324,191,360,186,359,172,328"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="260,374,326,399"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="190,324,262,365,256,366,189,329"/>
+<area shape="rect" id="Node000008" href="$_misere_8h.html" title=" " alt="" coords="135,153,206,178"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="160,102,162,138,157,137,159,107"/>
+<area shape="poly" id="edge11_Node000008_Node000001" title=" " alt="" coords="185,150,201,136,216,118,224,99,220,80,200,57,176,40,175,35,204,53,225,78,229,100,220,121,205,139,189,154"/>
+<area shape="poly" id="edge12_Node000008_Node000007" title=" " alt="" coords="174,152,175,122,177,117,179,153"/>
+<area shape="rect" id="Node000009" href="$_misere___board_8h.html" title="Declaration of the Misere Tic&#45;Tac&#45;Toe Board." alt="" coords="120,226,232,252"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="173,176,177,212,171,210,171,181"/>
+<area shape="poly" id="edge10_Node000009_Node000003" title=" " alt="" coords="176,250,173,286,169,283,173,254"/>
+</map>

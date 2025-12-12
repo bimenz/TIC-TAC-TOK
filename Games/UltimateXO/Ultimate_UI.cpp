@@ -1,11 +1,28 @@
 #include <iostream>
 #include <iomanip>
-#include <cctype> // for toupper()
+#include <cctype>
 #include "Ultimate_UI.h"
 #include "../../Display.h"
 
 using namespace std;
 
+/**
+ * @class Ultimate_UI
+ * @brief User interface for the Ultimate Tic-Tac-Toe meta-game variant.
+ *
+ * Ultimate_UI handles all user input and output for the Ultimate game.
+ * It displays a 9x9 board with colored regions representing nine 3x3 sub-boards,
+ * manages both human and computer player moves, and enforces region-locking rules.
+ *
+ * @see Ultimate_Board for the game logic
+ * @see UI for the base class
+ */
+
+/**
+ * @brief Constructor for Ultimate_UI.
+ *
+ * Initializes the UI with the game title and nine board colors for visual distinction.
+ */
 Ultimate_UI::Ultimate_UI() : UI<char>("Welcome to Ultimate Tic Tac Toe", 3) {}
 
 // string Ultimate_UI::get_cell_color(int row, int col) const
@@ -101,6 +118,17 @@ Ultimate_UI::Ultimate_UI() : UI<char>("Welcome to Ultimate Tic Tac Toe", 3) {}
 //     cout << reset_color << "\n";
 // }
 
+/**
+ * @brief Creates a player of the specified type.
+ *
+ * Factory method that creates either a human or computer player.
+ *
+ * @param name Reference to a string containing the player's name.
+ * @param symbol The character symbol ('X' or 'O').
+ * @param type The type of player (HUMAN or COMPUTER).
+ *
+ * @return Pointer to the newly created Player<char> object.
+ */
 Player<char> *Ultimate_UI::create_player(string &name, char symbol, PlayerType type)
 {
     // Create player based on type
@@ -110,6 +138,21 @@ Player<char> *Ultimate_UI::create_player(string &name, char symbol, PlayerType t
     return new Player<char>(name, symbol, type);
 }
 
+/**
+ * @brief Retrieves the next move from a player.
+ *
+ * Gets the player's next move based on the player type:
+ * - For HUMAN players: prompts for input of x and y coordinates (0-8)
+ * - For COMPUTER players: generates random coordinates within playable region
+ *
+ * @param player Pointer to the current Player<char> whose turn it is.
+ *
+ * @return Pointer to a Move<char> representing the player's move.
+ *         The move contains coordinates and the player's symbol (X or O).
+ *
+ * @see Move for the move class
+ * @note Actual region-locking validation occurs in Ultimate_Board::update_board()
+ */
 Move<char> *Ultimate_UI::get_move(Player<char> *player)
 {
     int x, y;

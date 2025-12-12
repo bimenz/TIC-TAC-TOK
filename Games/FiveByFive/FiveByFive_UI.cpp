@@ -5,8 +5,20 @@
 #include "../../Display.h"
 using namespace std;
 
-FiveByFive_UI::FiveByFive_UI() : UI<char>("Welcome to FiveByFive TIC TAK TOE", 3) {}
+FiveByFive_UI::FiveByFive_UI() : UI<char>("Welcome to 5x5 Tic-Tac-Toe", 3) {}
 
+/**
+ * The function creates a player object based on the provided name, symbol, and player type.
+ *
+ * @param name The `name` parameter is a reference to a string that represents the name of the player
+ * being created.
+ * @param symbol The `symbol` parameter represents the character symbol that will be used to represent
+ * the player in the game. It could be any character such as 'X', 'O', '*', etc.
+ * @param type The `type` parameter is of type `PlayerType`, which is an enum class representing the
+ * type of player - either `HUMAN` or `COMPUTER`.
+ *
+ * @return A pointer to a `Player<char>` object is being returned.
+ */
 Player<char> *FiveByFive_UI::create_player(string &name, char symbol, PlayerType type)
 {
     // Create player based on type
@@ -16,6 +28,16 @@ Player<char> *FiveByFive_UI::create_player(string &name, char symbol, PlayerType
     return new Player<char>(name, symbol, type);
 }
 
+/**
+ * The function `get_move` in the `FiveByFive_UI` class prompts a human player to enter their move
+ * coordinates or generates random coordinates for a computer player and returns a `Move` object.
+ *
+ * @param player The `player` parameter is an object of type `Player<char>`. It represents a player in
+ * a game, where `<char>` indicates the type of symbol the player is using (e.g., 'X' or 'O'). The
+ * `Player` class likely contains information about the player, such
+ *
+ * @return A pointer to a `Move<char>` object is being returned.
+ */
 Move<char> *FiveByFive_UI::get_move(Player<char> *player)
 {
     int x, y;

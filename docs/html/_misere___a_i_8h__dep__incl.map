@@ -1,0 +1,18 @@
+<map id="Games/Misere/Misere_AI.h" name="Games/Misere/Misere_AI.h">
+<area shape="rect" id="Node000001" title="AI Implementation for Misere Tic&#45;Tac&#45;Toe." alt="" coords="119,5,300,31"/>
+<area shape="rect" id="Node000002" href="$_misere_8h.html" title=" " alt="" coords="5,175,166,201"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,41,135,58,113,81,99,105,89,131,83,175,77,174,84,129,94,102,109,77,132,54,162,36"/>
+<area shape="rect" id="Node000005" href="$_misere___a_i_8cpp.html" title=" " alt="" coords="135,79,284,120"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="210,44,212,79,207,78,209,49"/>
+<area shape="rect" id="Node000006" href="$_misere___u_i_8cpp.html" title=" " alt="" coords="388,168,538,208"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="314,25,372,32,428,43,474,57,491,67,504,77,512,100,508,125,497,149,482,169,479,165,492,146,503,123,507,101,499,81,488,71,472,62,426,48,371,37,316,30"/>
+<area shape="rect" id="Node000007" href="$_misere___u_i_8h.html" title="User Interface for Misere Tic&#45;Tac&#45;Toe." alt="" coords="308,86,490,112"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="253,35,372,85,368,87,253,40"/>
+<area shape="poly" id="edge4_Node000002_Node000001" title=" " alt="" coords="97,159,111,119,133,77,162,49,195,29,192,34,166,53,137,81,115,121,102,161"/>
+<area shape="rect" id="Node000003" href="$_game_launcher_8h.html" title=" " alt="" coords="26,256,145,282"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="87,214,88,256,83,255,84,219"/>
+<area shape="rect" id="Node000004" href="$_game_menu_8cpp.html" title=" " alt="" coords="29,330,142,356"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="87,296,88,330,83,329,84,299"/>
+<area shape="poly" id="edge8_Node000007_Node000002" title=" " alt="" coords="339,119,131,177,129,172,341,114"/>
+<area shape="poly" id="edge9_Node000007_Node000006" title=" " alt="" coords="418,122,451,168,446,167,416,127"/>
+</map>

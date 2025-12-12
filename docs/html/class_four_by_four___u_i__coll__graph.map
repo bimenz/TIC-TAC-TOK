@@ -1,0 +1,13 @@
+<map id="FourByFour_UI" name="FourByFour_UI">
+<area shape="rect" id="Node000001" title="UI Handler for 4x4 Game." alt="" coords="115,1129,244,1256"/>
+<area shape="rect" id="Node000002" href="$class_u_i.html" title=" " alt="" coords="5,819,174,1048"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,1060,160,1129,155,1129,133,1065"/>
+<area shape="rect" id="Node000003" href="$class_u_i.html" title="Base class for handling user interface and input/output." alt="" coords="5,448,174,697"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="90,709,92,819,87,819,89,715"/>
+<area shape="rect" id="Node000004" href="$class_four_by_four___board.html" title="Manages the 4x4 board state and game rules." alt="" coords="198,809,342,1058"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="228,1056,209,1114,205,1112,225,1060"/>
+<area shape="rect" id="Node000005" href="$class_board.html" title=" " alt="" coords="204,407,336,738"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="271,750,272,809,267,808,269,755"/>
+<area shape="rect" id="Node000006" href="$class_board.html" title="Base template for any board used in board games." alt="" coords="204,5,336,336"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="270,348,272,408,267,407,269,353"/>
+</map>

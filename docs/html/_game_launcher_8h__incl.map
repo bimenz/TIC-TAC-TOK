@@ -1,0 +1,105 @@
+<map id="GameLauncher.h" name="GameLauncher.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="2237,5,2356,31"/>
+<area shape="rect" id="Node000002" href="$_x_o_8h.html" title=" " alt="" coords="146,86,266,112"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="2234,20,1949,25,1493,33,945,51,659,64,380,82,282,91,281,86,379,76,659,59,944,46,1493,28,1949,19,2239,19"/>
+<area shape="rect" id="Node000011" href="$_i_n_f_8h.html" title=" " alt="" coords="391,86,552,112"/>
+<area shape="poly" id="edge5_Node000001_Node000011" title=" " alt="" coords="2234,21,1621,42,1177,59,720,82,567,92,567,87,719,76,1176,54,1621,37,2239,21"/>
+<area shape="rect" id="Node000015" href="$_misere_8h.html" title=" " alt="" coords="731,86,892,112"/>
+<area shape="poly" id="edge8_Node000001_Node000015" title=" " alt="" coords="2234,20,2024,26,1704,35,1326,52,940,82,900,86,899,81,939,76,1326,47,1704,29,2024,21,2239,20"/>
+<area shape="rect" id="Node000019" href="$_pyramid_8h.html" title=" " alt="" coords="952,86,1149,112"/>
+<area shape="poly" id="edge14_Node000001_Node000019" title=" " alt="" coords="2234,25,1165,93,1164,88,2239,22"/>
+<area shape="rect" id="Node000025" href="$_connect_four_8h.html" title=" " alt="" coords="1376,79,1572,120"/>
+<area shape="poly" id="edge19_Node000001_Node000025" title=" " alt="" coords="2234,26,1588,90,1587,85,2240,25"/>
+<area shape="rect" id="Node000029" href="$_num_x_o_8h.html" title=" " alt="" coords="1806,86,1982,112"/>
+<area shape="poly" id="edge23_Node000001_Node000029" title=" " alt="" coords="2239,31,1972,86,1971,80,2234,32"/>
+<area shape="rect" id="Node000034" href="$_s_u_s_8h.html" title=" " alt="" coords="2128,86,2266,112"/>
+<area shape="poly" id="edge27_Node000001_Node000034" title=" " alt="" coords="2284,30,2225,79,2223,74,2279,32"/>
+<area shape="rect" id="Node000039" href="$_four_by_four_8h.html" title=" " alt="" coords="2290,86,2507,112"/>
+<area shape="poly" id="edge31_Node000001_Node000039" title=" " alt="" coords="2313,29,2373,77,2368,76,2311,34"/>
+<area shape="rect" id="Node000043" href="$_word_x_o_8h.html" title=" " alt="" coords="2601,86,2782,112"/>
+<area shape="poly" id="edge35_Node000001_Node000043" title=" " alt="" coords="2357,29,2618,83,2613,83,2357,34"/>
+<area shape="rect" id="Node000047" href="$_ultimate_8h.html" title=" " alt="" coords="2989,86,3188,112"/>
+<area shape="poly" id="edge39_Node000001_Node000047" title=" " alt="" coords="2357,23,2976,86,2971,87,2357,28"/>
+<area shape="rect" id="Node000051" href="$_diamond_8h.html" title=" " alt="" coords="3326,86,3513,112"/>
+<area shape="poly" id="edge43_Node000001_Node000051" title=" " alt="" coords="2357,20,2715,42,3201,76,3313,88,3308,88,3201,82,2714,48,2357,26"/>
+<area shape="rect" id="Node000054" href="$_memory_8h.html" title=" " alt="" coords="3655,86,3829,112"/>
+<area shape="poly" id="edge46_Node000001_Node000054" title=" " alt="" coords="2357,19,2840,39,3178,55,3525,76,3642,88,3637,88,3525,82,3178,61,2840,44,2357,24"/>
+<area shape="rect" id="Node000058" href="$_five_by_five_8h.html" title=" " alt="" coords="3946,86,4160,112"/>
+<area shape="poly" id="edge50_Node000001_Node000058" title=" " alt="" coords="2357,18,2960,35,3395,52,3841,76,3933,86,3927,86,3841,82,3394,58,2960,40,2357,23"/>
+<area shape="rect" id="Node000062" href="$_obstacles_8h.html" title=" " alt="" coords="4185,86,4385,112"/>
+<area shape="poly" id="edge53_Node000001_Node000062" title=" " alt="" coords="2357,18,3232,35,3774,52,4001,64,4172,76,4209,84,4204,83,4171,82,4000,69,3773,58,3232,40,2357,23"/>
+<area shape="rect" id="Node000003" href="$_x_o___board_8h.html" title="Declaration of the Standard 3x3 Tic&#45;Tac&#45;Toe." alt="" coords="5,168,98,193"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="181,115,90,163,87,158,184,110"/>
+<area shape="rect" id="Node000009" href="$_x_o___u_i_8h.html" title="User Interface for Standard Tic&#45;Tac&#45;Toe." alt="" coords="122,168,194,193"/>
+<area shape="poly" id="edge3_Node000002_Node000009" title=" " alt="" coords="201,111,175,156,171,153,197,114"/>
+<area shape="rect" id="Node000010" href="$_x_o___a_i_8h.html" title=" " alt="" coords="218,168,290,193"/>
+<area shape="poly" id="edge4_Node000002_Node000010" title=" " alt="" coords="214,110,242,155,236,154,212,115"/>
+<area shape="rect" id="Node000012" href="$_i_n_f___board_8h.html" title="Declaration of the Infinite Tic&#45;Tac&#45;Toe Board." alt="" coords="314,168,410,193"/>
+<area shape="poly" id="edge6_Node000011_Node000012" title=" " alt="" coords="457,112,393,161,390,156,452,114"/>
+<area shape="rect" id="Node000014" href="$_i_n_f___u_i_8h.html" title="User Interface for Infinite Tic&#45;Tac&#45;Toe." alt="" coords="434,168,509,193"/>
+<area shape="poly" id="edge7_Node000011_Node000014" title=" " alt="" coords="473,111,474,153,469,150,470,115"/>
+<area shape="rect" id="Node000016" href="$_misere___board_8h.html" title="Declaration of the Misere Tic&#45;Tac&#45;Toe Board." alt="" coords="533,168,645,193"/>
+<area shape="poly" id="edge9_Node000015_Node000016" title=" " alt="" coords="780,112,638,165,637,160,775,113"/>
+<area shape="rect" id="Node000017" href="$_misere___u_i_8h.html" title="User Interface for Misere Tic&#45;Tac&#45;Toe." alt="" coords="669,168,762,193"/>
+<area shape="poly" id="edge10_Node000015_Node000017" title=" " alt="" coords="799,112,743,160,741,155,794,114"/>
+<area shape="rect" id="Node000018" href="$_misere___a_i_8h.html" title="AI Implementation for Misere Tic&#45;Tac&#45;Toe." alt="" coords="766,241,857,267"/>
+<area shape="poly" id="edge13_Node000015_Node000018" title=" " alt="" coords="808,111,805,166,807,227,802,224,800,166,804,114"/>
+<area shape="poly" id="edge11_Node000017_Node000018" title=" " alt="" coords="733,191,786,233,781,232,731,196"/>
+<area shape="poly" id="edge12_Node000018_Node000015" title=" " alt="" coords="815,239,818,188,817,129,820,125,823,188,819,243"/>
+<area shape="rect" id="Node000020" href="$_pyramid___board_8h.html" title="Declaration of the Pyramid Tic&#45;Tac&#45;Toe Board." alt="" coords="955,241,1076,267"/>
+<area shape="poly" id="edge15_Node000019_Node000020" title=" " alt="" coords="987,112,938,135,918,150,902,169,897,179,897,188,909,206,931,221,960,236,955,235,928,225,905,209,892,190,892,178,897,166,914,146,936,131,981,113"/>
+<area shape="rect" id="Node000023" href="$_pyramid___u_i_8h.html" title="User Interface for Pyramid Tic&#45;Tac&#45;Toe." alt="" coords="912,168,1013,193"/>
+<area shape="poly" id="edge16_Node000019_Node000023" title=" " alt="" coords="1039,112,988,159,986,155,1034,114"/>
+<area shape="rect" id="Node000024" href="$_pyramid___a_i_8h.html" title="AI Implementation for Pyramid Tic&#45;Tac&#45;Toe." alt="" coords="1037,168,1138,193"/>
+<area shape="poly" id="edge17_Node000019_Node000024" title=" " alt="" coords="1057,110,1078,155,1073,152,1054,115"/>
+<area shape="poly" id="edge18_Node000024_Node000020" title=" " alt="" coords="1078,193,1040,233,1037,228,1073,195"/>
+<area shape="rect" id="Node000026" href="$_connect_four___board_8h.html" title="Declaration of the Connect Four game logic." alt="" coords="1161,168,1310,193"/>
+<area shape="poly" id="edge20_Node000025_Node000026" title=" " alt="" coords="1417,120,1287,165,1286,160,1412,121"/>
+<area shape="rect" id="Node000027" href="$_connect_four___u_i_8h.html" title="User Interface implementation for Connect Four." alt="" coords="1334,168,1462,193"/>
+<area shape="poly" id="edge21_Node000025_Node000027" title=" " alt="" coords="1458,119,1422,159,1419,154,1453,121"/>
+<area shape="rect" id="Node000028" href="$_connect_four___a_i_8h.html" title=" " alt="" coords="1486,168,1614,193"/>
+<area shape="poly" id="edge22_Node000025_Node000028" title=" " alt="" coords="1494,118,1530,157,1525,155,1492,123"/>
+<area shape="rect" id="Node000030" href="$_num_x_o___board_8h.html" title="Declaration of the Numerical Tic&#45;Tac&#45;Toe Board." alt="" coords="1638,168,1758,193"/>
+<area shape="poly" id="edge24_Node000029_Node000030" title=" " alt="" coords="1867,112,1743,164,1741,159,1861,113"/>
+<area shape="rect" id="Node000032" href="$_num_x_o___u_i_8h.html" title="User Interface for Numerical Tic&#45;Tac&#45;Toe." alt="" coords="1783,168,1883,193"/>
+<area shape="poly" id="edge25_Node000029_Node000032" title=" " alt="" coords="1887,111,1853,158,1850,153,1882,114"/>
+<area shape="rect" id="Node000033" href="$_num_x_o___a_i_8h.html" title=" " alt="" coords="1907,168,2006,193"/>
+<area shape="poly" id="edge26_Node000029_Node000033" title=" " alt="" coords="1905,110,1940,156,1935,154,1903,115"/>
+<area shape="rect" id="Node000035" href="$_s_u_s___board_8h.html" title=" " alt="" coords="2030,168,2132,193"/>
+<area shape="poly" id="edge28_Node000034_Node000035" title=" " alt="" coords="2182,112,2112,161,2110,156,2177,113"/>
+<area shape="rect" id="Node000037" href="$_s_u_s___u_i_8h.html" title=" " alt="" coords="2156,168,2238,193"/>
+<area shape="poly" id="edge29_Node000034_Node000037" title=" " alt="" coords="2199,111,2199,154,2195,150,2195,115"/>
+<area shape="rect" id="Node000038" href="$_s_u_s___a_i_8h.html" title=" " alt="" coords="2262,168,2342,193"/>
+<area shape="poly" id="edge30_Node000034_Node000038" title=" " alt="" coords="2214,110,2277,159,2272,158,2212,115"/>
+<area shape="rect" id="Node000040" href="$_four_by_four___board_8h.html" title="Declaration of the 4x4 Game Board logic." alt="" coords="2358,241,2500,267"/>
+<area shape="poly" id="edge32_Node000039_Node000040" title=" " alt="" coords="2400,111,2402,149,2409,193,2419,228,2415,225,2404,194,2397,149,2396,115"/>
+<area shape="rect" id="Node000041" href="$_four_by_four___u_i_8h.html" title="User Interface implementation for the 4x4 game." alt="" coords="2418,168,2539,193"/>
+<area shape="poly" id="edge33_Node000039_Node000041" title=" " alt="" coords="2411,110,2458,158,2453,156,2409,115"/>
+<area shape="poly" id="edge34_Node000041_Node000040" title=" " alt="" coords="2472,192,2447,231,2444,226,2468,195"/>
+<area shape="rect" id="Node000044" href="$_word_x_o___board_8h.html" title="Declaration of the Word Tic&#45;Tac&#45;Toe Board." alt="" coords="2562,168,2685,193"/>
+<area shape="poly" id="edge36_Node000043_Node000044" title=" " alt="" coords="2684,111,2645,158,2643,153,2679,114"/>
+<area shape="rect" id="Node000045" href="$_word_x_o___u_i_8h.html" title="User Interface for Word Tic&#45;Tac&#45;Toe." alt="" coords="2708,168,2811,193"/>
+<area shape="poly" id="edge37_Node000043_Node000045" title=" " alt="" coords="2703,110,2742,157,2737,155,2701,115"/>
+<area shape="rect" id="Node000046" href="$_word_x_o___a_i_8h.html" title=" " alt="" coords="2834,168,2936,193"/>
+<area shape="poly" id="edge38_Node000043_Node000046" title=" " alt="" coords="2722,110,2844,162,2838,161,2721,115"/>
+<area shape="rect" id="Node000048" href="$_ultimate___board_8h.html" title="Declaration of the Ultimate (9x9) Tic&#45;Tac&#45;Toe Board." alt="" coords="2960,168,3082,193"/>
+<area shape="poly" id="edge40_Node000047_Node000048" title=" " alt="" coords="3081,111,3042,158,3040,153,3076,114"/>
+<area shape="rect" id="Node000049" href="$_ultimate___u_i_8h.html" title="User Interface for Ultimate Tic&#45;Tac&#45;Toe." alt="" coords="3106,168,3208,193"/>
+<area shape="poly" id="edge41_Node000047_Node000049" title=" " alt="" coords="3100,110,3139,157,3134,155,3098,115"/>
+<area shape="rect" id="Node000050" href="$_ultimate___a_i_8h.html" title=" " alt="" coords="3232,168,3333,193"/>
+<area shape="poly" id="edge42_Node000047_Node000050" title=" " alt="" coords="3119,110,3241,162,3236,161,3118,115"/>
+<area shape="rect" id="Node000052" href="$_diamond___board_8h.html" title="Declaration of the Diamond Tic&#45;Tac&#45;Toe game board." alt="" coords="3357,168,3482,193"/>
+<area shape="poly" id="edge44_Node000051_Node000052" title=" " alt="" coords="3421,111,3421,154,3418,150,3418,114"/>
+<area shape="rect" id="Node000053" href="$_diamond___u_i_8h.html" title="User Interface implementation for the Diamond game." alt="" coords="3507,168,3612,193"/>
+<area shape="poly" id="edge45_Node000051_Node000053" title=" " alt="" coords="3441,110,3527,160,3522,159,3440,115"/>
+<area shape="rect" id="Node000055" href="$_memory___board_8h.html" title="Declaration of the Memory (Match&#45;Match) game board." alt="" coords="3637,168,3757,193"/>
+<area shape="poly" id="edge47_Node000054_Node000055" title=" " alt="" coords="3738,111,3713,156,3710,152,3733,114"/>
+<area shape="rect" id="Node000056" href="$_memory___u_i_8h.html" title="User Interface for the Memory Game." alt="" coords="3781,168,3882,193"/>
+<area shape="poly" id="edge48_Node000054_Node000056" title=" " alt="" coords="3757,110,3809,158,3804,156,3755,115"/>
+<area shape="rect" id="Node000057" href="$_memory___a_i_8h.html" title=" " alt="" coords="3906,168,4005,193"/>
+<area shape="poly" id="edge49_Node000054_Node000057" title=" " alt="" coords="3775,110,3911,162,3906,161,3775,115"/>
+<area shape="rect" id="Node000059" href="$_five_by_five___board_8h.html" title="5x5 Tic&#45;Tac&#45;Toe board declarations with connection counting" alt="" coords="4030,168,4169,193"/>
+<area shape="poly" id="edge51_Node000058_Node000059" title=" " alt="" coords="4061,110,4087,155,4082,153,4059,115"/>
+<area shape="rect" id="Node000060" href="$_five_by_five___u_i_8h.html" title="User Interface for the 5x5 Tic&#45;Tac&#45;Toe game." alt="" coords="4193,168,4312,193"/>
+<area shape="poly" id="edge52_Node000058_Node000060" title=" " alt="" coords="4084,110,4211,162,4205,161,4083,115"/>
+</map>

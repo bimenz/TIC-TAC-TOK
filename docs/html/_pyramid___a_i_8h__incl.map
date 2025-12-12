@@ -1,0 +1,23 @@
+<map id="Games/PyramidXO/Pyramid_AI.h" name="Games/PyramidXO/Pyramid_AI.h">
+<area shape="rect" id="Node000001" title="AI Implementation for Pyramid Tic&#45;Tac&#45;Toe." alt="" coords="253,5,470,31"/>
+<area shape="rect" id="Node000002" href="$_pyramid___board_8h.html" title="Declaration of the Pyramid Tic&#45;Tac&#45;Toe Board." alt="" coords="251,79,373,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="355,29,331,68,327,64,351,33"/>
+<area shape="rect" id="Node000003" href="$_board_game___classes_8h.html" title=" " alt="" coords="54,153,234,178"/>
+<area shape="poly" id="edge10_Node000001_Node000003" title=" " alt="" coords="329,33,288,54,241,81,202,112,168,143,165,139,198,108,239,77,286,50,333,30"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="269,226,326,252"/>
+<area shape="poly" id="edge11_Node000001_Node000005" title=" " alt="" coords="378,29,410,57,442,94,454,115,460,137,460,159,452,180,429,203,401,220,370,230,341,236,341,231,369,225,398,215,426,199,447,177,455,158,455,138,449,117,437,97,406,60,377,34"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="384,153,437,178"/>
+<area shape="poly" id="edge12_Node000001_Node000009" title=" " alt="" coords="368,29,388,78,406,139,401,137,383,80,365,34"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="281,107,188,149,186,144,286,104"/>
+<area shape="poly" id="edge9_Node000002_Node000005" title=" " alt="" coords="310,103,300,153,298,212,293,210,295,152,306,107"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="310,153,360,178"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="317,103,329,139,324,137,314,107"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="329,103,385,144,379,143,328,108"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,226,59,252"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="127,181,65,220,62,215,123,177"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="171,176,260,219,255,220,169,181"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="83,226,154,252"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="142,177,130,213,126,210,138,180"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="179,226,245,252"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="156,176,193,215,188,215,154,181"/>
+</map>
