@@ -1,6 +1,6 @@
-
 #include <iostream>
 #include "WordXO_UI.h"
+#include "../../Display.h"
 
 using namespace std;
 
@@ -56,4 +56,9 @@ Move<char> *WordXO_UI::get_move(Player<char> *player)
     letter = 'A' + (rand() % 26);
   }
   return new Move<char>(x, y, letter);
+}
+
+void WordXO_UI::display_board_matrix(const vector<vector<char>> &matrix) const
+{
+  Display::display_word(matrix, ' ');
 }

@@ -657,12 +657,86 @@ void Display::display_memory(
     cout << "\n";
 }
 
-// void Display::display_word(
-//     const vector<vector<char>> &board,
-//     char blank_symbol)
-// {
-//     ensure_console_initialized();
-// }
+void Display::display_word(
+    const vector<vector<char>> &board,
+    char blank_symbol)
+{
+    ensure_console_initialized();
+
+    if (board.empty() || board[0].empty())
+        return;
+
+    int rows = board.size();
+    int cols = board[0].size();
+
+    cout << "\n";
+
+    // Print column numbers
+    cout << "   ";
+    for (int j = 0; j < cols; j++)
+    {
+        cout << "  " << YELLOW_TEXT << j << RESET << " ";
+    }
+    cout << "\n";
+
+    // Top border
+    cout << "   " << CYAN_TEXT << TOP_LEFT;
+    for (int j = 0; j < cols; j++)
+    {
+        cout << HORIZONTAL << HORIZONTAL << HORIZONTAL;
+        if (j < cols - 1)
+            cout << T_DOWN;
+    }
+    cout << TOP_RIGHT << RESET << "\n";
+
+    // Print rows
+    for (int i = 0; i < rows; i++)
+    {
+        cout << " " << YELLOW_TEXT << i << RESET << " " << CYAN_TEXT << VERTICAL << RESET;
+
+        for (int j = 0; j < cols; j++)
+        {
+            char cell = board[i][j];
+
+            if (cell != blank_symbol)
+            {
+                cout << RED_TEXT << " " << cell << " " << RESET;
+            }
+            else
+            {
+                cout << "   ";
+            }
+
+            cout << CYAN_TEXT << VERTICAL << RESET;
+        }
+        cout << "\n";
+
+        // Row separator or bottom border
+        if (i < rows - 1)
+        {
+            cout << "   " << CYAN_TEXT << T_RIGHT;
+            for (int j = 0; j < cols; j++)
+            {
+                cout << HORIZONTAL << HORIZONTAL << HORIZONTAL;
+                if (j < cols - 1)
+                    cout << CROSS;
+            }
+            cout << T_LEFT << RESET << "\n";
+        }
+        else
+        {
+            cout << "   " << CYAN_TEXT << BOTTOM_LEFT;
+            for (int j = 0; j < cols; j++)
+            {
+                cout << HORIZONTAL << HORIZONTAL << HORIZONTAL;
+                if (j < cols - 1)
+                    cout << T_UP;
+            }
+            cout << BOTTOM_RIGHT << RESET << "\n";
+        }
+    }
+    cout << "\n";
+}
 
 void Display::display_board(
     const vector<vector<char>> &board,
