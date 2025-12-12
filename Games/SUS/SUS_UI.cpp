@@ -86,24 +86,13 @@ Move<char> *SUS_UI::get_move(Player<char> *player)
     }
     else if (player->get_type() == PlayerType::COMPUTER)
     {
-        SUS::SUS_AI AI;
-        SUS_Board *board = dynamic_cast<SUS_Board *>(player->get_board_ptr());
-
-        char opponent_symbol = (player->get_symbol() == 'X') ? 'O' : 'X';
-        Player<char> opponent("Opponent", opponent_symbol, PlayerType::HUMAN);
-
-        AI_move<char> best_move = AI.get_best_move(board, player, &opponent);
-
-        if (best_move.move != nullptr)
-        {
-            x = best_move.move->get_x();
-            y = best_move.move->get_y();
-            delete best_move.move;
-        }
+        x = rand() % player->get_board_ptr()->get_rows();
+        y = rand() % player->get_board_ptr()->get_columns();
     }
     return new Move<char>(x, y, player->get_symbol());
 }
 
-void SUS_UI::display_board_matrix(const vector<vector<char>>& matrix) const {
+void SUS_UI::display_board_matrix(const vector<vector<char>> &matrix) const
+{
     Display::display_board(matrix, BoardShape::RECTANGLE, 'S', 'U', ' ');
 }
