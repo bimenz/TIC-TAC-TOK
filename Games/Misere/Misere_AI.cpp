@@ -19,7 +19,7 @@ int Misere_AI::minimax(Misere_Board *board, Player<char> *current_player, Player
   {
     for (int y = 0; y < board->get_columns(); ++y)
     {
-      if (board->get_cell(x, y) == '.')
+      if (board->get_cell(x, y) == ' ')
       {
         Move<char> current_move(x, y, current_player->get_symbol());
         board->update_board(&current_move);
@@ -53,7 +53,7 @@ AI_move<char> Misere_AI::get_best_move(Misere_Board *board, Player<char> *ai_pla
   {
     for (int y = 0; y < board->get_columns(); ++y)
     {
-      if (board->get_cell(x, y) == '.')
+      if (board->get_cell(x, y) == ' ')
       {
         // Perform move
         Move<char> current_move(x, y, ai_player->get_symbol());

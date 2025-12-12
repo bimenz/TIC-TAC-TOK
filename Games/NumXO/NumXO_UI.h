@@ -19,4 +19,6 @@ class NumXO_UI : public UI<int>
   Move<int> *get_move(Player<int> *player) override;
 
   static void print_available_nums(si s);
+
+  virtual void display_board_matrix(const vector<vector<int>>& matrix) const;
 };

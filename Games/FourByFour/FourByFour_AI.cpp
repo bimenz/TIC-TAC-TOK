@@ -24,7 +24,7 @@ std::vector<FourByFour_Move> FourByFour_AI::generate_moves(
                 int nx = x + DX[d];
                 int ny = y + DY[d];
 
-                if (in_bounds(nx, ny) && grid[nx][ny] == '.') {
+                if (in_bounds(nx, ny) && grid[nx][ny] == ' ') {
                     moves.emplace_back(x, y, nx, ny, symbol);
                 }
             }
@@ -65,7 +65,7 @@ int FourByFour_AI::count_threats(const FourByFour_Board& board, char symbol) {
             for (int k = 0; k < 3; ++k) {
                 char c = grid[row][col + k];
                 if (c == symbol) ++sym_count;
-                else if (c == '.') ++empty_count;
+                else if (c == ' ') ++empty_count;
             }
 
             // Two of ours + one empty = threat
@@ -82,7 +82,7 @@ int FourByFour_AI::count_threats(const FourByFour_Board& board, char symbol) {
             for (int k = 0; k < 3; ++k) {
                 char c = grid[row + k][col];
                 if (c == symbol) ++sym_count;
-                else if (c == '.') ++empty_count;
+                else if (c == ' ') ++empty_count;
             }
 
             if (sym_count == 2 && empty_count == 1) ++threats;
@@ -98,7 +98,7 @@ int FourByFour_AI::count_threats(const FourByFour_Board& board, char symbol) {
             for (int k = 0; k < 3; ++k) {
                 char c = grid[row + k][col + k];
                 if (c == symbol) ++sym_count;
-                else if (c == '.') ++empty_count;
+                else if (c == ' ') ++empty_count;
             }
 
             if (sym_count == 2 && empty_count == 1) ++threats;
@@ -114,7 +114,7 @@ int FourByFour_AI::count_threats(const FourByFour_Board& board, char symbol) {
             for (int k = 0; k < 3; ++k) {
                 char c = grid[row + k][col - k];
                 if (c == symbol) ++sym_count;
-                else if (c == '.') ++empty_count;
+                else if (c == ' ') ++empty_count;
             }
 
             if (sym_count == 2 && empty_count == 1) ++threats;
