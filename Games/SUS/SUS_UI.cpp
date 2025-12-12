@@ -2,6 +2,7 @@
 #include <iomanip>
 #include <cctype>
 #include "SUS_UI.h"
+#include "SUS_AI.h"
 
 using namespace std;
 
@@ -85,8 +86,20 @@ Move<char> *SUS_UI::get_move(Player<char> *player)
     }
     else if (player->get_type() == PlayerType::COMPUTER)
     {
-        x = rand() % player->get_board_ptr()->get_rows();
-        y = rand() % player->get_board_ptr()->get_columns();
+        SUS::SUS_AI AI;
+        SUS_Board *board = dynamic_cast<SUS_Board *>(player->get_board_ptr());
+
+        char opponent_symbol = (player->get_symbol() == 'X') ? 'O' : 'X';
+        Player<char> opponent("Opponent", opponent_symbol, PlayerType::HUMAN);
+
+        AI_move<char> best_move = AI.get_best_move(board, player, &opponent);
+
+        if (best_move.move != nullptr)
+        {
+            x = best_move.move->get_x();
+            y = best_move.move->get_y();
+            delete best_move.move;
+        }
     }
     return new Move<char>(x, y, player->get_symbol());
 }

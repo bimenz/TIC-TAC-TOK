@@ -1,5 +1,6 @@
 #include "Misere_AI.h"
 #include <climits> // INT_MAX, INT_MIN
+using namespace Misere;
 
 int Misere_AI::minimax(Misere_Board *board, Player<char> *current_player, Player<char> *other_player, bool is_maximizing)
 {

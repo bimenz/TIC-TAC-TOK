@@ -84,7 +84,7 @@ Move<char> *Misere_UI::get_move(Player<char> *player)
   }
   else if (player->get_type() == PlayerType::COMPUTER)
   {
-    Misere_AI AI;
+    Misere::Misere_AI AI;
     Misere_Board *board = dynamic_cast<Misere_Board *>(player->get_board_ptr());
 
     char opponent_symbol = (player->get_symbol() == 'X') ? 'O' : 'X';
