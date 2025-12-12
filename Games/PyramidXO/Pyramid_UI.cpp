@@ -22,9 +22,7 @@ Move<char>* Pyramid_UI::get_move(Player<char>* player) {
     int y = 0;
 
     if (player->get_type() == PlayerType::HUMAN) {
-        cout << "\nEnter row (0-2) and column (0-4). "
-                "Only the pyramid cells are valid (top center, middle trio, base five).\n";
-        cout << "Row Column: ";
+        cout << "\nEnter row (0-2) and column (0-4) : ";
         cin >> x >> y;
 
         while (!cin) {
