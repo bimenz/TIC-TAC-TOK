@@ -80,10 +80,46 @@ bool Ultimate_Board::update_board(Move<char> *move)
         {
             // Apply move
             n_moves++;
+            m_moves[x / 3][y / 3]++;
             board[x][y] = toupper(mark);
             last_move = {x, y};
 
-            if (mega_board[x % 3][y % 3] == blank_symbol)
+            // A function to check for the three consecutive symbols
+            auto all_equal = [&](char a, char b, char c)
+            {
+                return a == b && b == c && a != blank_symbol;
+            };
+
+            // Get the position of the top left corner of the small board where the last move made
+            pair<int, int> small_board_top_left_pos = {(last_move.first / 3) * 3, (last_move.second / 3) * 3};
+            auto [r, c] = small_board_top_left_pos;
+
+            // ===================== Check small board start =====================
+
+            // Check rows and columns of the small board where the player made his move on (3 x 3)
+            for (int i = 0; i < 3; i++)
+            {
+                if ((all_equal(board[r + i][c + 0], board[r + i][c + 1], board[r + i][c + 2]) && board[r + i][c + 0] == mark) ||
+                    (all_equal(board[r + 0][c + i], board[r + 1][c + i], board[r + 2][c + i]) && board[r + 0][c + i] == mark))
+                {
+                    mega_board[r / 3][c / 3] = mark;
+                    n_moves += 9 - m_moves[r / 3][c / 3];
+                    m_moves[r / 3][c / 3] = 9;
+                }
+            }
+
+            // Check diagonals of the small board where the player made his move on (3 x 3)
+            if ((all_equal(board[r + 0][c + 0], board[r + 1][c + 1], board[r + 2][c + 2]) && board[r + 1][c + 1] == mark) ||
+                (all_equal(board[r + 0][c + 2], board[r + 1][c + 1], board[r + 2][c + 0]) && board[r + 1][c + 1] == mark))
+            {
+                mega_board[r / 3][c / 3] = mark;
+                n_moves += 9 - m_moves[r / 3][c / 3];
+                m_moves[r / 3][c / 3] = 9;
+            }
+
+            // ===================== Check small board end =====================
+
+            if (m_moves[x % 3][y % 3] < 9)
             {
                 for (int i = 0; i < rows; i++)
                 {
@@ -112,7 +148,7 @@ bool Ultimate_Board::update_board(Move<char> *move)
                 {
                     for (int j = 0; j < columns; j++)
                     {
-                        if (mega_board[i / 3][j / 3] == blank_symbol)
+                        if (m_moves[i / 3][j / 3] < 9)
                         {
                             if (board[i][j] == can_not_play_symbol)
                             {
@@ -166,30 +202,34 @@ bool Ultimate_Board::is_win(Player<char> *player)
         return a == b && b == c && a != blank_symbol;
     };
 
-    // Get the position of the top left corner of the small board where the last move made
-    pair<int, int> small_board_top_left_pos = {(last_move.first / 3) * 3, (last_move.second / 3) * 3};
-    auto [r, c] = small_board_top_left_pos;
+    // // Get the position of the top left corner of the small board where the last move made
+    // pair<int, int> small_board_top_left_pos = {(last_move.first / 3) * 3, (last_move.second / 3) * 3};
+    // auto [r, c] = small_board_top_left_pos;
 
-    // ===================== Check small board start =====================
+    // // ===================== Check small board start =====================
 
-    // Check rows and columns of the small board where the player made his move on (3 x 3)
-    for (int i = 0; i < 3; i++)
-    {
-        if ((all_equal(board[r + i][c + 0], board[r + i][c + 1], board[r + i][c + 2]) && board[r + i][c + 0] == sym) ||
-            (all_equal(board[r + 0][c + i], board[r + 1][c + i], board[r + 2][c + i]) && board[r + 0][c + i] == sym))
-        {
-            mega_board[r / 3][c / 3] = sym;
-        }
-    }
+    // // Check rows and columns of the small board where the player made his move on (3 x 3)
+    // for (int i = 0; i < 3; i++)
+    // {
+    //     if ((all_equal(board[r + i][c + 0], board[r + i][c + 1], board[r + i][c + 2]) && board[r + i][c + 0] == sym) ||
+    //         (all_equal(board[r + 0][c + i], board[r + 1][c + i], board[r + 2][c + i]) && board[r + 0][c + i] == sym))
+    //     {
+    //         mega_board[r / 3][c / 3] = sym;
+    //         n_moves += 9 - m_moves[r / 3][c / 3];
+    //         m_moves[r / 3][c / 3] = 9;
+    //     }
+    // }
 
-    // Check diagonals of the small board where the player made his move on (3 x 3)
-    if ((all_equal(board[r + 0][c + 0], board[r + 1][c + 1], board[r + 2][c + 2]) && board[r + 1][c + 1] == sym) ||
-        (all_equal(board[r + 0][c + 2], board[r + 1][c + 1], board[r + 2][c + 0]) && board[r + 1][c + 1] == sym))
-    {
-        mega_board[r / 3][c / 3] = sym;
-    }
+    // // Check diagonals of the small board where the player made his move on (3 x 3)
+    // if ((all_equal(board[r + 0][c + 0], board[r + 1][c + 1], board[r + 2][c + 2]) && board[r + 1][c + 1] == sym) ||
+    //     (all_equal(board[r + 0][c + 2], board[r + 1][c + 1], board[r + 2][c + 0]) && board[r + 1][c + 1] == sym))
+    // {
+    //     mega_board[r / 3][c / 3] = sym;
+    //     n_moves += 9 - m_moves[r / 3][c / 3];
+    //     m_moves[r / 3][c / 3] = 9;
+    // }
 
-    // ===================== Check small board end =====================
+    // // ===================== Check small board end =====================
 
     // ===================== Check mega board start =====================
 
@@ -227,7 +267,7 @@ bool Ultimate_Board::is_win(Player<char> *player)
  */
 bool Ultimate_Board::is_draw(Player<char> *player)
 {
-    return (n_moves == 81 && !is_win(player));
+    return ((n_moves == 81 && !is_win(player)));
 }
 
 /**

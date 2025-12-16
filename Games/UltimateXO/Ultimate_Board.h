@@ -49,6 +49,7 @@ private:
      * Values: 'X', 'O', or ' ' (if sub-board is not yet won).
      */
     vector<vector<char>> mega_board = vector<vector<char>>(3, vector<char>(3, blank_symbol));
+    vector<vector<int>> m_moves = vector<vector<int>>(3, vector<int>(3, 0));
 
     /**
      * @brief Tracks the coordinates of the last move

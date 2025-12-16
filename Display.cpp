@@ -323,7 +323,7 @@ void Display::display_diamond(
 
     // Print column numbers for middle row
     int max_cells = diamond_data[3].size();
-    cout << "      ";
+    cout << "     ";
     for (size_t i = 0; i < diamond_data[3].size(); i++)
     {
         cout << " " << YELLOW_TEXT << diamond_data[3][i].first << RESET << "  ";

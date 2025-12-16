@@ -99,7 +99,7 @@ bool INF_Board::update_board(Move<char> *move)
         count = (count + 1) % 3;
 
         // After every 3 moves, remove the oldest move from the board (FIFO)
-        if (!q.empty() && count % 3 == 0)
+        if (!q.empty() && count == 0)
         {
             auto [a, b] = q.front();    // Get oldest move position
             q.pop();                    // Remove from queue

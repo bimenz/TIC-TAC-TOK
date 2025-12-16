@@ -50,7 +50,7 @@ namespace
 
             if (!in_bounds(nx, ny, rows, cols))
                 continue;
-            if (board[nx][ny] != '.')
+            if (board[nx][ny] != ' ')
                 continue;
 
             result.push_back(&dir);
